@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ôn Luyện Sinh Học 12 - Trắc Nghiệm, Đúng/Sai & Trả Lời Ngắn</title>
+  <title>All Star</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -39,13 +39,52 @@
     .custom-scrollbar::-webkit-scrollbar-thumb:hover {
       background: rgba(148, 163, 184, 0.7);
     }
-    @keyframes fadeIn {
+        @keyframes fadeIn {
       from { opacity: 0; transform: translateY(6px); }
       to { opacity: 1; transform: translateY(0); }
     }
-    .animate-fadeIn {
+    @keyframes rgbTextShift {
+      0% { background-position: 0% 50%; }
+      100% { background-position: 200% 50%; }
+    }
+    .rgb-text {
+      color: transparent;
+      background-image: linear-gradient(90deg, #ef4444, #f97316, #eab308, #22c55e, #06b6d4, #6366f1, #d946ef, #ef4444);
+      background-size: 200% auto;
+      background-clip: text;
+      -webkit-background-clip: text;
+      animation: rgbTextShift 8s linear infinite;
+    }
+
+        .animate-fadeIn {
       animation: fadeIn 0.25s ease-out forwards;
     }
+    body {
+      background-image: radial-gradient(ellipse at top, rgba(16, 185, 129, 0.07), transparent 52%);
+    }
+    button, select, input {
+      -webkit-tap-highlight-color: transparent;
+    }
+    button:focus-visible, select:focus-visible, input:focus-visible {
+      outline: 3px solid rgba(16, 185, 129, 0.55);
+      outline-offset: 3px;
+    }
+    #questions-container > article {
+      transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+    }
+    #questions-container > article:hover {
+      border-color: rgba(16, 185, 129, 0.35);
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.07);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
   </style>
 </head>
 <body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-200 min-h-screen flex flex-col">
@@ -56,15 +95,15 @@
       <div class="flex flex-wrap items-center justify-between gap-3">
         <!-- Logo & Tiêu đề -->
         <div class="flex items-center gap-2.5">
-          <div class="w-9 h-9 rounded-xl bg-emerald-600 text-white flex items-center justify-center font-extrabold text-lg shadow-sm">
-            🧬
+                    <div class="w-9 h-9 rounded-xl bg-emerald-600 text-white flex items-center justify-center font-extrabold text-lg shadow-sm" aria-hidden="true">
+            ❤️
           </div>
           <div>
-            <h1 class="text-base sm:text-lg font-bold tracking-tight text-slate-900 dark:text-white leading-tight">
-              Ôn Luyện Sinh Học 12
+                        <h1 class="rgb-text text-base sm:text-lg font-bold tracking-tight leading-tight">
+              Đề đóm - Feedback dùm mình please :< 
             </h1>
             <p class="text-xs text-slate-500 dark:text-slate-400 hidden sm:block">
-              Chấm điểm tức thì • Giải thích chi tiết • Trộn đề thông minh
+              Dàn Dev: Claude #1, GPT #2, Gehihi #3, HM: Github & 1 thằng ngố, Update sau có thêm môn khác hoặc không
             </p>
           </div>
         </div>
@@ -105,23 +144,35 @@
     <main class="flex-1 max-w-5xl w-full mx-auto px-3 sm:px-6 py-5 space-y-5">
 
     <!-- Trình phát nhạc MP3 -->
-    <section class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-4 shadow-sm">
-      <h2 class="text-sm font-semibold text-slate-800 dark:text-slate-100 mb-3">🎵 Nhạc học tập</h2>
-      <div class="flex flex-wrap items-center gap-3">
-        <button id="btn-music-toggle" type="button" aria-label="Phát nhạc" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white font-semibold text-sm shadow-sm transition cursor-pointer">
+        <section class="music-player bg-white/90 dark:bg-slate-900/90 rounded-2xl border border-slate-200 dark:border-slate-800 p-4 sm:p-5 shadow-sm backdrop-blur-sm">
+      <div class="flex flex-wrap items-start justify-between gap-3 mb-4">
+        <div>
+          <h2 class="text-base font-bold text-slate-900 dark:text-white">🎵 Nhạc học tập</h2>
+          <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Chọn playlist phù hợp để tập trung ôn bài</p>
+        </div>
+        <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 text-xs font-semibold border border-emerald-100 dark:border-emerald-900">
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> Playlist
+        </span>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-[auto_1fr] gap-3 items-center">
+        <button id="btn-music-toggle" type="button" aria-label="Phát nhạc" class="px-5 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:scale-[0.98] text-white font-bold text-sm shadow-md shadow-emerald-600/20 transition cursor-pointer">
           ▶ Phát nhạc
         </button>
-                <button id="btn-music-random" type="button" aria-pressed="false" class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 font-semibold text-sm transition cursor-pointer">
-          🔀 Ngẫu nhiên: Tắt
-        </button>
-        <button id="btn-music-loop" type="button" aria-pressed="false" class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 font-semibold text-sm transition cursor-pointer">
-          🔁 Lặp bài: Tắt
-        </button>
-        <label class="sr-only" for="music-track-select">Chọn bài nhạc</label>
-        <select id="music-track-select" class="max-w-full px-3 py-2.5 rounded-xl bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 text-sm"></select>
-        <span id="music-track-name" class="text-sm text-slate-600 dark:text-slate-300">Đang tải danh sách nhạc...</span>
+        <div class="flex flex-wrap items-center gap-2">
+          <button id="btn-music-random" type="button" aria-pressed="false" class="px-3.5 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 font-semibold text-xs sm:text-sm transition cursor-pointer">
+            🔀 Ngẫu nhiên: Tắt
+          </button>
+          <button id="btn-music-loop" type="button" aria-pressed="false" class="px-3.5 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 font-semibold text-xs sm:text-sm transition cursor-pointer">
+            🔁 Lặp bài: Tắt
+          </button>
+          <label class="sr-only" for="music-track-select">Chọn bài nhạc</label>
+          <select id="music-track-select" class="min-w-0 flex-1 px-3 py-2.5 rounded-xl bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 text-sm"></select>
+        </div>
       </div>
-      <p class="text-xs text-slate-500 dark:text-slate-400 mt-2">Nhạc sẽ tự chuyển bài khi phát hết. Nếu trình duyệt chặn tự phát, hãy bấm Play.</p>
+      <div class="mt-4">
+        <span id="music-track-name" class="block min-w-0 truncate text-sm font-semibold text-slate-800 dark:text-slate-100">Đang tải danh sách nhạc...</span>
+      </div>
+      <p class="text-xs text-slate-500 dark:text-slate-400 mt-3">Tự chuyển bài khi phát hết; bật lặp để nghe lại bài hiện tại. Nếu trình duyệt chặn tự phát, hãy bấm Phát nhạc.</p>
       <audio id="study-audio" autoplay preload="none" class="hidden"></audio>
     </section>
 
@@ -2467,7 +2518,7 @@
       const musicPlaylist = [
         { title: "Chàng Trai Bất Tử", src: "Chàng Trai Bất Tử.mp3" },
                 { title: "Đường tôi chở em về", src: "duongtoichoemve.mp3" },
-        { title: "Chẳng Giống Giáng Sinh", src: "changgiong giang sinh.mp3" },
+        { title: "Chẳng Giống Giáng Sinh", src: "changgionggiangsinh.mp3" },
         { title: "Giải cứu", src: "giaicuu.mp3" },
         { title: "Hẹn em dưới pháo hoa", src: "henemduoiphahoa.mp3" },
         { title: "Hư không", src: "hukhong.mp3" },
@@ -2486,6 +2537,9 @@
       const trackName = document.getElementById("music-track-name");
       let currentTrackIndex = 0;
       let randomPlayback = false;
+
+      
+
 
       musicPlaylist.forEach((track, index) => {
         const option = document.createElement("option");
@@ -2557,9 +2611,10 @@
           audio.pause();
         }
       });
-      audio.addEventListener("play", updateMusicButton);
+            audio.addEventListener("play", updateMusicButton);
       audio.addEventListener("pause", updateMusicButton);
       audio.addEventListener("ended", () => {
+
         currentTrackIndex = getNextTrackIndex();
         showCurrentTrack();
         audio.play().catch(() => {});
