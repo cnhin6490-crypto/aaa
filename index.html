@@ -111,6 +111,14 @@
         <button id="btn-music-toggle" type="button" aria-label="Phát nhạc" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white font-semibold text-sm shadow-sm transition cursor-pointer">
           ▶ Phát nhạc
         </button>
+                <button id="btn-music-random" type="button" aria-pressed="false" class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 font-semibold text-sm transition cursor-pointer">
+          🔀 Ngẫu nhiên: Tắt
+        </button>
+        <button id="btn-music-loop" type="button" aria-pressed="false" class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 font-semibold text-sm transition cursor-pointer">
+          🔁 Lặp bài: Tắt
+        </button>
+        <label class="sr-only" for="music-track-select">Chọn bài nhạc</label>
+        <select id="music-track-select" class="max-w-full px-3 py-2.5 rounded-xl bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 text-sm"></select>
         <span id="music-track-name" class="text-sm text-slate-600 dark:text-slate-300">Đang tải danh sách nhạc...</span>
       </div>
       <p class="text-xs text-slate-500 dark:text-slate-400 mt-2">Nhạc sẽ tự chuyển bài khi phát hết. Nếu trình duyệt chặn tự phát, hãy bấm Play.</p>
@@ -2455,25 +2463,86 @@
         document.documentElement.classList.add("dark");
       }
 
-      // Đặt các file MP3 cùng thư mục với index.html và tải chúng lên GitHub.
-      // Khi thêm bài, sao chép một dòng mẫu bên dưới, đổi title/src cho khớp tên file,
-      // rồi bỏ dấu // ở đầu dòng đó.
+      // Đặt các file MP3 cùng thư mục với index.html. Tên src phải khớp tên file trên GitHub.
       const musicPlaylist = [
-        { title: "Nhạc học tập", src: "timem.mp3" },
-        { title: "Tên bài 2", src: "Chàng Trai Bất Tử.mp3" },
-        { title: "Tên bài 3", src: "giaicuu.mp3" },
+        { title: "Chàng Trai Bất Tử", src: "Chàng Trai Bất Tử.mp3" },
+                { title: "Đường tôi chở em về", src: "duongtoichoemve.mp3" },
+        { title: "Chẳng Giống Giáng Sinh", src: "changgiong giang sinh.mp3" },
+        { title: "Giải cứu", src: "giaicuu.mp3" },
+        { title: "Hẹn em dưới pháo hoa", src: "henemduoiphahoa.mp3" },
+        { title: "Hư không", src: "hukhong.mp3" },
+        { title: "Không buông", src: "khongbuong.mp3" },
+        { title: "Ngày này năm ấy", src: "ngaynaynamay.mp3" },
+        { title: "Nhẹ buông", src: "nhebuong.mp3" },
+        { title: "Tìm em", src: "timem.mp3" },
+        { title: "Trước khi em tồn tại", src: "truockhiemton tai.mp3" },
+        { title: "WN1", src: "wn1.mp3" },
       ];
-      // Ví dụ: file 
       const audio = document.getElementById("study-audio");
       const musicButton = document.getElementById("btn-music-toggle");
+            const randomButton = document.getElementById("btn-music-random");
+      const loopButton = document.getElementById("btn-music-loop");
+      const trackSelect = document.getElementById("music-track-select");
       const trackName = document.getElementById("music-track-name");
       let currentTrackIndex = 0;
+      let randomPlayback = false;
+
+      musicPlaylist.forEach((track, index) => {
+        const option = document.createElement("option");
+        option.value = String(index);
+        option.textContent = track.title;
+        trackSelect.appendChild(option);
+      });
 
       function showCurrentTrack() {
         const track = musicPlaylist[currentTrackIndex];
         audio.src = track.src;
+        trackSelect.value = String(currentTrackIndex);
         trackName.textContent = `${currentTrackIndex + 1}/${musicPlaylist.length} • ${track.title}`;
       }
+
+      function getNextTrackIndex() {
+        if (!randomPlayback || musicPlaylist.length < 2) {
+          return (currentTrackIndex + 1) % musicPlaylist.length;
+        }
+        let nextIndex;
+        do {
+          nextIndex = Math.floor(Math.random() * musicPlaylist.length);
+        } while (nextIndex === currentTrackIndex);
+        return nextIndex;
+      }
+
+            randomButton.addEventListener("click", () => {
+        randomPlayback = !randomPlayback;
+        randomButton.textContent = randomPlayback ? "🔀 Ngẫu nhiên: Bật" : "🔀 Ngẫu nhiên: Tắt";
+        randomButton.setAttribute("aria-pressed", String(randomPlayback));
+        randomButton.classList.toggle("bg-emerald-100", randomPlayback);
+        randomButton.classList.toggle("dark:bg-emerald-900/50", randomPlayback);
+        randomButton.classList.toggle("text-emerald-800", randomPlayback);
+        randomButton.classList.toggle("dark:text-emerald-200", randomPlayback);
+        randomButton.classList.toggle("border-emerald-300", randomPlayback);
+        randomButton.classList.toggle("dark:border-emerald-700", randomPlayback);
+      });
+
+      loopButton.addEventListener("click", () => {
+        audio.loop = !audio.loop;
+        loopButton.textContent = audio.loop ? "🔁 Lặp bài: Bật" : "🔁 Lặp bài: Tắt";
+        loopButton.setAttribute("aria-pressed", String(audio.loop));
+        loopButton.classList.toggle("bg-emerald-100", audio.loop);
+        loopButton.classList.toggle("dark:bg-emerald-900/50", audio.loop);
+        loopButton.classList.toggle("text-emerald-800", audio.loop);
+        loopButton.classList.toggle("dark:text-emerald-200", audio.loop);
+        loopButton.classList.toggle("border-emerald-300", audio.loop);
+        loopButton.classList.toggle("dark:border-emerald-700", audio.loop);
+      });
+
+      trackSelect.addEventListener("change", () => {
+        currentTrackIndex = Number(trackSelect.value);
+        showCurrentTrack();
+        audio.play().catch(() => {});
+      });
+
+      // Để thêm nhạc: tải file MP3 cạnh index.html rồi thêm một mục { title, src } ở trên.
 
       function updateMusicButton() {
         const isPlaying = !audio.paused;
@@ -2491,7 +2560,7 @@
       audio.addEventListener("play", updateMusicButton);
       audio.addEventListener("pause", updateMusicButton);
       audio.addEventListener("ended", () => {
-        currentTrackIndex = (currentTrackIndex + 1) % musicPlaylist.length;
+        currentTrackIndex = getNextTrackIndex();
         showCurrentTrack();
         audio.play().catch(() => {});
       });
