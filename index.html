@@ -1,368 +1,2587 @@
 <!DOCTYPE html>
-<html lang="vi"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Ôn thi Lịch sử 12 – ASEAN</title>
-<style>
-:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg1:#eef1ff;--bg2:#fdf0f7;--card:rgba(255,255,255,.74);--tx:#191a2e;--mut:#666a85;--bd:rgba(120,120,170,.24);--pri:#5b5bf0;--ok:#0f9d58;--okb:rgba(34,197,94,.17);--no:#e5384b;--nob:rgba(244,63,94,.14);--sel:rgba(91,91,240,.13);--sh:0 8px 28px rgba(60,60,130,.12)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg1:#0d0f1f;--bg2:#1b1033;--card:rgba(33,35,62,.72);--tx:#eceefb;--mut:#a0a4c8;--bd:rgba(160,165,225,.2);--pri:#8f8fff;--ok:#5fd18b;--okb:rgba(34,197,94,.18);--no:#ff8a80;--nob:rgba(244,63,94,.18);--sel:rgba(143,143,255,.16);--sh:0 8px 28px rgba(0,0,0,.35)}}
-:root[data-theme="dark"]{--bg1:#0d0f1f;--bg2:#1b1033;--card:rgba(33,35,62,.72);--tx:#eceefb;--mut:#a0a4c8;--bd:rgba(160,165,225,.2);--pri:#8f8fff;--ok:#5fd18b;--okb:rgba(34,197,94,.18);--no:#ff8a80;--nob:rgba(244,63,94,.18);--sel:rgba(143,143,255,.16);--sh:0 8px 28px rgba(0,0,0,.35)}
-*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-body{margin:0;color:var(--tx);font:16px/1.55 "Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:linear-gradient(160deg,var(--bg1),var(--bg2)) fixed;overflow-x:hidden}
-body::before,body::after{content:"";position:fixed;z-index:-1;width:340px;height:340px;border-radius:50%;filter:blur(70px);opacity:.45;animation:float 14s ease-in-out infinite alternate}
-body::before{top:-90px;left:-90px;background:#8b8bff}body::after{bottom:-110px;right:-90px;background:#f0abfc;animation-delay:-6s}
-#app{max-width:720px;margin:0 auto;padding:52px 14px 96px}
-h1{font-size:26px;line-height:1.25;margin:4px 0 4px;font-weight:800}.grad{background:linear-gradient(135deg,#5b5bf0,#d946ef);-webkit-background-clip:text;background-clip:text;color:transparent}
-h2{font-size:13px;margin:22px 0 8px;color:var(--mut);font-weight:700;text-transform:uppercase;letter-spacing:.08em}
-.mut{color:var(--mut);font-size:14px}
-.card{background:var(--card);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid var(--bd);border-radius:20px;padding:16px;margin:12px 0;box-shadow:var(--sh)}
-button{font:inherit;color:inherit;cursor:pointer;transition:transform .15s,box-shadow .2s,background .2s,border-color .2s}
-button:active:not([disabled]){transform:scale(.97)}
-.row{display:flex;gap:8px;flex-wrap:wrap}
-.chip,.mode{border:1.5px solid var(--bd);background:var(--card);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-radius:14px;padding:10px 16px}
-.chip:hover,.mode:hover{transform:translateY(-2px);box-shadow:var(--sh)}
-.chip.on,.mode.on{border-color:var(--pri);background:var(--sel);font-weight:600;box-shadow:0 0 0 3px var(--sel)}
-.mode{flex:1;min-width:150px;text-align:left;font-size:17px}.mode small{display:block;font-weight:400;color:var(--mut);font-size:13px;margin-top:2px}
-.btn{background:linear-gradient(135deg,#5b5bf0,#9b5cf6 55%,#d946ef);color:#fff;border:0;border-radius:14px;padding:12px 18px;font-weight:600;box-shadow:0 6px 18px rgba(110,90,240,.38)}
-.btn:hover:not([disabled]){transform:translateY(-2px);box-shadow:0 10px 24px rgba(110,90,240,.45)}
-.btn.ghost{background:var(--card);color:var(--tx);box-shadow:none;border:1.5px solid var(--bd)}.btn[disabled]{opacity:.4;box-shadow:none}
-.big{width:100%;margin-top:20px;padding:16px;font-size:18px}
-input[type=number]{width:90px;font:inherit;padding:8px 10px;border-radius:10px;border:1.5px solid var(--bd);background:var(--card);color:var(--tx)}
-label.tg{display:flex;align-items:center;gap:10px;padding:7px 0}label.tg input{width:20px;height:20px;accent-color:var(--pri)}
-.top{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:14px;color:var(--mut);font-weight:600}
-.bar{height:8px;background:var(--bd);border-radius:8px;margin:10px 0 12px;overflow:hidden}.bar i{display:block;height:100%;border-radius:8px;background:linear-gradient(90deg,#5b5bf0,#d946ef)}
-.src{font-size:13px;color:var(--mut);margin-bottom:6px}.q{font-size:18px;font-weight:700;margin:0 0 12px;line-height:1.45}
-.quote{border-left:4px solid var(--pri);background:var(--sel);border-radius:0 12px 12px 0;padding:8px 12px;margin:8px 0;color:var(--tx);font-size:15px}
-.opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;background:var(--card);border:1.5px solid var(--bd);border-radius:16px;padding:12px;margin:10px 0}
-.opt:hover:not([disabled]){transform:translateX(4px);border-color:var(--pri)}
-.opt b{flex:none;width:28px;height:28px;border-radius:10px;background:var(--sel);color:var(--pri);display:grid;place-items:center;font-size:14px}
-.opt.sel{border-color:var(--pri);background:var(--sel)}.opt.ok{border-color:var(--ok);background:var(--okb)}.opt.no{border-color:var(--no);background:var(--nob)}
-.opt.ok b{background:var(--ok);color:#fff}.opt.no b{background:var(--no);color:#fff}
-.st{border:1.5px solid var(--bd);border-radius:16px;padding:12px;margin:10px 0;background:var(--card)}.st.ok{border-color:var(--ok);background:var(--okb)}.st.no{border-color:var(--no);background:var(--nob)}
-.tfb{display:flex;gap:8px;margin-top:10px}.tfb button{flex:1;border:1.5px solid var(--bd);background:transparent;border-radius:12px;padding:8px}
-.tfb button.sel{border-color:var(--pri);background:var(--sel);font-weight:700}.tfb button.ok{border-color:var(--ok);background:var(--okb);font-weight:700}.tfb button.no{border-color:var(--no);background:var(--nob);font-weight:700}
-.fb{font-size:14px;margin-top:8px;font-weight:700}
-.nav{position:fixed;left:0;right:0;bottom:0;background:var(--card);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border-top:1px solid var(--bd);padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));display:flex;gap:8px;justify-content:center;z-index:10}
-.nav>*{flex:1;max-width:220px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:8px;margin-top:12px}
-.g{border:1.5px solid var(--bd);background:var(--card);border-radius:12px;padding:7px 0;font-size:13px;font-weight:600}.g:hover{transform:scale(1.08)}
-.g.cur{outline:2.5px solid var(--pri);outline-offset:1px}.g.ans{background:var(--sel);border-color:var(--pri)}.g.ok{background:var(--okb);border-color:var(--ok)}.g.no{background:var(--nob);border-color:var(--no)}
-.score{text-align:center;padding:24px 16px}.score .n{font-size:68px;font-weight:800;line-height:1.1;background:linear-gradient(135deg,#5b5bf0,#d946ef);-webkit-background-clip:text;background-clip:text;color:transparent}
-.ov{position:fixed;inset:0;z-index:40;background:rgba(10,10,30,.5);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);display:grid;place-items:center;padding:20px;animation:fade .2s}.ov .card{max-width:340px;animation:pop .35s}
-summary{cursor:pointer;font-weight:700}
-.mt{position:fixed;top:calc(8px + env(safe-area-inset-top,0px));right:12px;z-index:30;width:40px;height:40px;border-radius:50%;border:1px solid var(--bd);background:var(--card);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);font-size:18px;box-shadow:var(--sh);display:grid;place-items:center}
-.an>*:not(.nav){animation:rise .5s both}.an>*:nth-child(2){animation-delay:.06s}.an>*:nth-child(3){animation-delay:.12s}.an>*:nth-child(4){animation-delay:.18s}.an>*:nth-child(n+5){animation-delay:.24s}
-.an .opt,.an .st{animation:rise .45s both;animation-delay:calc(var(--i,0)*70ms + .15s)}.an .bar i{animation:bar .7s ease-out}
-.opt.fx.ok,.st.fx.ok{animation:pop .45s}.opt.fx.no,.st.fx.no{animation:shake .45s}
-.top{padding-right:46px;white-space:nowrap;font-size:13px}.nav .btn{white-space:nowrap;padding:12px 8px}
-.src{display:flex;justify-content:space-between;align-items:center;gap:8px}.flg{border:1px solid var(--bd);background:transparent;border-radius:999px;padding:2px 10px;font-size:12px}.flg.on{background:#fef3c7;color:#92400e;border-color:#f59e0b}
-.g.fl{box-shadow:inset 0 -4px 0 #f59e0b}.opt.hid{opacity:.3;text-decoration:line-through}.hint{width:100%;margin-top:6px}
-.lv{display:flex;align-items:center;gap:10px}.xb{flex:1;height:8px;border-radius:8px;background:var(--bd);overflow:hidden}.xb i{display:block;height:100%;background:linear-gradient(90deg,#f59e0b,#ef4444)}
-.sg{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;text-align:center;margin-top:12px}.sg div{display:flex;flex-direction:column;font-size:18px}.sg b{font-size:17px}.sg small{font-size:11px;color:var(--mut)}
-.rk{font-size:22px;font-weight:800;margin-bottom:2px}.warn{color:var(--no);animation:pulse 1s infinite}
-.ts{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);z-index:60;background:linear-gradient(135deg,#5b5bf0,#d946ef);color:#fff;padding:8px 16px;border-radius:20px;font-weight:700;box-shadow:0 8px 22px rgba(110,90,240,.45);animation:toast 1.7s both;pointer-events:none}
-
-/* Popup Menu Nhạc ẩn sau nút Loa */
-.music-popup{position:fixed;top:calc(56px + env(safe-area-inset-top,0px));right:12px;z-index:29;width:320px;background:var(--card);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border:1px solid var(--bd);border-radius:18px;padding:14px;box-shadow:var(--sh);display:none;animation:pop .25s ease}
-.music-popup.show{display:block}
-.music-title{font-weight:700;font-size:13px;margin-bottom:6px;display:flex;align-items:center;justify-content:space-between;gap:8px}
-.music-controls{display:flex;align-items:center;gap:8px;margin-top:6px}
-.music-controls select{flex:1;padding:6px 10px;border-radius:10px;border:1.5px solid var(--bd);background:var(--card);color:var(--tx);font:inherit;font-size:13px;outline:none}
-.upload-btn{display:inline-block;padding:4px 8px;background:var(--sel);border:1.5px dashed var(--pri);border-radius:8px;cursor:pointer;font-size:12px;font-weight:600;color:var(--pri);text-align:center}
-.upload-btn input{display:none}
-
-/* Chữ Yuki tròn trịa, dễ thương */
-.yuki-simple {
-  font-family: "Fredoka", "Trebuchet MS", sans-serif;
-  font-size: 40px;
-  font-style: normal;
-  font-weight: 600;
-  line-height: 1;
-  color: #e63946;
-  margin-bottom: 8px;
-  display: inline-block;
-  transition: color .8s ease;
-}
-
-@keyframes toast{0%{opacity:0;transform:translate(-50%,12px)}15%,80%{opacity:1;transform:translate(-50%,0)}100%{opacity:0;transform:translate(-50%,-12px)}}
-@keyframes pulse{50%{opacity:.45}}
-@keyframes rise{from{opacity:0;transform:translateY(16px)}}
-@keyframes fade{from{opacity:0}}
-@keyframes bar{from{width:0}}
-@keyframes pop{40%{transform:scale(1.045);box-shadow:0 0 0 6px var(--okb)}}
-@keyframes shake{20%,60%{transform:translateX(-7px)}40%,80%{transform:translateX(7px)}}
-@keyframes float{to{transform:translate(70px,60px) scale(1.2)}}
-@media(prefers-reduced-motion:reduce){*,::before,::after{animation:none!important;transition:none!important}}
-</style>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&family=Fredoka:wght@500;600&display=swap" rel="stylesheet"></head><body>
-
-<!-- Nút icon loa ở góc trên -->
-<button class="mt" id="mt" aria-label="Bật/tắt âm thanh">🔊</button>
-
-<!-- Menu bảng điều khiển nhạc ẩn/hiện khi bấm vào nút Loa -->
-<div class="music-popup" id="musicPopup">
-  <div class="music-title">
-    <span>🎵 Nhạc Nền Web</span>
-    <label class="upload-btn">➕ Tải nhạc<input type="file" id="music-file-input" accept="audio/*" multiple></label>
-  </div>
-  <audio id="bg-music" controls style="width:100%; height:32px;"></audio>
-  <div class="music-controls">
-    <select id="music-select"></select>
-  </div>
-</div>
-
-<div id="app"></div>
-
-<script>
-const D={"mcq": [{"bai": "Bài 4", "num": "1", "q": "Bối cảnh quốc tế nào sau đây dẫn đến quá trình hình thành của Hiệp hội các quốc gia Đông Nam Á (ASEAN)?", "opts": ["Các nước Đông Nam Á giành được độc lập, thống nhất.", "Sự ra đời của tổ chức NATO và các liên minh quân sự.", "Sự ra đời của Tổ chức Hiệp ước Vác-sa-va.", "Sự phát triển của xu thế khu vực hoá trên thế giới."], "ans": 3}, {"bai": "Bài 4", "num": "2", "q": "Tổ chức khu vực nào sau đây được thành lập ở Đông Nam Á năm 1963?", "opts": ["MAPHILINDO.", "NAFTA.", "APEC.", "EU."], "ans": 0}, {"bai": "Bài 4", "num": "3", "q": "Hiệp hội các quốc gia Đông Nam Á được thành lập năm 1967 tại", "opts": ["Ma-ni-la (Phi-líp-pin).", "Cua-la Lăm-pơ (Ma-lai-xi-a).", "Ba-li (In-đô-nê-xi-a).", "Băng Cốc (Thái Lan)."], "ans": 3}, {"bai": "Bài 4", "num": "4", "q": "Năm nước sáng lập ban đầu của tổ chức ASEAN là", "opts": ["Indônêxia, Malaixia, Campuchia, Thái Lan, Philippin.", "Indônêxia, Malaixia, Xīngapo, Thái Lan, Philippin.", "Việt Nam, Malaixia, Campuchia, Thái Lan, Philippin.", "Brunêy Malaixia, Campuchia, Thái Lan, Philippin."], "ans": 1}, {"bai": "Bài 4", "num": "5", "q": "Đối với tổ chức ASEAN, ngày 28/7/1995 diễn ra sự kiện gì?", "opts": ["Lào gia nhập ASEAN.", "Mianma gia nhập ASEAN.", "Việt Nam gia nhập ASEAN.", "Thái Lan gia nhập ASEAN."], "ans": 2}, {"bai": "Bài 4", "num": "6", "q": "Hiệp hội các quốc gia Đông Nam Á (ASEAN) được thành lập tại quốc gia nào?", "opts": ["Trung Quốc.", "Thái Lan.", "Việt Nam.", "Xin-ga-po."], "ans": 1}, {"bai": "Bài 4", "num": "7", "q": "Từ năm 2015 đến nay, cộng đồng ASEAN được thành lập và xây dựng với ba trụ cột là", "opts": ["chính trị - an ninh, kinh tế, văn hóa - xã hội.", "chính trị - quân sự - kinh tế, văn hóa.", "kinh tế, văn hóa – xã hội – quân sự.", "chính trị - an ninh quốc phòng - xã hội."], "ans": 0}, {"bai": "Bài 4", "num": "8", "q": "Hiệp hội các quốc gia Đông Nam Á (ASEAN) ra đời năm 1967 là do", "opts": ["Mỹ bắt đầu can thiệp vào cuộc chiến tranh xâm lược Đông Dương.", "sự phát triển mạnh mẽ của xu hướng toàn cầu hóa trên thế giới.", "muốn hạn chế ảnh hưởng của các cường quốc bên ngoài vào khu vực.", "được sự hỗ trợ, giúp đỡ về mọi mặt từ các nước xã hội chủ nghĩa."], "ans": 2}, {"bai": "Bài 4", "num": "9", "q": "Một trong những mục đích thành lập của ASEAN là", "opts": ["thúc đẩy tăng trưởng kinh tế, tiến bộ xã hội trong khu vực.", "tăng cường hợp tác quốc phòng, an ninh và hình thành liên minh phòng thủ.", "thành lập một tổ chức chính trị, quân sự chung trong khu vực Đông Nam Á.", "giải quyết tranh chấp trong khu vực bằng biện pháp quân sự hoà bình."], "ans": 0}, {"bai": "Bài 4", "num": "10", "q": "Một trong những thành tựu của ASEAN từ năm 1999 đến năm 2015 là", "opts": ["thành lập và xây dựng Cộng đồng kinh tế, chính trị ASEAN.", "đẩy mạnh hợp tác về an ninh, chính trị, xã hội bên ngoài ASEAN.", "xây dựng nền móng ban đầu cho sự hợp tác xã hội ASEAN.", "hoàn thiện cơ cấu tổ chức ASEAN, tăng cường hợp tác nội khối và ngoại khối."], "ans": 3}, {"bai": "Bài 4", "num": "11", "q": "Hiệp hội các quốc gia Đông Nam Á (ASEAN) ra đời năm 1967 nhằm đáp ứng nhu cầu", "opts": ["tăng cường sức mạnh quân sự.", "tạo sự cân bằng sức mạnh với Mỹ.", "hợp tác để cùng phát triển.", "đoàn kết để giải phóng dân tộc."], "ans": 2}, {"bai": "Bài 4", "num": "12", "q": "Năm 2015, ASEAN đã ra tuyên bố thành lập", "opts": ["diễn đàn khu vực ASEAN (ARF).", "khu vực mậu dịch tự do ASEAN (AFTA).", "Cộng đồng kinh tế ASEAN.", "Cộng đồng ASEAN."], "ans": 3}, {"bai": "Bài 4", "num": "13", "q": "Mối quan hệ giữa Việt Nam và ASEAN được đẩy mạnh khi", "opts": ["Việt Nam kết thúc thắng lợi cuộc kháng chiến chống Mỹ cứu nước.", "Chiến tranh lạnh kết thúc và vấn đề Campuchia được giải quyết.", "Việt Nam mở rộng quan hệ ngoại giao với các nước trên thế giới.", "Việt Nam bắt đầu tiến hành công cuộc đổi mới đất nước."], "ans": 1}, {"bai": "Bài 4", "num": "14", "q": "Yếu tố khách quan thúc đẩy sự ra đời của tổ chức ASEAN là", "opts": ["nhu cầu phát triển kinh tế của các quốc gia ở khu vực Đông Nam Á.", "các nước Đông Nam Á mong muốn duy trì hòa bình và ổn định khu vực.", "các nước Đông Nam Á gặp khó khăn trong xây dựng và phát triển đất nước.", "những tổ chức hợp tác mang tính khu vực trên thế giới xuất hiện ngày càng nhiều."], "ans": 3}, {"bai": "Bài 4", "num": "15", "q": "Tháng 1/1984, nước nào sau đây gia nhập tổ chức ASEAN?", "opts": ["Việt Nam.", "Campuchia.", "Brunêy.", "Philippin."], "ans": 2}, {"bai": "Bài 4", "num": "16", "q": "Từ năm 1967 - 1976 là giai đoạn ASEAN", "opts": ["xây dựng nền móng ban đầu, tạo tiền đề cho sự hợp tác.", "xây dựng quan hệ chính trị ổn định.", "hoàn thiện cơ cấu tổ chức.", "thành lập và xây dựng Cộng đồng ASEAN."], "ans": 0}, {"bai": "Bài 4", "num": "17", "q": "Tuyên bố về sự Hòa hợp ASEAN còn được gọi là", "opts": ["Tuyên bố về Khu vực Hòa bình, Tự do và Trung lập (ZOPFAN, 1971).", "Tuyên bố thành lập Cộng đồng ASEAN (2015).", "Tuyên bố Ba-li I (1976).", "Tuyên bố Ba-li II (2003)."], "ans": 2}, {"bai": "Bài 4", "num": "18", "q": "Việt Nam trở thành thành viên thứ bảy của ASEAN (1995) là dấu mốc quan trọng trong sự phát triển của tổ chức này vì", "opts": ["mở ra quá trình liên kết của ASEAN với các thành viên ngoài khu vực.", "mở ra triển vọng cho sự liên kết trong toàn khu vực Đông Nam Á.", "đánh dấu ASEAN đã trở thành liên minh kinh tế, chính trị hùng mạnh.", "chứng tỏ sự hợp tác giữa các thành viên ASEAN ngày càng hiệu quả."], "ans": 1}, {"bai": "Bài 4", "num": "19", "q": "Nhận xét nào sau đây là đúng về tổ chức Hiệp hội các quốc gia Đông Nam Á (ASEAN)?", "opts": ["Mọi quyết định có giá trị như pháp luật của quốc gia.", "Có đóng góp cho nền hòa bình ở khu vực và thế giới.", "Là tổ chức khu vực được thành lập sớm nhất thế giới.", "Có sự đồng nhất giữa các quốc gia về chính trị, kinh tế."], "ans": 1}, {"bai": "Bài 4", "num": "20", "q": "Quá trình mở rộng từ ASEAN 5 đến ASEAN 10 có ý nghĩa gì?", "opts": ["đảm bảo an ninh, quốc phòng, nâng cao vị thế trên trường quốc tế.", "đảm bảo an ninh, chính trị khu vực, nâng cao vị thế trên trường quốc tế.", "đảm bảo lợi ích chung của các nước, tạo điều kiện hợp tác kinh tế.", "đảm bảo hòa bình, ổn định của cả khu vực, nâng cao vị thế trên trường quốc tế."], "ans": 3}, {"bai": "Bài 4", "num": "21", "q": "Tháng 8-1967, Hiệp hội các quốc gia Đông Nam Á (ASEAN) thành lập là biểu hiện rõ nét của xu thế nào?", "opts": ["Liên kết khu vực.", "Toàn cầu hóa.", "Đa cực nhiều trung tâm.", "Hòa hoãn Đông - Tây."], "ans": 0}, {"bai": "Bài 4", "num": "22", "q": "Một trong những quốc gia tham gia sáng lập tổ chức ASEAN (1967) là", "opts": ["Cam-pu-chia", "Việt Nam.", "Thái Lan.", "Bru-nây."], "ans": 2}, {"bai": "Bài 4", "num": "23", "q": "Một trong những mục đích thành lập của tổ chức ASEAN là", "opts": ["đưa Đông Nam Á trở thành số 1 thế giới.", "xây dựng khối tư bản chủ nghĩa phát triển.", "thúc đẩy hoà bình và ổn định của khu vực.", "thúc đẩy sự hợp tác toàn diện, thống nhất."], "ans": 2}, {"bai": "Bài 4", "num": "24", "q": "Văn kiện nào đã nêu rõ mục đích thành lập của tổ chức ASEAN?", "opts": ["Tuyên bố ASEAN.", "Hiệp định Giơ-ne-vơ.", "Hiệp định Pa-ri.", "Tuyên bố Lahay."], "ans": 0}, {"bai": "Bài 5", "num": "1", "q": "Ý tưởng xây dựng Cộng đồng ASEAN đã khởi nguồn từ", "opts": ["chiến tranh thế giới thứ hai bùng nổ.", "Tổ chức ASEAN được thành lập.", "Xu thế toàn cầu hoá xuất hiện.", "Hiệp ước hoà bình Campuchia ký kết."], "ans": 1}, {"bai": "Bài 5", "num": "2", "q": "Mục tiêu xây dựng một cộng đồng thịnh vượng và hoà bình ở Đông Nam Á được thông qua tại", "opts": ["Tuyên bố Băng Cốc (1967).", "Tầm nhìn ASEAN 2020.", "Tuyên bố Malina (1987).", "Tuyên bố Xīngapo (1992)."], "ans": 0}, {"bai": "Bài 5", "num": "3.1", "q": "Một trong ba trụ cột của Cộng đồng ASEAN là?", "opts": ["quốc phòng.", "văn hoá-xã hội.", "tài chính.", "pháp luật."], "ans": 1}, {"bai": "Bài 5", "num": "3.2", "q": "Một trong ba trụ cột của Cộng đồng ASEAN là", "opts": ["Quốc phòng.", "Chính trị-an ninh.", "Tài chính.", "Pháp luật."], "ans": 1}, {"bai": "Bài 5", "num": "3.3", "q": "Đâu không phải là một trong những trụ cột của Cộng đồng ASEAN?", "opts": ["Cộng đồng Chính trị - An ninh.", "Cộng đồng Kinh tế.", "Cộng đồng An ninh - Quốc phòng.", "Cộng đồng Văn hóa - Xã hội."], "ans": 2}, {"bai": "Bài 5", "num": "4", "q": "Nội dung nào sau đây không phải là nguyên tắc hoạt động của ASEAN?", "opts": ["Bình đẳng chủ quyền giữa các quốc gia, các dân tộc.", "Tôn trọng chủ quyền và toàn vẹn lãnh thổ các nước.", "Không can thiệp vào công việc nội bộ của nhau.", "Giải quyết các tranh chấp bằng biện pháp hòa bình."], "ans": 0}, {"bai": "Bài 5", "num": "5", "q": "Tuyên bố thành lập Cộng đồng ASEAN (năm 2015) tại quốc gia nào sau đây?", "opts": ["Xīngapo.", "Ma-lai-xi-a.", "Phi-líp-pin.", "In-đô-nê-xi-a."], "ans": 1}, {"bai": "Bài 5", "num": "6", "q": "Mục tiêu xây dựng một Cộng đồng ASEAN dựa trên cơ sở nào sau đây?", "opts": ["Nguyên tắc hoạt động của ASEAN.", "Sự đồng thuận cao của các nước.", "Hiến chương ASEAN.", "Cơ cấu hoạt động của ASEAN."], "ans": 2}, {"bai": "Bài 5", "num": "7", "q": "Mục tiêu xây dựng một Cộng đồng ASEAN dựa trên cơ sở Hiến chương ASEAN. Hiến chương ASEAN có tính chất nào sau đây?", "opts": ["Đối ngoại.", "Khoa học.", "Hợp tác.", "Pháp lý."], "ans": 3}, {"bai": "Bài 5", "num": "8", "q": "Cộng đồng ASEAN được thành lập gồm 3 trụ cột hợp tác nào sau đây?", "opts": ["Chính trị - an ninh, kinh tế, văn hoá - xã hội.", "Đối ngoại, chính trị - an ninh, môi trường.", "Tài chính, chính trị - an ninh, văn hoá - xã hội.", "Văn hoá - xã hội, pháp luật, đối ngoại chung."], "ans": 0}, {"bai": "Bài 5", "num": "9", "q": "Kế hoạch xây dựng Cộng đồng ASEAN dựa trên cơ sở nào sau đây?", "opts": ["Nguyên tắc hoạt động tổ chức ASEAN.", "Mục tiêu xây dựng Cộng đồng ASEAN.", "Cơ sở pháp lý là Hiến chương ASEAN.", "Hiệp định Bali đánh dấu sự phát triển."], "ans": 1}, {"bai": "Bài 5", "num": "10", "q": "“Nhằm đưa ASEAN trở thành cộng đồng gắn kết hơn về kinh tế, chính trị - an ninh có trách nhiệm về xã hội đối với người dân”. Nội dung trên được thể hiện tại văn kiện nào sau đây?", "opts": ["Hội nghị cấp cao ASEAN lần thứ 14 ở Thái Lan 2009.", "Hội nghị cấp cao không chính thức tại Malaixia 1997.", "Tuyên bố tại Băng Cốc 1967, thành lập tổ chức ASEAN.", "Hội nghị hoá bình Campuchia, mở ra chương mới ASEAN."], "ans": 0}, {"bai": "Bài 5", "num": "11", "q": "Hội nghị cấp cao ASEAN lần thứ 14 ở Thái Lan 2009 đã đưa ra kế hoạch nào sau đây?", "opts": ["Lộ trình xây dựng Cộng đồng ASEAN 2009 - 2015.", "Tầm nhìn ASEAN trong giai đoạn 2015 trở đi.", "Quy định những hiến chương trong cộng đồng ASEAN.", "Lộ trình xây dựng Cộng đồng ASEAN 2009 - 2025."], "ans": 0}, {"bai": "Bài 5", "num": "12", "q": "Tuyên bố tại Cu-la-lăm-pua ngày 31 - 12 - 2015 đã", "opts": ["thông qua Hiến chương ASEAN.", "chính thức thành lập Cộng đồng ASEAN.", "quy định nguyên tắc hoạt động ASEAN.", "Mở rộng mục tiêu ASEAN về đối ngoại."], "ans": 1}, {"bai": "Bài 5", "num": "13", "q": "Nội dung nào sau đây thuộc Cộng đồng chính trị - an ninh ASEAN?", "opts": ["Tạo ra một thị trường cơ sở sản xuất chung.", "Tạo dựng một khu vực gắn kết hoà bình, tự cường.", "Xây dựng khu vực kinh tế có sức cạnh tranh cao.", "Phát triển đồng đều hội nhập đầy đủ kinh tế toàn cầu."], "ans": 1}, {"bai": "Bài 5", "num": "14", "q": "C cơ sở nào sau đây dẫn đến thành lập Cộng đồng ASEAN (2015)?", "opts": ["Hoàn thành cơ bản việc triển khai các kế hoạch xây dựng cộng đồng.", "Mục đích của tổ chức ASEAN đã được xây dựng hoàn thiện, đồng bộ.", "Hiệp ước Bali kí kết (1976) tại Indônêxia đánh dấu bước phát triển mới.", "Hiệp định hoà bình cho Campuchia (1991) mở ra chương mới ASEAN."], "ans": 0}, {"bai": "Bài 5", "num": "15", "q": "Ý nào sau đây không phải là nội dung chính của Cộng đồng Kinh tế ASEAN?", "opts": ["Tạo ra thị trường và cơ sở sản xuất chung, đầu tư vốn và lao động có tay nghề.", "Xây dựng kinh tế khu vực có sức cạnh tranh cao, năng động với các nước khác.", "Phát triển đồng đều, hội nhập đầy đủ vào nền kinh tế toàn cầu trong xu thế mới.", "Phát triển con người, bảo hiểm và những phúc lợi xã hội cho nhân dân lao động."], "ans": 3}, {"bai": "Bài 5", "num": "16", "q": "Nội dung nào sau đây là mục tiêu hướng tới của các nước Đông Nam Á khi xây dựng Cộng đồng Văn hóa - Xã hội ASEAN?", "opts": ["xây dựng một ASEAN giàu có, không có vũ khí hạt nhân.", "đưa ASEAN trở thành tổ chức liên kết lớn nhất thế giới.", "thu hẹp khoảng cách giữa các nước ASEAN về dân trí.", "xây dựng tình đoàn kết, hữu nghị giữa các nước ASEAN."], "ans": 3}, {"bai": "Bài 5", "num": "17", "q": "Nội dung nào sau đây là thách thức Việt Nam phải ứng phó khi tham gia vào Cộng đồng ASEAN?", "opts": ["Mâu thuẫn tôn giáo, sắc tộc, lãnh thổ có thể bùng nổ.", "Nguy cơ đương头 với Trung Quốc trên Biển Đông.", "Sự cạnh tranh quyết liệt của các nước trong khu vực.", "Tình trạng tham nhũng, lãng phí, quan liêu tăng lên."], "ans": 2}, {"bai": "Bài 5", "num": "18", "q": "Xây dựng tầm nhìn cộng đồng ASEAN (sau năm 2025) được thông qua tại", "opts": ["Hội nghị cấp cao ASEAN lần thứ 37 tại Hà Nội (2020).", "Hội nghị cấp cao ASEAN lần thứ 14 ở Thái Lan 2009.", "Hội nghị cấp cao không chính thức tại Malaixia 1997.", "Tuyên bố tại Băng Cốc 1967, thành lập tổ chức ASEAN."], "ans": 0}, {"bai": "Bài 5", "num": "19", "q": "Sau khi thành lập Cộng đồng ASEAN, các nước ASEAN tiếp tục đưa ra định hướng phát triển mới sau năm 2015 với nội dung nào sau đây?", "opts": ["Củng cố nền hoà bình ổn định an ninh của khu vực.", "Tiếp tục củng cố sâu sắc hơn trong lĩnh vực kinh tế.", "Giải quyết triệt để vấn đề Campuchia với Đông Dương.", "Không được đe doạ vũ lực và sử dụng vũ lực với nhau."], "ans": 1}, {"bai": "Bài 5", "num": "20", "q": "Một trong những thách thức về kinh tế mà Cộng đồng ASEAN phải đối mặt trong quá trình xây dựng và phát triển là", "opts": ["sự đa dạng về chế độ chính trị.", "những vấn đề lịch sử sâu xa.", "chênh lệch trình độ phát triển.", "sự xung đột lãnh thổ, biên giới."], "ans": 2}], "tf": [{"bai": "Bài 4", "num": "1", "stem": ["Đọc tư liệu sau đây:", "1. Thúc đẩy sự tăng trưởng kinh tế, tiến bộ xã hội và phát triển văn hóa trong khu vực thông qua các nỗ lực chung trên tinh thần bình đẳng và hợp tác nhằm tăng cường cơ sở cho một Cộng đồng các quốc gia Đông Nam Á hòa bình và thịnh vượng.", "2. Thúc đẩy hòa bình và ổn định khu vực bằng việc tôn trọng công lí và nguyên tắc luật pháp trong quan hệ giữa các quốc gia trong vùng và tuân thủ các nguyên tắc của Hiến chương Liên hợp quốc.", "3. Thúc đẩy sự cộng tác tích cực và giúp đỡ lẫn nhau trong các vấn đề cùng quan tâm trong các lĩnh vực kinh tế, xã hội, văn hóa, khoa học - kỹ thuật và hành chính. ...", "(Trích Tuyên bố ASEAN - SGK Lịch sử 12 - KNTT - Trang 22 - NXB GD năm 2026)"], "items": [{"t": "Tuyên bố ASEAN nêu rõ mục đích thành lập ASEAN.", "a": true}, {"t": "Tuyên bố ASEAN khẳng định nguyên tắc hoạt động của ASEAN.", "a": false}, {"t": "Tuyên bố ASEAN tạo điều kiện cho các nước thành viên phát triển và hội nhập khu vực, thế giới.", "a": true}, {"t": "Tuyên bố ASEAN chính thức thành lập Cộng đồng ASEAN.", "a": false}]}, {"bai": "Bài 4", "num": "2", "stem": ["Tuyên bố ASEAN nêu rõ mục đích thành lập của ASEAN:", "- Thúc đẩy sự tăng trưởng kinh tế, tiến bộ xã hội và phát triển văn hoá trong khu vực thông qua các nỗ lực chung trên tinh thần bình đẳng và hợp tác nhằm tăng cường cơ sở cho một Cộng đồng các quốc gia Đông Nam Á hoá bình và thịnh vượng.", "- Thúc đẩy hoà bình và ổn định khu vực bằng việc tôn trọng công lí và nguyên tắc luật pháp trong quan hệ giữa các quốc gia trong vùng và tuân thủ các nguyên tắc của Hiến chương Liên hợp quốc.", "- Thúc đẩy sự cộng tác tích cực và giúp đỡ lẫn nhau trong các vấn đề cùng quan tâm trong các lĩnh vực kinh tế, xã hội, văn hoá, khoa học - kỹ thuật và hành chính,....", "(Theo Tuyên bố ASEAN, Hiệp hội các nước Đông Nam Á (ASEAN), NXB Chính trị quốc gia, 1998, trang 15, 16)"], "items": [{"t": "Tuyên bố về Khu vực Hoà bình, Tự do và Trung lập (ZOPFAN) được ra vào năm 1971, nhằm khẳng định sự độc lập và chủ quyền của các nước Đông Nam Á trước các cường quốc ngoài khu vực.", "a": true}, {"t": "Hiệp hội các quốc gia Đông Nam Á (ASEAN) khi mới thành lập (1967) không đề ra mục đích, nhiệm vụ xây dựng một cộng đồng Đông Nam Á hòa bình và thịnh vượng.", "a": false}, {"t": "Hội nghị Thượng đỉnh gồm Thủ tướng các quốc gia thành viên; là cơ quan hoạch định chính sách tối cao của ASEAN.", "a": false}, {"t": "Mối quan hệ giữa Việt Nam và ASEAN là một trong những trụ cột quan trọng của chính sách đối ngoại của Việt Nam, mang lại nhiều lợi ích cho cả hai bên và đóng góp vào hòa bình và phát triển trong khu vực Đông Nam Á.", "a": true}]}, {"bai": "Bài 4", "num": "3", "stem": ["Cho đoạn tư liệu sau đây:", "\"1. Thúc đẩy sự tăng trưởng kinh tế, tiến bộ xã hội và phát triển văn hoá trong khu vực thông qua các nỗ lực chung trên tinh thần bình đẳng và hợp tác nhằm tăng cường cơ sở cho một Cộng đồng các quốc gia Đông Nam Á hoà bình và thịnh vượng. 2. Thúc đẩy hoá bình và ổn định khu vực bằng việc tôn trọng công lí và nguyên tắc luật pháp trong quan hệ giữa các quốc gia trong vùng và tuân thủ các nguyên tắc của Hiến chương Liên hợp quốc. 3. Thúc đẩy sự cộng tác tích cực và giúp đỡ lẫn nhau trong các vấn đề cùng quan tâm trong các lĩnh vực kinh tế, xã hội, văn hoá, khoa học - kỹ thuật và hành chính,....\"", "(Theo Tuyên bố ASEAN, Hiệp hội các nước Đông Nam Á (ASEAN), NXB Chính trị quốc gia, 1998, tr. 15 - 16)"], "items": [{"t": "ASEAN đã thúc đẩy hợp tác kinh tế, văn hoá, xã hội giữa các nước thành viên.", "a": true}, {"t": "Hiệp hội các quốc gia Đông Nam Á (ASEAN) thành lập tại Băng Cốc (Thái Lan).", "a": true}, {"t": "ASEAN đã đạt được sự đồng thuận trong giải quyết vấn đề tranh chấp ở Biển Đông.", "a": false}, {"t": "Sự ra đời của tổ chức ASEAN là biểu hiện của xu thế hoá hoãn Đông – Tây.", "a": false}]}, {"bai": "Bài 4", "num": "4", "stem": ["Cho đoạn tư liệu sau đây:", "“Hiệp ước thân thiện và hợp tác ở Đông Nam Á (thường được gọi là Hiệp ước Bali) đặt khuôn khổ cho một nền hòa bình lâu dài ở khu vực trên cơ sở tôn trọng độc lập, chủ quyền của nhau, không can thiệp vào công việc nội bộ của nhau, giải quyết các tranh chấp trong khu vực và kêu gọi hợp tác có hiệu quả trên các lĩnh vực công – nông nghiệp, thương mại và cải thiện cơ sở hạ tầng kinh tế vì lợi ích chung của các nước trong khu vực\".", "(Nguyễn Anh Thái, Lịch sử thế giới hiện đại, NXB Giáo dục, Hà Nội, 2002, tr.359)"], "items": [{"t": "Hiệp ước Bali là hiệp ước được kí kết giữa các nước ở khu vực Đông Nam Á.", "a": false}, {"t": "Hiệp ước Bali được kí kết đánh dấu bước ngoặt trong quá trình phát triển của ASEAN.", "a": true}, {"t": "Từ sau khi Hiệp ước Bali được kí kết, ở khu vực Đông Nam Á đã thiết lập quan hệ chính trị ổn định, mở rộng thành viên và từng bước nâng cao vị thế của ASEAN trên trường quốc tế.", "a": true}, {"t": "Hiệp ước Bali xác định nguyên tắc quan trọng duy nhất trong quan hệ giữa các nước ở khu vực Đông Nam Á là phải tôn trọng các quyền dân tộc cơ bản của nhau.", "a": false}]}, {"bai": "Bài 5", "num": "1", "stem": ["Đọc đoạn tư liệu sau đây:", "“Ý tưởng xây dựng cộng đồng ASEAN đã khởi nguồn từ khi ASEAN thành lập. Tuyên bố Băng Cốc (1967) đã nêu ra mục tiêu xây dựng một cộng đồng thịnh vượng và hoà bình ở Đông Nam Á.”", "(Trích SGKLS lớp 12 trang 25 - Bộ KNTN, NXB GDVN năm 2026)"], "items": [{"t": "Cộng đồng ASEAN được các nước lên ý tưởng xây dựng từ trước thập niên 50 của thế kỉ XX.", "a": false}, {"t": "Tuyên bố tại Băng Cốc (1967) là mục tiêu đầu tiên của Cộng đồng ASEAN.", "a": true}, {"t": "Tuyên bố Băng Cốc (1967) đã nêu ra mục tiêu xây dựng một cộng đồng thịnh vượng và hoà bình ở châu Á.", "a": false}, {"t": "Cộng đồng ASEAN ra đời có tác dụng thúc đẩy sự phát triển khu vực Đông Nam Á.", "a": true}]}, {"bai": "Bài 5", "num": "2", "stem": ["Đọc đoạn tư liệu sau đây:", "“Mục tiêu xây dựng cộng đồng ASEAN là đưa ASEAN trở thành một cộng đồng với 3 trụ cột có mức độ liên kết sâu rộng hơn, ràng buộc hơn trên cơ sở pháp lý là Hiến chương ASEAN, đồng thời mở rộng hợp tác với bên ngoài. Cộng đồng ASEAN sẽ được thành lập thành 3 trụ cột là: Hợp tác chính trị và an ninh, hợp tác kinh tế, hợp tác văn hoá - xã hội . Ba trụ cột được gắn kết chặt chẽ và cùng tăng cường cho mục đích đảm bảo hoà bình, ổn định lâu dài và cùng thịnh vượng trong khu vực. ”", "(Trích SGKLS lớp 12 trang 26 - Bộ KNTN, NXB GDVN năm 2026)"], "items": [{"t": "Cơ sở để xây dựng cộng đồng ASEAN là Hiến chương ASEAN.", "a": true}, {"t": "Cộng đồng ASEAN được thành lập với 4 trụ cột chính.", "a": false}, {"t": "Hợp tác chính trị và an ninh, hợp tác kinh tế, hợp tác văn hoá - xã hội là những trụ cột chính của cộng đồng ASEAN.", "a": true}, {"t": "Trụ cột của ASEAN tồn tại độc lập tách rời nhau.", "a": false}]}, {"bai": "Bài 5", "num": "3", "stem": ["Đọc đoạn tư liệu sau đây:", "“Cộng đồng chính trị an ninh ASEAN đã được xây dựng trên nền tảng những thành quả hợp tác chính trị an ninh đã đạt được nhằm mục tiêu tạo dựng môi trường hoà bình và an ninh khu vực, nâng hợp tác chính trị, an ninh lên một nấc thang mới cao hơn và chặt chẽ hơn trên cơ sở các nguyên tắc cơ bản của ASEAN.”", "(Trích SGKLS lớp 12 trang 27 - Bộ KNTN, NXB GDVN năm 2026)"], "items": [{"t": "Cộng đồng chính trị an ninh ASEAN đã được xây dựng trên nền tảng những thành quả hợp tác chính trị, đối ngoại chung.", "a": false}, {"t": "Mục tiêu chính trị của cộng đồng ASEAN là nhằm tạo dựng môi trường hoà bình và an ninh khu vực, nâng hợp tác chính trị.", "a": true}, {"t": "Mục tiêu chính trị của cộng đồng ASEAN dựa trên nguyên tắc chung sống hoà bình và sự nhất trí của các nước lớn.", "a": false}, {"t": "Cộng đồng chính trị an ninh ASEAN tạo điều kiện thúc đẩy các cộng đồng kinh tế, văn hoá xã hội trong tổ chức phát triển.", "a": true}]}, {"bai": "Bài 5", "num": "4", "stem": ["Đọc đoạn tư liệu sau đây:", "“Bên cạnh đó, những thách thức từ bên ngoài cũng tác động đến Cộng đồng ASEAN như: cạnh tranh ảnh hưởng của các nước lớn đối với khu vực, diễn biến phức tạp của tình hình Biển Đông và tình hình quốc tế, biến đổi khí hậu, ô nhiễm môi trường, dịch bệnh.... Để vượt qua những thách thức, các nước ASEAN đã và đang đẩy nhanh quá trình triển khai các kế hoạch đã đề ra vì lợi ích chung, lâu dài của cả cộng đồng.”", "(Sách giáo khoa Lịch sử 12, bộ Kết nối tri thức với cuộc sống, trang 30.)"], "items": [{"t": "Tư liệu trên nói về những thách thức mà ASEAN đang phải đối diện hiện nay.", "a": true}, {"t": "Để vượt qua thách thức, ASEAN không được liên kết với các nước ngoài khu vực.", "a": false}, {"t": "Ô nhiễm môi trường và dịch bệnh là hai thách thức lớn nhất mà ASEAN mặt đối.", "a": false}, {"t": "To vượt qua thách thức, các thành viên ASEAN cần hợp tác và đoàn kết.", "a": true}]}, {"bai": "Bài 5", "num": "5", "stem": ["Đọc đoạn tư liệu sau đây:", "“Hội nghị Cấp cao ASEAN lần thứ 37 tại Hà Nội (2020) đã nhất trí thông qua việc xây dựng Tầm nhìn Cộng đồng ASEAN sau năm 2025, hướng tới việc gắn kết chặt chẽ các nội dung hợp tác trên cả ba trụ cột (Cộng đồng Chính trị - An ninh, Cộng đồng Kinh tế và Cộng đồng Văn hóa - xã hội), đồng thời bổ sung những nội dung mới như: hợp tác về chuyển đổi số, phát triển nền kinh tế số, kinh tế xanh...”.", "(Sách giáo khoa Lịch sử 12. bộ Kết nối tri thức với cuộc sống, trang 29.)"], "items": [{"t": "Dến năm 2015, Cộng đồng ASEAN đã được thành lập với hợp tác ở ba trụ cột.", "a": true}, {"t": "Cộng đồng ASEAN là tổ chức thay thế cho Hiệp hội các quốc gia Đông Nam Á.", "a": false}, {"t": "Hợp tác Chính trị - an ninh là nội dung quan trọng nhất của Cộng đồng ASEAN", "a": false}, {"t": "Cộng đồng ASEAN đang xây dựng quá trình nhất thể hòa về chính trị, kinh tế.", "a": false}]}]};
-const $=s=>document.querySelector(s),app=$('#app');
-const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
-const cfg={mode:'practice',bai:['Bài 4','Bài 5'],type:['mc','tf'],count:0,sq:true,so:false,wo:false,auto:true,min:0};
-let S=null,timer=null;
-let AC=null,mute=false;try{mute=localStorage.getItem('mute')=='1'}catch(e){}
-const LS={get(k,d){try{const v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
-let W=LS.get('wrong',[]),ST=Object.assign({xp:0,done:0,right:0,best:0,streak:0,last:''},LS.get('st',{}));
-const lv=x=>Math.floor(Math.sqrt(x/60))+1;
-
-const playlist = [
-  { name: "🎵 Tìm Em", src: "https://cdn.jsdelivr.net/gh/cnhin6490-crypto/aaa@main/timem.mp3" },
-  { name: "🎵 Giải Cứu Thế Giới", src: "https://cdn.jsdelivr.net/gh/cnhin6490-crypto/aaa@main/giaicuu.mp3" }
-];
-
-function initMusicPlayer() {
-  const audio = $('#bg-music');
-  const select = $('#music-select');
-  const fileInput = $('#music-file-input');
-  const mtBtn = $('#mt');
-  const popup = $('#musicPopup');
-
-  if (!audio || !select) return;
-  if (select.children.length > 0) return;
-
-  select.innerHTML = playlist.map((item, index) => `<option value="${index}">${item.name}</option>`).join('');
-  audio.src = playlist[0].src;
-  audio.load();
-
-  // Bấm vào icon loa sẽ bật/tắt bảng chọn nhạc
-  mtBtn.addEventListener('click', (e) => {
-    e.stopPropagation();
-    popup.classList.toggle('show');
-  });
-
-  // Bấm ra ngoài thì ẩn bảng nhạc đi
-  document.addEventListener('click', (e) => {
-    if (!popup.contains(e.target) && e.target !== mtBtn) {
-      popup.classList.remove('show');
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ôn Luyện Sinh Học 12 - Trắc Nghiệm, Đúng/Sai & Trả Lời Ngắn</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      scroll-behavior: smooth;
     }
-  });
+    .custom-scrollbar::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background: rgba(148, 163, 184, 0.4);
+      border-radius: 9999px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+      background: rgba(148, 163, 184, 0.7);
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fadeIn {
+      animation: fadeIn 0.25s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-200 min-h-screen flex flex-col">
 
-  const tryAutoplay = () => {
-    audio.play().then(() => {
-      console.log("Nhạc tự động phát thành công!");
-    }).catch(() => {
-      console.log("Trình duyệt chặn autoplay, chờ người dùng tương tác...");
-      const unlockAudio = () => {
-        audio.play().catch(()=>{});
-        document.removeEventListener('click', unlockAudio);
-        document.removeEventListener('keydown', unlockAudio);
-      };
-      document.addEventListener('click', unlockAudio);
-      document.addEventListener('keydown', unlockAudio);
-    });
-  };
+  <!-- Thanh điều hướng & Thống kê cố định trên cùng -->
+  <header class="sticky top-0 z-40 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 shadow-sm">
+    <div class="max-w-5xl mx-auto px-3 sm:px-6 py-3">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <!-- Logo & Tiêu đề -->
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-xl bg-emerald-600 text-white flex items-center justify-center font-extrabold text-lg shadow-sm">
+            🧬
+          </div>
+          <div>
+            <h1 class="text-base sm:text-lg font-bold tracking-tight text-slate-900 dark:text-white leading-tight">
+              Ôn Luyện Sinh Học 12
+            </h1>
+            <p class="text-xs text-slate-500 dark:text-slate-400 hidden sm:block">
+              Chấm điểm tức thì • Giải thích chi tiết • Trộn đề thông minh
+            </p>
+          </div>
+        </div>
 
-  tryAutoplay();
+        <!-- Thanh thống kê nhanh -->
+        <div class="flex items-center gap-2 sm:gap-3 bg-slate-100 dark:bg-slate-800/90 px-3 py-1.5 rounded-xl border border-slate-200/80 dark:border-slate-700 text-xs sm:text-sm">
+          <div class="flex items-center gap-1" title="Số câu đã hoàn thành">
+            <span class="text-slate-500 dark:text-slate-400">Đã làm:</span>
+            <span id="stat-done" class="font-bold text-slate-900 dark:text-white">0/0</span>
+          </div>
+          <span class="text-slate-300 dark:text-slate-600">|</span>
+          <div class="flex items-center gap-1" title="Số câu trả lời đúng hoàn toàn">
+            <span class="text-slate-500 dark:text-slate-400">Đúng:</span>
+            <span id="stat-correct" class="font-bold text-emerald-600 dark:text-emerald-400">0</span>
+          </div>
+          <span class="text-slate-300 dark:text-slate-600">|</span>
+          <div class="flex items-center gap-1" title="Tỉ lệ chính xác">
+            <span id="stat-percent" class="font-bold text-blue-600 dark:text-blue-400">0%</span>
+          </div>
+        </div>
 
-  select.addEventListener('change', (e) => {
-    audio.src = playlist[e.target.value].src;
-    audio.load();
-    audio.play().catch(()=>{});
-  });
+        <!-- Nút Dark Mode & Làm lại -->
+        <div class="flex items-center gap-2">
+          <button id="btn-reset-all" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white shadow-sm transition cursor-pointer" title="Xóa kết quả hiện tại và tạo đề mới">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+            <span>Làm lại</span>
+          </button>
+          <button id="btn-theme" type="button" class="p-2 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 transition cursor-pointer" title="Đổi giao diện Sáng / Tối">
+            <svg id="icon-sun" class="w-5 h-5 hidden dark:block text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+            <svg id="icon-moon" class="w-5 h-5 block dark:hidden text-slate-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
 
-  audio.addEventListener('ended', () => {
-    let nextIdx = (parseInt(select.value) + 1) % playlist.length;
-    select.value = nextIdx;
-    audio.src = playlist[nextIdx].src;
-    audio.load();
-    audio.play().catch(()=>{});
-  });
+  <!-- Khu vực Bộ lọc & Tùy chọn -->
+    <main class="flex-1 max-w-5xl w-full mx-auto px-3 sm:px-6 py-5 space-y-5">
 
-  if (fileInput) {
-    fileInput.addEventListener('change', (e) => {
-      const files = e.target.files;
-      if (files.length > 0) {
-        for (let i = 0; i < files.length; i++) {
-          const fileURL = URL.createObjectURL(files[i]);
-          playlist.push({ name: "🎧 " + files[i].name, src: fileURL });
-        }
-        select.innerHTML = playlist.map((item, index) => `<option value="${index}">${item.name}</option>`).join('');
-        select.value = playlist.length - files.length;
-        audio.src = playlist[select.value].src;
-        audio.load();
-        audio.play().catch(()=>{});
-        toast("✨ Đã thêm nhạc thành công!");
+    <!-- Trình phát nhạc MP3 -->
+    <section class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-4 shadow-sm">
+      <h2 class="text-sm font-semibold text-slate-800 dark:text-slate-100 mb-3">🎵 Nhạc học tập</h2>
+      <div class="flex flex-wrap items-center gap-3">
+        <button id="btn-music-toggle" type="button" aria-label="Phát nhạc" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white font-semibold text-sm shadow-sm transition cursor-pointer">
+          ▶ Phát nhạc
+        </button>
+        <span id="music-track-name" class="text-sm text-slate-600 dark:text-slate-300">Đang tải danh sách nhạc...</span>
+      </div>
+      <p class="text-xs text-slate-500 dark:text-slate-400 mt-2">Nhạc sẽ tự chuyển bài khi phát hết. Nếu trình duyệt chặn tự phát, hãy bấm Play.</p>
+      <audio id="study-audio" autoplay preload="none" class="hidden"></audio>
+    </section>
+
+    <!-- Bảng điều khiển lọc bài, phần & trộn đề -->
+    <section class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-4 sm:p-5 shadow-sm space-y-4">
+      
+      <!-- Bước 1: Chọn Bài học -->
+      <div>
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400 flex items-center gap-1.5">
+            <span class="w-5 h-5 rounded-full bg-emerald-100 dark:bg-emerald-900/50 text-emerald-700 dark:text-emerald-300 inline-flex items-center justify-center text-xs">1</span>
+            Chọn bài học muốn ôn
+          </span>
+          <label class="inline-flex items-center gap-2 text-xs text-slate-600 dark:text-slate-400 cursor-pointer select-none">
+            <input type="checkbox" id="chk-multi-lesson" class="rounded text-emerald-600 focus:ring-emerald-500 w-4 h-4 cursor-pointer" />
+            <span>Chế độ chọn nhiều bài cùng lúc</span>
+          </label>
+        </div>
+
+        <div id="lesson-pills" class="flex flex-wrap gap-2">
+          <!-- Render bằng JS -->
+        </div>
+      </div>
+
+      <hr class="border-slate-100 dark:border-slate-800" />
+
+      <!-- Bước 2: Chọn Phần / Dạng câu hỏi -->
+      <div>
+        <div class="flex items-center justify-between mb-2.5">
+          <span class="text-xs font-bold uppercase tracking-wider text-blue-700 dark:text-blue-400 flex items-center gap-1.5">
+            <span class="w-5 h-5 rounded-full bg-blue-100 dark:bg-blue-900/50 text-blue-700 dark:text-blue-300 inline-flex items-center justify-center text-xs">2</span>
+            Chọn phần luyện tập (có thể bật/tắt từng phần)
+          </span>
+        </div>
+
+        <div id="part-pills" class="flex flex-wrap gap-2">
+          <!-- Render bằng JS -->
+        </div>
+      </div>
+
+      <hr class="border-slate-100 dark:border-slate-800" />
+
+      <!-- Bước 3: Các công tắc tính năng thông minh -->
+      <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
+        <div class="flex flex-wrap items-center gap-x-5 gap-y-2.5">
+          <!-- Trộn thứ tự câu hỏi -->
+          <label class="inline-flex items-center gap-2.5 cursor-pointer select-none">
+            <input type="checkbox" id="toggle-shuffle-q" class="sr-only peer" />
+            <div class="w-10 h-5 bg-slate-200 dark:bg-slate-700 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-slate-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-emerald-600 relative"></div>
+            <span class="text-xs sm:text-sm font-medium text-slate-700 dark:text-slate-300">Trộn thứ tự câu hỏi</span>
+          </label>
+
+          <!-- Trộn thứ tự đáp án A B C D -->
+          <label class="inline-flex items-center gap-2.5 cursor-pointer select-none">
+            <input type="checkbox" id="toggle-shuffle-opt" class="sr-only peer" />
+            <div class="w-10 h-5 bg-slate-200 dark:bg-slate-700 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-slate-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-emerald-600 relative"></div>
+            <span class="text-xs sm:text-sm font-medium text-slate-700 dark:text-slate-300">Đảo đáp án A, B, C, D</span>
+          </label>
+
+          <!-- Hiện giải thích ngay -->
+          <label class="inline-flex items-center gap-2.5 cursor-pointer select-none">
+            <input type="checkbox" id="toggle-explain" class="sr-only peer" checked />
+            <div class="w-10 h-5 bg-slate-200 dark:bg-slate-700 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-slate-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-blue-600 relative"></div>
+            <span class="text-xs sm:text-sm font-medium text-slate-700 dark:text-slate-300">Hiện giải thích khi làm xong</span>
+          </label>
+
+          <!-- Chỉ lọc câu làm sai -->
+          <label class="inline-flex items-center gap-2.5 cursor-pointer select-none">
+            <input type="checkbox" id="toggle-only-wrong" class="sr-only peer" />
+            <div class="w-10 h-5 bg-slate-200 dark:bg-slate-700 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-slate-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-rose-600 relative"></div>
+            <span class="text-xs sm:text-sm font-medium text-rose-600 dark:text-rose-400">Chỉ xem câu làm sai (<span id="wrong-count">0</span>)</span>
+          </label>
+        </div>
+
+        <button id="btn-reshuffle-now" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 transition cursor-pointer">
+          <span>🔀 Xáo trộn ngay</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Thông tin bộ đề đang hiển thị -->
+    <div class="flex flex-wrap items-center justify-between gap-2 px-1">
+      <div id="active-filter-summary" class="text-sm font-semibold text-slate-700 dark:text-slate-300">
+        Đang hiển thị tất cả câu hỏi
+      </div>
+      <div class="text-xs text-slate-500 dark:text-slate-400">
+        Mẹo: Bấm chọn đáp án để biết kết quả ngay lập tức!
+      </div>
+    </div>
+
+    <!-- Danh sách câu hỏi -->
+    <div id="questions-container" class="space-y-4">
+      <!-- Render bằng JS -->
+    </div>
+
+    <!-- Màn hình trống nếu lọc không có câu nào -->
+    <div id="empty-state" class="hidden bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-10 text-center space-y-3">
+      <div class="text-4xl">🎯</div>
+      <h3 class="text-lg font-bold text-slate-800 dark:text-slate-100">Không có câu hỏi nào khớp với bộ lọc hiện tại</h3>
+      <p class="text-sm text-slate-500 dark:text-slate-400 max-w-md mx-auto">
+        Hãy thử bật thêm phần ôn tập hoặc tắt chế độ "Chỉ xem câu làm sai" để tiếp tục luyện tập nhé!
+      </p>
+      <button id="btn-reset-filters" type="button" class="px-4 py-2 rounded-xl bg-emerald-600 text-white text-sm font-semibold hover:bg-emerald-700 transition cursor-pointer">
+        Hiển thị lại tất cả
+      </button>
+    </div>
+
+  </main>
+
+  <!-- Nút cuộn lên đầu trang -->
+  <button id="btn-scroll-top" type="button" class="fixed bottom-5 right-5 z-30 p-3 rounded-full bg-slate-800/90 dark:bg-slate-700/90 text-white shadow-lg hover:bg-emerald-600 transition opacity-0 pointer-events-none cursor-pointer" title="Lên đầu trang">
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 15l7-7 7 7"/></svg>
+  </button>
+
+  <footer class="border-t border-slate-200 dark:border-slate-800 py-4 text-center text-xs text-slate-500 dark:text-slate-400 mt-8">
+    Ứng dụng ôn luyện trắc nghiệm Sinh học 12 • Dữ liệu chuẩn hóa từ đề cương của bạn
+  </footer>
+
+  <script>
+    // =========================================================================
+    // 1. KHO SƠ ĐỒ SVG TRỰC QUAN CHO CÁC CÂU HỎI CÓ HÌNH ẢNH TRONG ĐỀ
+    // =========================================================================
+    const SVG_DIAGRAMS = {
+      // Bài 1 - Phần III - Câu 1: Cấu trúc đoạn polynucleotide đánh số 1, 2, 3, 4
+      bai1_p3_q1: `
+        <div class="my-3 p-3 bg-slate-50 dark:bg-slate-800/70 rounded-xl border border-slate-200 dark:border-slate-700 flex flex-col items-center">
+          <svg viewBox="0 0 360 290" class="w-full max-w-sm h-auto text-slate-800 dark:text-slate-200">
+            <!-- Đường nối xương sống -->
+            <line x1="190" y1="20" x2="190" y2="275" stroke="currentColor" stroke-width="2" stroke-dasharray="3,3" opacity="0.3"/>
+            
+            <!-- Nucleotide 1 -->
+            <polygon points="175,35 190,22 205,35 200,52 180,52" fill="#94a3b8" stroke="currentColor" stroke-width="1.8"/>
+            <line x1="175" y1="35" x2="145" y2="45" stroke="currentColor" stroke-width="1.8"/>
+            <polygon points="120,35 133,28 145,35 145,50 133,57 120,50" fill="#ffffff" stroke="currentColor" stroke-width="1.8"/>
+            <line x1="200" y1="52" x2="215" y2="65" stroke="currentColor" stroke-width="1.8"/>
+            <circle cx="215" cy="74" r="9" fill="#e2e8f0" stroke="currentColor" stroke-width="1.8"/>
+
+            <!-- Khung nét đứt số 1 (chỉ đường + phosphate sai vị trí) -->
+            <rect x="168" y="16" width="58" height="68" rx="6" fill="none" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="4,3"/>
+            <text x="115" y="24" font-size="14" font-weight="bold" fill="#ef4444">1</text>
+            <line x1="126" y1="20" x2="166" y2="25" stroke="#ef4444" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+            <!-- Nucleotide 2 -->
+            <line x1="215" y1="83" x2="198" y2="95" stroke="currentColor" stroke-width="1.8"/>
+            <polygon points="175,105 190,92 205,105 200,122 180,122" fill="#94a3b8" stroke="currentColor" stroke-width="1.8"/>
+            <line x1="175" y1="105" x2="145" y2="115" stroke="currentColor" stroke-width="1.8"/>
+            <polygon points="120,105 133,98 145,105 145,120 133,127 120,120" fill="#ffffff" stroke="currentColor" stroke-width="1.8"/>
+            <line x1="200" y1="122" x2="215" y2="135" stroke="currentColor" stroke-width="1.8"/>
+            <circle cx="215" cy="144" r="9" fill="#e2e8f0" stroke="currentColor" stroke-width="1.8"/>
+
+            <!-- Khung nét đứt số 2 (chỉ 2 base nitrogen) -->
+            <rect x="112" y="23" width="40" height="108" rx="6" fill="none" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="4,3"/>
+            <text x="65" y="82" font-size="14" font-weight="bold" fill="#f59e0b">2</text>
+            <line x1="78" y1="78" x2="110" y2="78" stroke="#f59e0b" stroke-width="1.5"/>
+
+            <!-- Nucleotide 3 -->
+            <line x1="215" y1="153" x2="198" y2="165" stroke="currentColor" stroke-width="1.8"/>
+            <polygon points="175,175 190,162 205,175 200,192 180,192" fill="#94a3b8" stroke="currentColor" stroke-width="1.8"/>
+            <line x1="175" y1="175" x2="148" y2="185" stroke="currentColor" stroke-width="1.8"/>
+            <!-- Base vòng đôi -->
+            <polygon points="105,172 118,165 131,172 131,187 118,194 105,187" fill="#ffffff" stroke="currentColor" stroke-width="1.8"/>
+            <polygon points="131,172 145,176 148,189 136,196 131,187" fill="#ffffff" stroke="currentColor" stroke-width="1.8"/>
+            <line x1="200" y1="192" x2="215" y2="205" stroke="currentColor" stroke-width="1.8"/>
+            <circle cx="215" cy="214" r="9" fill="#e2e8f0" stroke="currentColor" stroke-width="1.8"/>
+
+            <!-- Khung nét đứt số 3 (chỉ đường + phosphate) -->
+            <rect x="168" y="156" width="58" height="68" rx="6" fill="none" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="4,3"/>
+            <text x="115" y="152" font-size="14" font-weight="bold" fill="#3b82f6">3</text>
+            <line x1="127" y1="149" x2="166" y2="162" stroke="#3b82f6" stroke-width="1.5"/>
+
+            <!-- Nucleotide 4 (Chuẩn 1 nucleotide hoàn chỉnh: Base + Đường + Phosphate) -->
+            <line x1="215" y1="223" x2="198" y2="233" stroke="currentColor" stroke-width="1.8"/>
+            <polygon points="175,242 190,230 205,242 200,258 180,258" fill="#94a3b8" stroke="currentColor" stroke-width="1.8"/>
+            <line x1="175" y1="242" x2="145" y2="252" stroke="currentColor" stroke-width="1.8"/>
+            <polygon points="120,242 133,235 145,242 145,257 133,264 120,257" fill="#ffffff" stroke="currentColor" stroke-width="1.8"/>
+            <line x1="200" y1="258" x2="215" y2="268" stroke="currentColor" stroke-width="1.8"/>
+            <circle cx="215" cy="274" r="9" fill="#e2e8f0" stroke="currentColor" stroke-width="1.8"/>
+
+            <!-- Khung nét đứt số 4 -->
+            <rect x="112" y="226" width="116" height="58" rx="8" fill="none" stroke="#10b981" stroke-width="2" stroke-dasharray="5,3"/>
+            <text x="65" y="256" font-size="15" font-weight="bold" fill="#10b981">4</text>
+            <line x1="78" y1="252" x2="110" y2="252" stroke="#10b981" stroke-width="2"/>
+          </svg>
+          <span class="text-xs text-slate-500 dark:text-slate-400 mt-1">Hình minh họa đoạn mạch polynucleotide (hình tròn: nhóm phosphate, ngũ giác: đường 5C, lục giác: base)</span>
+        </div>
+      `,
+
+      // Bài 1 - Phần III - Câu 2: Đoạn DNA mạch kép T - G - T - C - A
+      bai1_p3_q2: `
+        <div class="my-3 p-3 bg-slate-50 dark:bg-slate-800/70 rounded-xl border border-slate-200 dark:border-slate-700 flex flex-col items-center">
+          <svg viewBox="0 0 420 175" class="w-full max-w-md h-auto text-slate-800 dark:text-slate-200">
+            <!-- Khung xương mạch trên -->
+            <rect x="20" y="15" width="380" height="22" rx="4" fill="#e2e8f0" stroke="currentColor" stroke-width="1.8"/>
+            <!-- Khung xương mạch dưới -->
+            <rect x="20" y="138" width="380" height="22" rx="4" fill="#e2e8f0" stroke="currentColor" stroke-width="1.8"/>
+
+            <!-- Cặp 1: T - ? (A) -->
+            <polygon points="48,37 72,37 72,72 60,84 48,72" fill="#fef3c7" stroke="#0f172a" stroke-width="1.8"/>
+            <text x="60" y="63" text-anchor="middle" font-size="15" font-weight="bold" fill="#0f172a">T</text>
+            <polygon points="48,138 48,92 60,104 72,92 72,138" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+            <text x="60" y="124" text-anchor="middle" font-size="13" font-weight="bold" fill="#64748b">?</text>
+
+            <!-- Cặp 2: G - ? (C) -->
+            <polygon points="123,37 147,37 147,82 135,92 123,82" fill="#dbeafe" stroke="#0f172a" stroke-width="1.8"/>
+            <text x="135" y="68" text-anchor="middle" font-size="15" font-weight="bold" fill="#0f172a">G</text>
+            <polygon points="123,138 123,100 135,90 147,100 147,138" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+            <text x="135" y="124" text-anchor="middle" font-size="13" font-weight="bold" fill="#64748b">?</text>
+
+            <!-- Cặp 3: T - ? (A) -->
+            <polygon points="198,37 222,37 222,72 210,84 198,72" fill="#fef3c7" stroke="#0f172a" stroke-width="1.8"/>
+            <text x="210" y="63" text-anchor="middle" font-size="15" font-weight="bold" fill="#0f172a">T</text>
+            <polygon points="198,138 198,92 210,104 222,92 222,138" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+            <text x="210" y="124" text-anchor="middle" font-size="13" font-weight="bold" fill="#64748b">?</text>
+
+            <!-- Cặp 4: C - ? (G) -->
+            <polygon points="273,37 297,37 297,72 285,84 273,72" fill="#dcfce7" stroke="#0f172a" stroke-width="1.8"/>
+            <text x="285" y="63" text-anchor="middle" font-size="15" font-weight="bold" fill="#0f172a">C</text>
+            <polygon points="273,138 273,92 285,104 297,92 297,138" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+            <text x="285" y="124" text-anchor="middle" font-size="13" font-weight="bold" fill="#64748b">?</text>
+
+            <!-- Cặp 5: A - ? (T) -->
+            <polygon points="348,37 372,37 372,82 360,92 348,82" fill="#fce7f3" stroke="#0f172a" stroke-width="1.8"/>
+            <text x="360" y="68" text-anchor="middle" font-size="15" font-weight="bold" fill="#0f172a">A</text>
+            <polygon points="348,138 348,100 360,90 372,100 372,138" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+            <text x="360" y="124" text-anchor="middle" font-size="13" font-weight="bold" fill="#64748b">?</text>
+          </svg>
+          <span class="text-xs text-slate-500 dark:text-slate-400 mt-1">Sơ đồ đoạn phân tử DNA mạch kép với trình tự mạch trên: T - G - T - C - A</span>
+        </div>
+      `,
+
+      // Bài 2 - Phần III - Câu 3: Gene 1, Gene 2 tạo protein; Gene 3 tạo tRNA
+      bai2_p3_q3: `
+        <div class="my-3 p-3 bg-slate-50 dark:bg-slate-800/70 rounded-xl border border-slate-200 dark:border-slate-700 flex flex-col items-center">
+          <svg viewBox="0 0 460 220" class="w-full max-w-lg h-auto text-slate-800 dark:text-slate-200">
+            <!-- Nhãn DNA -->
+            <text x="28" y="34" font-size="15" font-weight="bold" fill="currentColor">DNA</text>
+            <!-- Thanh DNA nền -->
+            <rect x="75" y="22" width="360" height="14" rx="3" fill="#cbd5e1"/>
+            
+            <!-- Gene 1 -->
+            <rect x="85" y="22" width="75" height="14" fill="#1e3a8a"/>
+            <text x="122" y="15" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">Gene 1</text>
+            
+            <!-- Gene 2 -->
+            <rect x="215" y="22" width="75" height="14" fill="#dc2626"/>
+            <text x="252" y="15" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">Gene 2</text>
+
+            <!-- Gene 3 -->
+            <rect x="345" y="22" width="75" height="14" fill="#334155"/>
+            <text x="382" y="15" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">Gene 3</text>
+
+            <!-- Mũi tên Phiên mã -->
+            <line x1="122" y1="42" x2="122" y2="85" stroke="currentColor" stroke-width="1.8"/>
+            <polygon points="118,82 126,82 122,90" fill="currentColor"/>
+            <text x="130" y="68" font-size="12" fill="currentColor">Phiên mã</text>
+
+            <line x1="252" y1="42" x2="252" y2="85" stroke="currentColor" stroke-width="1.8"/>
+            <polygon points="248,82 256,82 252,90" fill="currentColor"/>
+            <text x="260" y="68" font-size="12" fill="currentColor">Phiên mã</text>
+
+            <line x1="382" y1="42" x2="382" y2="85" stroke="currentColor" stroke-width="1.8"/>
+            <polygon points="378,82 386,82 382,90" fill="currentColor"/>
+            <text x="390" y="68" font-size="12" fill="currentColor">Phiên mã</text>
+
+            <!-- mRNA 1 -->
+            <text x="65" y="102" font-size="12" font-weight="600" fill="currentColor">mRNA</text>
+            <path d="M 85 112 Q 105 102 122 112 T 160 112" fill="none" stroke="#1e3a8a" stroke-width="2.5"/>
+
+            <!-- mRNA 2 -->
+            <text x="195" y="102" font-size="12" font-weight="600" fill="currentColor">mRNA</text>
+            <path d="M 215 112 Q 235 102 252 112 T 290 112" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+
+            <!-- tRNA hình cỏ 3 lá ở Gene 3 -->
+            <path d="M 378 96 L 378 112 A 10 10 0 1 0 368 122 L 378 122 L 378 132 A 10 10 0 1 0 388 132 L 388 122 L 398 122 A 10 10 0 1 0 388 112 L 388 96" fill="none" stroke="currentColor" stroke-width="2"/>
+            <text x="382" y="162" text-anchor="middle" font-size="12" font-weight="600" fill="currentColor">tRNA</text>
+
+            <!-- Mũi tên Dịch mã cho Gene 1 & 2 -->
+            <line x1="122" y1="122" x2="122" y2="165" stroke="currentColor" stroke-width="1.8"/>
+            <polygon points="118,162 126,162 122,170" fill="currentColor"/>
+            <text x="130" y="148" font-size="12" fill="currentColor">Dịch mã</text>
+
+            <line x1="252" y1="122" x2="252" y2="165" stroke="currentColor" stroke-width="1.8"/>
+            <polygon points="248,162 256,162 252,170" fill="currentColor"/>
+            <text x="260" y="148" font-size="12" fill="currentColor">Dịch mã</text>
+
+            <!-- Sản phẩm Protein -->
+            <circle cx="122" cy="192" r="18" fill="#1e3a8a"/>
+            <text x="122" y="218" text-anchor="middle" font-size="11" fill="currentColor">Protein 1</text>
+
+            <circle cx="252" cy="192" r="18" fill="#dc2626"/>
+            <text x="252" y="218" text-anchor="middle" font-size="11" fill="currentColor">Protein 2</text>
+          </svg>
+        </div>
+      `,
+
+      // Bài 3 - Phần III - Câu 3: 4 hình trật tự operon Lac
+      bai3_p3_q3: `
+        <div class="my-3 p-3 bg-slate-50 dark:bg-slate-800/70 rounded-xl border border-slate-200 dark:border-slate-700">
+          <svg viewBox="0 0 540 185" class="w-full h-auto text-slate-800 dark:text-slate-200">
+            <!-- Hình 1: P - O - lacZ - lacY - lacA -->
+            <g transform="translate(15, 22)">
+              <text x="22" y="-6" text-anchor="middle" font-size="12" font-weight="bold" fill="currentColor">P</text>
+              <rect x="0" y="0" width="45" height="18" fill="#1e293b" stroke="currentColor" stroke-width="1.2"/>
+              <text x="67" y="-6" text-anchor="middle" font-size="12" font-weight="bold" fill="currentColor">O</text>
+              <rect x="45" y="0" width="45" height="18" fill="#cbd5e1" stroke="currentColor" stroke-width="1.2"/>
+              <text x="112" y="-6" text-anchor="middle" font-size="12" font-style="italic" fill="currentColor">lacZ</text>
+              <rect x="90" y="0" width="45" height="18" fill="#ffffff" stroke="#0f172a" stroke-width="1.2"/>
+              <text x="157" y="-6" text-anchor="middle" font-size="12" font-style="italic" fill="currentColor">lacY</text>
+              <rect x="135" y="0" width="45" height="18" fill="#ffffff" stroke="#0f172a" stroke-width="1.2"/>
+              <text x="202" y="-6" text-anchor="middle" font-size="12" font-style="italic" fill="currentColor">lacA</text>
+              <rect x="180" y="0" width="45" height="18" fill="#ffffff" stroke="#0f172a" stroke-width="1.2"/>
+              <text x="112" y="38" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">Hình 1</text>
+            </g>
+
+            <!-- Hình 2: O - P - lacZ - lacY - lacA -->
+            <g transform="translate(295, 22)">
+              <text x="22" y="-6" text-anchor="middle" font-size="12" font-weight="bold" fill="currentColor">O</text>
+              <rect x="0" y="0" width="45" height="18" fill="#cbd5e1" stroke="currentColor" stroke-width="1.2"/>
+              <text x="67" y="-6" text-anchor="middle" font-size="12" font-weight="bold" fill="currentColor">P</text>
+              <rect x="45" y="0" width="45" height="18" fill="#1e293b" stroke="currentColor" stroke-width="1.2"/>
+              <text x="112" y="-6" text-anchor="middle" font-size="12" font-style="italic" fill="currentColor">lacZ</text>
+              <rect x="90" y="0" width="45" height="18" fill="#ffffff" stroke="#0f172a" stroke-width="1.2"/>
+              <text x="157" y="-6" text-anchor="middle" font-size="12" font-style="italic" fill="currentColor">lacY</text>
+              <rect x="135" y="0" width="45" height="18" fill="#ffffff" stroke="#0f172a" stroke-width="1.2"/>
+              <text x="202" y="-6" text-anchor="middle" font-size="12" font-style="italic" fill="currentColor">lacA</text>
+              <rect x="180" y="0" width="45" height="18" fill="#ffffff" stroke="#0f172a" stroke-width="1.2"/>
+              <text x="112" y="38" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">Hình 2</text>
+            </g>
+
+            <!-- Hình 3: lacY - lacZ - O - lacA - P -->
+            <g transform="translate(15, 112)">
+              <text x="22" y="-6" text-anchor="middle" font-size="12" font-style="italic" fill="currentColor">lacY</text>
+              <rect x="0" y="0" width="45" height="18" fill="#ffffff" stroke="#0f172a" stroke-width="1.2"/>
+              <text x="67" y="-6" text-anchor="middle" font-size="12" font-style="italic" fill="currentColor">lacZ</text>
+              <rect x="45" y="0" width="45" height="18" fill="#ffffff" stroke="#0f172a" stroke-width="1.2"/>
+              <text x="112" y="-6" text-anchor="middle" font-size="12" font-weight="bold" fill="currentColor">O</text>
+              <rect x="90" y="0" width="45" height="18" fill="#cbd5e1" stroke="currentColor" stroke-width="1.2"/>
+              <text x="157" y="-6" text-anchor="middle" font-size="12" font-style="italic" fill="currentColor">lacA</text>
+              <rect x="135" y="0" width="45" height="18" fill="#ffffff" stroke="#0f172a" stroke-width="1.2"/>
+              <text x="202" y="-6" text-anchor="middle" font-size="12" font-weight="bold" fill="currentColor">P</text>
+              <rect x="180" y="0" width="45" height="18" fill="#1e293b" stroke="currentColor" stroke-width="1.2"/>
+              <text x="112" y="38" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">Hình 3</text>
+            </g>
+
+            <!-- Hình 4: lacA - lacY - lacZ - O - P -->
+            <g transform="translate(295, 112)">
+              <text x="22" y="-6" text-anchor="middle" font-size="12" font-style="italic" fill="currentColor">lacA</text>
+              <rect x="0" y="0" width="45" height="18" fill="#ffffff" stroke="#0f172a" stroke-width="1.2"/>
+              <text x="67" y="-6" text-anchor="middle" font-size="12" font-style="italic" fill="currentColor">lacY</text>
+              <rect x="45" y="0" width="45" height="18" fill="#ffffff" stroke="#0f172a" stroke-width="1.2"/>
+              <text x="112" y="-6" text-anchor="middle" font-size="12" font-style="italic" fill="currentColor">lacZ</text>
+              <rect x="90" y="0" width="45" height="18" fill="#ffffff" stroke="#0f172a" stroke-width="1.2"/>
+              <text x="157" y="-6" text-anchor="middle" font-size="12" font-weight="bold" fill="currentColor">O</text>
+              <rect x="135" y="0" width="45" height="18" fill="#cbd5e1" stroke="currentColor" stroke-width="1.2"/>
+              <text x="202" y="-6" text-anchor="middle" font-size="12" font-weight="bold" fill="currentColor">P</text>
+              <rect x="180" y="0" width="45" height="18" fill="#1e293b" stroke="currentColor" stroke-width="1.2"/>
+              <text x="112" y="38" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">Hình 4</text>
+            </g>
+          </svg>
+        </div>
+      `,
+
+      // Bài 7 - Phần III - Câu 3: Quá trình nhân đôi của cặp NST tương đồng
+      bai7_p3_q3: `
+        <div class="my-3 p-3 bg-slate-50 dark:bg-slate-800/70 rounded-xl border border-slate-200 dark:border-slate-700 flex flex-col items-center">
+          <svg viewBox="0 0 440 230" class="w-full max-w-md h-auto text-slate-800 dark:text-slate-200">
+            <!-- Số 1: Cặp NST đơn tương đồng -->
+            <text x="80" y="22" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">1</text>
+            <path d="M 62 34 L 62 28 L 98 28 L 98 34" fill="none" stroke="currentColor" stroke-width="1.4"/>
+            <line x1="80" y1="25" x2="80" y2="28" stroke="currentColor" stroke-width="1.4"/>
+
+            <!-- NST đơn trái -->
+            <path d="M 56 42 C 56 36, 66 36, 66 42 L 66 95 C 62 100, 62 105, 66 110 L 66 175 C 66 181, 56 181, 56 175 L 56 110 C 60 105, 60 100, 56 95 Z" fill="#ffffff" stroke="#0f172a" stroke-width="1.6"/>
+            <circle cx="61" cy="102" r="4" fill="#cbd5e1" stroke="#0f172a" stroke-width="1.4"/>
+
+            <!-- NST đơn phải -->
+            <path d="M 94 42 C 94 36, 104 36, 104 42 L 104 95 C 100 100, 100 105, 104 110 L 104 175 C 104 181, 94 181, 94 175 L 94 110 C 98 105, 98 100, 94 95 Z" fill="#ffffff" stroke="#0f172a" stroke-width="1.6"/>
+            <circle cx="99" cy="102" r="4" fill="#fef08a" stroke="#0f172a" stroke-width="1.4"/>
+
+            <!-- Chú thích số 2 chỉ vào tâm động -->
+            <line x1="103" y1="104" x2="145" y2="145" stroke="#ef4444" stroke-width="1.8"/>
+            <text x="150" y="158" font-size="14" font-weight="bold" fill="#ef4444">2</text>
+
+            <!-- Mũi tên Nhân đôi -->
+            <text x="195" y="96" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">Nhân đôi</text>
+            <line x1="150" y1="105" x2="235" y2="105" stroke="currentColor" stroke-width="2"/>
+            <polygon points="232,100 242,105 232,110" fill="currentColor"/>
+
+            <!-- Số 3: Cặp NST kép tương đồng -->
+            <text x="325" y="22" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">3</text>
+            <path d="M 285 34 L 285 28 L 365 28 L 365 34" fill="none" stroke="currentColor" stroke-width="1.4"/>
+            <line x1="325" y1="25" x2="325" y2="28" stroke="currentColor" stroke-width="1.4"/>
+
+            <!-- NST kép trái (chữ X) -->
+            <path d="M 268 42 C 268 36, 277 36, 277 42 L 283 96 L 289 42 C 289 36, 298 36, 298 42 L 290 102 L 298 175 C 298 181, 289 181, 289 175 L 283 110 L 277 175 C 277 181, 268 181, 268 175 L 276 102 Z" fill="#ffffff" stroke="#0f172a" stroke-width="1.6"/>
+            <circle cx="283" cy="102" r="5" fill="#cbd5e1" stroke="#0f172a" stroke-width="1.4"/>
+
+            <!-- NST kép phải (chữ X) -->
+            <path d="M 352 42 C 352 36, 361 36, 361 42 L 367 96 L 373 42 C 373 36, 382 36, 382 42 L 374 102 L 382 175 C 382 181, 373 181, 373 175 L 367 110 L 361 175 C 361 181, 352 181, 352 175 L 360 102 Z" fill="#ffffff" stroke="#0f172a" stroke-width="1.6"/>
+            <circle cx="367" cy="102" r="5" fill="#cbd5e1" stroke="#0f172a" stroke-width="1.4"/>
+
+            <!-- Số 4 & 5: Hai chromatid chị em -->
+            <path d="M 271 184 L 271 190 L 295 190 L 295 184" fill="none" stroke="currentColor" stroke-width="1.4"/>
+            <text x="283" y="207" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">4</text>
+
+            <path d="M 355 184 L 355 190 L 379 190 L 379 184" fill="none" stroke="currentColor" stroke-width="1.4"/>
+            <text x="367" y="207" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">5</text>
+          </svg>
+        </div>
+      `
+    };
+
+    // =========================================================================
+    // 2. CƠ SỞ DỮ LIỆU ĐẦY ĐỦ 100% TỪ FILE BAKHI.DOCX
+    // =========================================================================
+    const LESSONS = [
+      { id: 1, short: "Bài 1", title: "Bài 1: DNA – Cơ chế tái bản" },
+      { id: 2, short: "Bài 2", title: "Bài 2: Gene – Hệ gene – Truyền đạt TTDT" },
+      { id: 3, short: "Bài 3", title: "Bài 3: Điều hòa biểu hiện gene" },
+      { id: 4, short: "Bài 4", title: "Bài 4: Đột biến gene" },
+      { id: 5, short: "Bài 5", title: "Bài 5: Công nghệ gene" },
+      { id: 7, short: "Bài 7", title: "Bài 7: Cấu trúc – Chức năng NST" }
+    ];
+
+    const PARTS = [
+      { id: 1, short: "Phần I: Trắc nghiệm", full: "Phần I: Trắc nghiệm nhiều lựa chọn" },
+      { id: 2, short: "Phần II: Đúng - Sai", full: "Phần II: Trắc nghiệm Đúng - Sai" },
+      { id: 3, short: "Phần III: Trả lời ngắn", full: "Phần III: Trả lời ngắn" }
+    ];
+
+    const QUESTIONS = [
+      // ==================== BÀI 1 ====================
+      // Phần I
+      {
+        id: "b1_p1_1", lesson: 1, part: 1, origNum: 1,
+        question: "Đơn phân của DNA là",
+        options: ["glucose.", "nucleotide.", "amino acid.", "nucleosome."],
+        correct: 1,
+        explanation: "DNA là đại phân tử hữu cơ được cấu tạo theo nguyên tắc đa phân, đơn phân là các nucleotide (gồm 4 loại A, T, G, C)."
+      },
+      {
+        id: "b1_p1_2", lesson: 1, part: 1, origNum: 2,
+        question: "Loại nucleotide nào sau đây không phải là đơn phân cấu tạo nên phân tử DNA?",
+        options: ["Adenine (A).", "Thymine (T).", "Uracil (U).", "Cytosine (C)."],
+        correct: 2,
+        explanation: "DNA chỉ có 4 loại đơn phân là A, T, G, C. Uracil (U) là đơn phân đặc trưng của RNA."
+      },
+      {
+        id: "b1_p1_3", lesson: 1, part: 1, origNum: 3,
+        question: "Chức năng của phân tử DNA là",
+        options: [
+          "cấu trúc nên màng tế bào và các bào quan.",
+          "mang thông tin di truyền, bảo quản và truyền đạt thông tin di truyền.",
+          "cấu trúc nên enzyme, hormone, kháng thể.",
+          "cấu trúc nên tính trạng trên cơ thể sinh vật."
+        ],
+        correct: 1,
+        explanation: "DNA giữ vai trò mang, bảo quản và truyền đạt thông tin di truyền qua các thế hệ tế bào và cơ thể."
+      },
+      {
+        id: "b1_p1_4", lesson: 1, part: 1, origNum: 4,
+        question: "Mỗi DNA con sau tái bản đều có một mạch của DNA mẹ, mạch còn lại được hình thành từ các nucleotide tự do. Đây là cơ sở của nguyên tắc",
+        options: ["bổ sung.", "bán bảo toàn.", "bổ sung và bảo toàn.", "bổ sung và bán bảo toàn."],
+        correct: 1,
+        explanation: "Nguyên tắc bán bảo toàn (giữ lại một nửa) nghĩa là mỗi DNA con giữ lại 1 mạch cũ của mẹ và tổng hợp 1 mạch mới."
+      },
+      {
+        id: "b1_p1_5", lesson: 1, part: 1, origNum: 5,
+        question: "Trong quá trình tái bản DNA, các đoạn Okazaki được nối lại với nhau thành mạch liên tục nhờ enzyme nối, enzyme nối đó là",
+        options: ["DNA girase.", "DNA polymerase.", "Helicase.", "DNA ligase."],
+        correct: 3,
+        explanation: "Enzyme DNA ligase xúc tác hình thành liên kết phosphodiester để nối các đoạn Okazaki thành mạch DNA hoàn chỉnh."
+      },
+      {
+        id: "b1_p1_6", lesson: 1, part: 1, origNum: 6,
+        question: "Quá trình tái bản DNA được thực hiện theo nguyên tắc nào?",
+        options: [
+          "Nguyên tắc bổ sung.",
+          "Nguyên tắc bảo toàn.",
+          "Nguyên tắc bổ sung và nguyên tắc bán bảo toàn.",
+          "Nguyên tắc bổ sung và nguyên tắc bảo toàn."
+        ],
+        correct: 2,
+        explanation: "Tái bản DNA diễn ra theo 2 nguyên tắc cơ bản: nguyên tắc bổ sung (A-T, G-C) và nguyên tắc bán bảo toàn."
+      },
+      {
+        id: "b1_p1_7", lesson: 1, part: 1, origNum: 7,
+        question: "Vai trò của enzyme DNA polymerase trong quá trình tái bản DNA là",
+        options: [
+          "tháo xoắn phân tử DNA.",
+          "lắp ráp các nucleotide tự do theo nguyên tắc bổ sung với mỗi mạch khuôn của DNA.",
+          "bẻ gãy các liên kết hydrogen giữa hai mạch của DNA.",
+          "nối các đoạn Okazaki với nhau."
+        ],
+        correct: 1,
+        explanation: "DNA polymerase có nhiệm vụ kéo dài mạch mới bằng cách gắn các nucleotide tự do theo nguyên tắc bổ sung với mạch khuôn."
+      },
+      {
+        id: "b1_p1_8", lesson: 1, part: 1, origNum: 8,
+        question: "Trong phân tử DNA mạch kép, các nucleotide giữa hai mạch đơn liên kết với nhau bằng liên kết hydrogen theo nguyên tắc bổ sung. Phát biểu nào sau đây đúng?",
+        options: [
+          "A liên kết với T bằng 3 liên kết hydrogen.",
+          "G liên kết với C bằng 2 liên kết hydrogen.",
+          "A liên kết với T bằng 2 liên kết hydrogen.",
+          "A liên kết với U bằng 2 liên kết hydrogen."
+        ],
+        correct: 2,
+        explanation: "Theo nguyên tắc bổ sung trong DNA: A liên kết với T bằng 2 liên kết hydrogen, còn G liên kết với C bằng 3 liên kết hydrogen."
+      },
+      {
+        id: "b1_p1_9", lesson: 1, part: 1, origNum: 9,
+        question: "Quá trình tái bản DNA diễn ra chủ yếu ở giai đoạn nào trong chu kỳ tế bào?",
+        options: [
+          "Pha G1 của kỳ trung gian.",
+          "Pha S của kỳ trung gian.",
+          "Pha G2 của kỳ trung gian.",
+          "Kỳ đầu của quá trình phân bào."
+        ],
+        correct: 1,
+        explanation: "Trong chu kì tế bào, DNA nhân đôi (tái bản) diễn ra ở pha S (tổng hợp) thuộc kì trung gian."
+      },
+      {
+        id: "b1_p1_10", lesson: 1, part: 1, origNum: 10,
+        question: "Trong quá trình nhân đôi DNA, enzyme ligase có vai trò gì?",
+        options: [
+          "Tháo xoắn phân tử DNA mẹ.",
+          "Tổng hợp đoạn mồi RNA.",
+          "Lắp ráp các nucleotide tự do vào mạch khuôn.",
+          "Nối các đoạn Okazaki lại với nhau tạo thành mạch liên tục."
+        ],
+        correct: 3,
+        explanation: "Enzyme ligase nối các đoạn Okazaki trên mạch tổng hợp gián đoạn thành mạch polynucleotide hoàn chỉnh."
+      },
+      {
+        id: "b1_p1_11", lesson: 1, part: 1, origNum: 11,
+        question: "Đặc điểm nào sau đây chứng tỏ quá trình nhân đôi DNA diễn ra theo nguyên tắc bán bảo toàn?",
+        options: [
+          "Mạch mới luôn được tổng hợp theo chiều 5' đến 3'.",
+          "Hai phân tử DNA con tạo ra hoàn toàn giống nhau và giống phân tử DNA mẹ.",
+          "Trong mỗi phân tử DNA con, có một mạch của DNA mẹ và một mạch mới được tổng hợp.",
+          "Sự nhân đôi xảy ra trên nhiều đơn vị tái bản cùng lúc ở sinh vật nhân thực."
+        ],
+        correct: 2,
+        explanation: "Bán bảo toàn nghĩa là giữ lại một nửa: mỗi DNA con gồm 1 mạch cũ từ mẹ và 1 mạch mới tổng hợp."
+      },
+      {
+        id: "b1_p1_12", lesson: 1, part: 1, origNum: 12,
+        question: "Khái niệm đoạn Okazaki dùng để chỉ:",
+        options: [
+          "Các đoạn RNA mồi được tổng hợp đầu tiên trên cả hai mạch khuôn.",
+          "Các đoạn polynucleotide ngắn được tổng hợp gián đoạn trên mạch khuôn có chiều 5′ → 3′.",
+          "Các đoạn protein giữ cho chạc chữ Y không bị đóng xoắn trở lại.",
+          "Các đoạn DNA bị đứt gãy do tác động của tia tử ngoại."
+        ],
+        correct: 1,
+        explanation: "Vì DNA polymerase chỉ tổng hợp mạch mới theo chiều 5'→3' nên trên mạch khuôn 5'→3', mạch mới được tổng hợp ngắt quãng thành từng đoạn ngắn gọi là đoạn Okazaki."
+      },
+      {
+        id: "b1_p1_13", lesson: 1, part: 1, origNum: 13,
+        question: "Trong quá trình nhân đôi DNA ở sinh vật nhân thực, enzyme DNA Ligase có vai trò:",
+        options: [
+          "Cắt bỏ các đoạn mồi RNA khỏi mạch mới.",
+          "Lắp ráp các nucleotide tự do vào đầu 3'-OH của mạch đang tổng hợp.",
+          "Phá vỡ các liên kết hydrogen để tháo xoắn DNA mẹ.",
+          "Tạo liên kết phosphodiester để nối các đoạn Okazaki thành một mạch DNA hoàn chỉnh."
+        ],
+        correct: 3,
+        explanation: "DNA ligase xúc tác hình thành liên kết cộng hóa trị (phosphodiester) giữa đầu 3'-OH của đoạn này với đầu 5'-P của đoạn kế tiếp để nối các đoạn Okazaki."
+      },
+
+      // Bài 1 - Phần II (Đúng - Sai)
+      {
+        id: "b1_p2_1", lesson: 1, part: 2, origNum: 1,
+        question: "Khi đánh giá hoạt động của các enzyme trong cơ chế tái bản DNA, những phát biểu dưới đây đúng hay sai?",
+        items: [
+          {
+            label: "a)",
+            text: "Quá trình tái bản DNA cần sự phối hợp của nhiều enzyme như Helicase, DNA polymerase và DNA Ligase.",
+            answer: true,
+            explanation: "Đúng. Helicase tháo xoắn tách mạch, DNA polymerase lắp ráp nucleotide mới, còn DNA ligase nối các đoạn Okazaki."
+          },
+          {
+            label: "b)",
+            text: "Enzyme DNA polymerase có thể tự bám vào mạch khuôn để tổng hợp mạch mới mà không cần đoạn mồi.",
+            answer: false,
+            explanation: "Sai. DNA polymerase chỉ có thể gắn thêm nucleotide vào đầu 3'-OH tự do có sẵn nên bắt buộc phải có đoạn mồi RNA do enzyme primase tạo ra."
+          },
+          {
+            label: "c)",
+            text: "Trên mạch khuôn có chiều 3′ → 5′, DNA polymerase tổng hợp mạch mới liên tục theo cùng chiều di chuyển của chạc chữ Y.",
+            answer: true,
+            explanation: "Đúng. Mạch khuôn 3'→5' thì mạch mới tổng hợp theo chiều 5'→3' cùng chiều tháo xoắn của chạc chữ Y nên diễn ra liên tục."
+          },
+          {
+            label: "d)",
+            text: "Khi kết thúc quá trình nhân đôi, enzyme Helicase cắt đứt hai mạch DNA mẹ để giải phóng hai phân tử DNA con.",
+            answer: false,
+            explanation: "Sai. Helicase chỉ phá vỡ liên kết hydrogen giữa 2 mạch để tách mạch chứ không cắt đứt khung đường - phosphate của mạch DNA."
+          }
+        ]
+      },
+      {
+        id: "b1_p2_2", lesson: 1, part: 2, origNum: 2,
+        question: "Cho các phát biểu sau đây về cơ chế tái bản DNA ở sinh vật nhân thực:",
+        items: [
+          {
+            label: "a)",
+            text: "Quá trình nhân đôi xảy ra ở nhiều điểm khởi đầu sao chép (tạo thành nhiều đơn vị tái bản) giúp tăng tốc độ nhân đôi.",
+            answer: true,
+            explanation: "Đúng. DNA sinh vật nhân thực rất dài nên có nhiều đơn vị tái bản hoạt động cùng lúc để rút ngắn thời gian nhân đôi."
+          },
+          {
+            label: "b)",
+            text: "Enzyme DNA polymerase có khả năng tự tháo xoắn phân tử DNA mẹ để lộ ra hai mạch khuôn.",
+            answer: false,
+            explanation: "Sai. Nhiệm vụ tháo xoắn là của enzyme Helicase (và topoisomerase), DNA polymerase không có khả năng tháo xoắn."
+          },
+          {
+            label: "c)",
+            text: "Mạch polynucleotide mới luôn được tổng hợp kéo dài theo chiều 5' đến 3'.",
+            answer: true,
+            explanation: "Đúng. Enzyme DNA polymerase chỉ hoạt động theo một chiều duy nhất là kéo dài đầu 3'-OH của mạch mới (tức chiều 5' → 3')."
+          },
+          {
+            label: "d)",
+            text: "Đột biến gene có thể phát sinh nếu có sự kết cặp sai lệch các nucleotide trong quá trình nhân đôi này.",
+            answer: true,
+            explanation: "Đúng. Sự kết cặp nhầm (ví dụ do base dạng hiếm hoặc tác nhân đột biến) nếu không được sửa sai sẽ dẫn đến đột biến gene."
+          }
+        ]
+      },
+      {
+        id: "b1_p2_3", lesson: 1, part: 2, origNum: 3,
+        question: "Khi nói về quá trình tái bản DNA, mỗi phát biểu sau đây là Đúng hay Sai?",
+        items: [
+          {
+            label: "(a)",
+            text: "Quá trình tái bản DNA diễn ra theo nguyên tắc bổ sung và bán bảo toàn.",
+            answer: true,
+            explanation: "Đúng. Đây là 2 nguyên tắc cơ bản đảm bảo thông tin di truyền được sao chép chính xác."
+          },
+          {
+            label: "(b)",
+            text: "Trên mỗi phân tử DNA của sinh vật nhân sơ chỉ có một điểm khởi đầu tái bản DNA.",
+            answer: true,
+            explanation: "Đúng. Phân tử DNA vòng ở vi khuẩn (nhân sơ) kích thước nhỏ nên chỉ có 1 đơn vị tái bản duy nhất."
+          },
+          {
+            label: "(c)",
+            text: "Enzyme DNA polymerase làm nhiệm vụ tháo xoắn phân tử DNA và kéo dài mạch mới.",
+            answer: false,
+            explanation: "Sai. DNA polymerase chỉ kéo dài mạch mới, không có chức năng tháo xoắn phân tử DNA."
+          },
+          {
+            label: "(d)",
+            text: "Trong mỗi phân tử DNA được tạo thành thì một mạch là mới được tổng hợp, còn mạch kia là của DNA ban đầu.",
+            answer: true,
+            explanation: "Đúng. Đây chính là biểu hiện của nguyên tắc bán bảo toàn."
+          }
+        ]
+      },
+
+      // Bài 1 - Phần III (Trả lời ngắn)
+      {
+        id: "b1_p3_1", lesson: 1, part: 3, origNum: 1,
+        question: "Hình bên mô tả một đoạn polynucleotide. Cấu trúc số mấy trong hình này là một nucleotide?",
+        svg: SVG_DIAGRAMS.bai1_p3_q1,
+        acceptedAnswers: ["4"],
+        displayAnswer: "4",
+        placeholder: "Nhập số (ví dụ: 4)",
+        explanation: "Cấu trúc số 4 bao gồm đầy đủ 3 thành phần cấu tạo nên 1 nucleotide hoàn chỉnh: 1 gốc phosphate (hình tròn), 1 đường pentose 5 carbon (hình ngũ giác) và 1 base nitrogenous (hình lục giác)."
+      },
+      {
+        id: "b1_p3_2", lesson: 1, part: 3, origNum: 2,
+        question: "Cho biết không có đột biến xảy ra, đoạn phân tử DNA trên có bao nhiêu liên kết hidrogen?",
+        svg: SVG_DIAGRAMS.bai1_p3_q2,
+        acceptedAnswers: ["12"],
+        displayAnswer: "12",
+        placeholder: "Nhập số lượng liên kết H...",
+        explanation: "Mạch trên có trình tự T - G - T - C - A nên mạch dưới bổ sung là A - C - A - G - T. Ta có 3 cặp A-T (mỗi cặp 2 liên kết H) và 2 cặp G-C (mỗi cặp 3 liên kết H). Tổng số liên kết hydrogen = 3 × 2 + 2 × 3 = 12."
+      },
+      {
+        id: "b1_p3_3", lesson: 1, part: 3, origNum: 3,
+        question: "Trong các ý sau đây, có ý nào nói đến chức năng của DNA? Hãy viết thành dãy số từ bé đến lớn:\n(1) Truyền thông tin tới ribosome.\n(2) Mang thông tin di truyền.\n(3) Cấu tạo nên ribosome là nơi tổng hợp protein.\n(4) Truyền đạt thông tin di truyền.\n(5) Vận chuyển acid amin tới ribosome.\n(6) Bảo quản thông tin di truyền.",
+        acceptedAnswers: ["246", "2, 4, 6", "2,4,6"],
+        displayAnswer: "246",
+        placeholder: "Nhập dãy số liền nhau (ví dụ: 246)",
+        explanation: "Chức năng của DNA là: (2) Mang thông tin di truyền, (4) Truyền đạt thông tin di truyền và (6) Bảo quản thông tin di truyền. Ý (1) là chức năng của mRNA, (3) là rRNA, (5) là tRNA."
+      },
+
+      // ==================== BÀI 2 ====================
+      // Phần I
+      {
+        id: "b2_p1_1", lesson: 2, part: 1, origNum: 1,
+        question: "Mỗi gene mã hoá protein điển hình gồm các vùng theo trình tự là",
+        options: [
+          "vùng điều hoà, vùng vận hành, vùng mã hoá.",
+          "vùng điều hoà, vùng mã hoá, vùng kết thúc.",
+          "vùng điều hoà, vùng vận hành, vùng kết thúc.",
+          "vùng vận hành, vùng mã hoá, vùng kết thúc."
+        ],
+        correct: 1,
+        explanation: "Cấu trúc một gene mã hóa protein gồm 3 vùng theo chiều 3' → 5' trên mạch khuôn: Vùng điều hòa → Vùng mã hóa → Vùng kết thúc."
+      },
+      {
+        id: "b2_p1_2", lesson: 2, part: 1, origNum: 2,
+        question: "Mỗi gene mã hoá protein điển hình gồm các vùng theo trình tự là (Câu 2 trong đề)",
+        options: [
+          "vùng điều hoà, vùng vận hành, vùng mã hoá.",
+          "vùng điều hoà, vùng mã hoá, vùng kết thúc.",
+          "vùng điều hoà, vùng vận hành, vùng kết thúc.",
+          "vùng vận hành, vùng mã hoá, vùng kết thúc."
+        ],
+        correct: 1,
+        explanation: "Cấu trúc một gene điển hình gồm 3 vùng: Vùng điều hòa, vùng mã hóa và vùng kết thúc (Vùng vận hành O chỉ có ở operon của sinh vật nhân sơ)."
+      },
+      {
+        id: "b2_p1_3", lesson: 2, part: 1, origNum: 3,
+        question: "Loại nucleic acid tham gia vào thành phần cấu tạo nên ribosome là",
+        options: ["rRNA.", "mRNA.", "tRNA.", "DNA."],
+        correct: 0,
+        explanation: "rRNA (RNA ribosome) kết hợp với protein để cấu tạo nên ribosome – nơi diễn ra quá trình dịch mã tổng hợp protein."
+      },
+      {
+        id: "b2_p1_4", lesson: 2, part: 1, origNum: 4,
+        question: "Loại RNA nào có cấu tạo mạch thẳng?",
+        options: ["tRNA.", "rRNA.", "mRNA.", "mRNA, tRNA."],
+        correct: 2,
+        explanation: "mRNA (RNA thông tin) có cấu trúc mạch đơn thẳng, không có liên kết hydrogen bổ sung nội phân tử như tRNA và rRNA."
+      },
+      {
+        id: "b2_p1_5", lesson: 2, part: 1, origNum: 5,
+        question: "Phân tử nào sau đây được dùng làm khuôn cho quá trình dịch mã?",
+        options: ["tRNA.", "mRNA.", "rRNA.", "DNA."],
+        correct: 1,
+        explanation: "mRNA mang thông tin mã hóa trình tự amino acid từ gene ra tế bào chất để làm khuôn trực tiếp cho ribosome dịch mã."
+      },
+      {
+        id: "b2_p1_6", lesson: 2, part: 1, origNum: 6,
+        question: "Bộ ba đối mã có ở phân tử nào?",
+        options: ["mRNA.", "ADN.", "tRNA.", "rRNA."],
+        correct: 2,
+        explanation: "Phân tử tRNA (RNA vận chuyển) mang một thùy chứa bộ ba đối mã (anticodon) để khớp bổ sung với bộ ba mã sao (codon) trên mRNA."
+      },
+      {
+        id: "b2_p1_7", lesson: 2, part: 1, origNum: 7,
+        question: "Loại enzyme nào sau đây trực tiếp tham gia vào quá trình phiên mã các gene cấu trúc ở sinh vật nhân sơ?",
+        options: ["DNA polymerase.", "Ligase.", "Restrictase.", "RNA polymerase."],
+        correct: 3,
+        explanation: "RNA polymerase vừa có khả năng tháo xoắn cục bộ DNA vừa xúc tác tổng hợp mạch RNA mới trong quá trình phiên mã."
+      },
+      {
+        id: "b2_p1_8", lesson: 2, part: 1, origNum: 8,
+        question: "Quá trình tổng hợp cDNA bổ sung từ mạch khuôn RNA được gọi là",
+        options: ["phiên mã.", "phiên mã ngược.", "tái bản.", "dịch mã."],
+        correct: 1,
+        explanation: "Phiên mã ngược là quá trình tổng hợp mạch DNA bổ sung (cDNA) dựa trên khuôn mẫu của phân tử RNA nhờ enzyme phiên mã ngược."
+      },
+      {
+        id: "b2_p1_9", lesson: 2, part: 1, origNum: 9,
+        question: "Trong 64 bộ ba mã di truyền, có 3 bộ ba không mã hoá cho amino acid nào. Các bộ ba đó là",
+        options: [
+          "3’AGU5’. 3’GAU5’ 3’AAU5’.",
+          "5’AUG3’, 5’UGA3’, 5’UAG3’.",
+          "3’UAG5’, 3’UAA5’, 3’UGA5’.",
+          "5’ UUG5’, 5’ UAA5’, 5’UGA5’."
+        ],
+        correct: 2,
+        explanation: "Ba bộ ba kết thúc không mã hóa amino acid là UAA, UAG, UGA (trong đề viết theo phương án C: 3'UAG5', 3'UAA5', 3'UGA5')."
+      },
+      {
+        id: "b2_p1_10", lesson: 2, part: 1, origNum: 10,
+        question: "Mã di truyền có tính đặc hiệu, tức là",
+        options: [
+          "các loài đều dùng chung một bộ mã di truyền, trừ một vài ngoại lệ.",
+          "đọc từ một điểm xác định, theo từng bộ ba và không gối lên nhau.",
+          "nhiều bộ ba cùng xác định một amino acid.",
+          "một bộ ba mã hoá chỉ mã hoá cho một loại amino acid."
+        ],
+        correct: 3,
+        explanation: "Tính đặc hiệu của mã di truyền nghĩa là 1 bộ ba chỉ mã hóa cho duy nhất 1 loại amino acid (không mã hóa đồng thời 2 loại khác nhau)."
+      },
+      {
+        id: "b2_p1_11", lesson: 2, part: 1, origNum: 11,
+        question: "Mã di truyền mang tính thoái hoá, tức là",
+        options: [
+          "nhiều bộ ba khác nhau cùng mã hoá cho một loại amino acid.",
+          "đọc từ một điểm xác định, theo từng bộ ba và không gối lên nhau.",
+          "các loài đều dùng chung một bộ mã di truyền, trừ một vài ngoại lệ.",
+          "một bộ ba mã hóa chỉ mã hoá cho một loại amino acid."
+        ],
+        correct: 0,
+        explanation: "Tính thoái hóa nghĩa là nhiều bộ ba khác nhau có thể cùng mã hóa cho một loại amino acid (trừ AUG và UGG)."
+      },
+      {
+        id: "b2_p1_12", lesson: 2, part: 1, origNum: 12,
+        question: "Trong các bộ ba sau đây, bộ ba nào là bộ ba mở đầu?",
+        options: ["3'AGU 5'.", "3' UAG 5'.", "3' UGA 5'.", "5' AGU 3'."],
+        correct: 0,
+        explanation: "Bộ ba mở đầu là 5'AUG3'. Khi đọc ngược từ phải sang trái (theo chiều 3' → 5') thì 5'AUG3' chính là 3'GUA5' hoặc viết lật lại là 3'AGU5' theo đáp án A trong đề gốc (B và C là bộ ba kết thúc)."
+      },
+      {
+        id: "b2_p1_13", lesson: 2, part: 1, origNum: 13,
+        question: "Nguyên liệu của quá trình dịch mã là",
+        options: ["acid béo.", "nucleotide.", "peptide.", "amino acid."],
+        correct: 3,
+        explanation: "Dịch mã là quá trình tổng hợp chuỗi polypeptide (protein) nên nguyên liệu trực tiếp là các amino acid tự do."
+      },
+      {
+        id: "b2_p1_14", lesson: 2, part: 1, origNum: 14,
+        question: "Thành phần nào sau đây không tham gia trực tiếp vào quá trình dịch mã?",
+        options: ["DNA.", "mRNA.", "tRNA.", "Ribosome."],
+        correct: 0,
+        explanation: "DNA nằm trong nhân tế bào (ở sinh vật nhân thực) và chỉ làm khuôn cho phiên mã, không tham gia trực tiếp vào dịch mã."
+      },
+
+      // Bài 2 - Phần II (Đúng - Sai)
+      {
+        id: "b2_p2_1", lesson: 2, part: 2, origNum: 1,
+        question: "Khi nói về mã di truyền, hãy cho biết mỗi nhận định sau đây đúng hay sai?",
+        items: [
+          {
+            label: "(a)",
+            text: "Trong 64 bộ ba có 59 bộ ba có tính thoái hóa.",
+            answer: true,
+            explanation: "Đúng. Có 64 bộ ba, trừ 3 bộ ba kết thúc không mã hóa aa, còn 61 bộ ba. Trong 61 bộ ba này có 2 bộ ba duy nhất mã hóa cho Met (AUG) và Trp (UGG), nên có 61 - 2 = 59 bộ ba có tính thoái hóa."
+          },
+          {
+            label: "(b)",
+            text: "Các bộ ba UUU và UUC cùng mã hóa cho Phenylalanine. Đây là tính thoái hóa của mã di truyền.",
+            answer: true,
+            explanation: "Đúng. Nhiều bộ ba khác nhau (UUU, UUC) cùng quy định 1 loại amino acid (Phe) chính là tính thoái hóa."
+          },
+          {
+            label: "(c)",
+            text: "Các nhà khoa học phát hiện ra bộ ba UUU ở người, UUU ở lúa, UUU ở gà… cùng mã hóa cho Phenylalanine. Đây là tính đặc hiệu của mã di truyền.",
+            answer: false,
+            explanation: "Sai. Các loài sinh vật khác nhau đều dùng chung một bộ mã di truyền thì đó là tính PHỔ BIẾN của mã di truyền."
+          },
+          {
+            label: "(d)",
+            text: "Mỗi mã di truyền có thể mã hoá cho một hoặc một số loại amino acid.",
+            answer: false,
+            explanation: "Sai. Theo tính đặc hiệu, mỗi bộ ba chỉ mã hóa cho duy nhất một loại amino acid."
+          }
+        ]
+      },
+      {
+        id: "b2_p2_2", lesson: 2, part: 2, origNum: 2,
+        question: "Khi nói về ứng dụng của giải mã hệ gene người thì phát biểu nào đúng, phát biểu nào sai?",
+        items: [
+          {
+            label: "a)",
+            text: "Xác định các gene liên quan đến nhiều bệnh di truyền.",
+            answer: true,
+            explanation: "Đúng. Bản đồ hệ gene người giúp xác định vị trí và chức năng các gene gây bệnh di truyền."
+          },
+          {
+            label: "b)",
+            text: "Cung cấp thông tin phục vụ cho các nghiên cứu di truyền.",
+            answer: true,
+            explanation: "Đúng. Giải mã hệ gene là nguồn dữ liệu khổng lồ phục vụ nghiên cứu tiến hóa, di truyền học và sinh học phân tử."
+          },
+          {
+            label: "c)",
+            text: "Ứng dụng trong sản xuất các sản phẩm từ gene.",
+            answer: true,
+            explanation: "Đúng. Biết trình tự gene giúp tách dòng và sản xuất protein tái tổ hợp (insulin, hormone...)."
+          },
+          {
+            label: "d)",
+            text: "Là cơ sở để nghiên cứu các phương pháp chẩn đoán và điều trị bệnh.",
+            answer: true,
+            explanation: "Đúng. Giúp phát triển y học cá thể hóa, liệu pháp gene và thuốc điều trị nhắm trúng đích."
+          }
+        ]
+      },
+
+      // Bài 2 - Phần III (Trả lời ngắn)
+      {
+        id: "b2_p3_1", lesson: 2, part: 3, origNum: 1,
+        question: "Cho các cơ chế sau: phiên mã, dịch mã, phiên mã ngược và tái bản DNA. Ở cấp độ phân tử nguyên tắc bổ sung được thể hiện trong mấy cơ chế kể trên?",
+        acceptedAnswers: ["4"],
+        displayAnswer: "4",
+        placeholder: "Nhập số lượng cơ chế...",
+        explanation: "Cả 4 cơ chế (tái bản DNA, phiên mã, phiên mã ngược, dịch mã) đều diễn ra theo nguyên tắc bổ sung giữa các nucleotide."
+      },
+      {
+        id: "b2_p3_2", lesson: 2, part: 3, origNum: 2,
+        question: "Có bao nhiêu thành phần dưới đây tham gia trực tiếp vào quá trình dịch mã?\n• Gene\n• tRNA\n• Ribosome\n• mRNA\n• RNA polymerase\n• Amino acid",
+        acceptedAnswers: ["4"],
+        displayAnswer: "4",
+        placeholder: "Nhập số lượng thành phần...",
+        explanation: "Có 4 thành phần tham gia trực tiếp vào dịch mã là: tRNA, Ribosome, mRNA và Amino acid. Còn Gene và RNA polymerase tham gia vào quá trình phiên mã."
+      },
+      {
+        id: "b2_p3_3", lesson: 2, part: 3, origNum: 3,
+        question: "Cho các đoạn gene và cơ chế di truyền như hình bên, hãy cho biết có bao nhiêu gen quy định sản phẩm protein?",
+        svg: SVG_DIAGRAMS.bai2_p3_q3,
+        acceptedAnswers: ["2"],
+        displayAnswer: "2",
+        placeholder: "Nhập số lượng gene...",
+        explanation: "Quan sát sơ đồ thấy Gene 1 và Gene 2 phiên mã tạo mRNA rồi tiếp tục dịch mã tạo sản phẩm protein. Còn Gene 3 chỉ phiên mã tạo tRNA (không dịch mã thành protein). Vậy có 2 gene."
+      },
+
+      // ==================== BÀI 3 ====================
+      // Phần I
+      {
+        id: "b3_p1_1", lesson: 3, part: 1, origNum: 1,
+        question: "Mô hình cấu trúc của operon Lac ở vi khuẩn E. coli (theo Jacop và Monod, 1961) bao gồm các thành phần nào sau đây?",
+        options: [
+          "Gene điều hòa, vùng khởi động (P) và vùng vận hành (O).",
+          "Cụm gene cấu trúc và vùng vận hành (O).",
+          "Cụm gene cấu trúc, vùng khởi động (P) của cụm gene cấu trúc và vùng vận hành (O).",
+          "Gene điều hòa, cụm gene cấu trúc, vùng khởi động (P) của cụm gene cấu trúc và vùng vận hành (O)."
+        ],
+        correct: 2,
+        explanation: "Cấu trúc một operon Lac gồm 3 thành phần: vùng khởi động (P), vùng vận hành (O) và cụm gene cấu trúc (lacZ, lacY, lacA). Gene điều hòa lacI nằm ngoài operon."
+      },
+      {
+        id: "b3_p1_2", lesson: 3, part: 1, origNum: 2,
+        question: "Điều hòa hoạt động của gene thực chất là",
+        options: [
+          "kiểm soát quá trình tạo ra sản phẩm của gene.",
+          "điều hòa lượng nucleotide (A, T, G, C) tham gia tổng hợp DNA.",
+          "điều hòa lượng nucleotide (A, U, G, C) tham gia tổng hợp RNA.",
+          "điều hòa lượng glucose tham gia tổng hợp tinh bột."
+        ],
+        correct: 0,
+        explanation: "Điều hòa biểu hiện gene là kiểm soát xem gene có được phiên mã, dịch mã hay không và tạo ra bao nhiêu sản phẩm (mRNA, protein) tùy theo nhu cầu tế bào."
+      },
+      {
+        id: "b3_p1_3", lesson: 3, part: 1, origNum: 3,
+        question: "Trong cơ chế điều hòa biểu hiện gene của operon Lac ở vi khuẩn E. coli, protein điều hòa (protein ức chế) do gene nào sau đây mã hóa?",
+        options: [
+          "Gene điều hòa lacI.",
+          "Gene cấu trúc lacZ.",
+          "Gene cấu trúc lacY.",
+          "Gene cấu trúc lacA."
+        ],
+        correct: 0,
+        explanation: "Gene điều hòa lacI nằm trước operon Lac có nhiệm vụ tổng hợp nên protein ức chế (protein điều hòa)."
+      },
+      {
+        id: "b3_p1_4", lesson: 3, part: 1, origNum: 4,
+        question: "Cấu trúc Operon Lac ở vi khuẩn Escherichia coli không bao gồm",
+        options: [
+          "vùng vận hành (operator).",
+          "vùng khởi động (promoter).",
+          "các gen cấu trúc Lac Z, Lac Y, Lac A.",
+          "gene điều hòa (Lac I)."
+        ],
+        correct: 3,
+        explanation: "Gene điều hòa lacI nằm độc lập phía trước và không nằm trong cấu trúc của operon Lac."
+      },
+      {
+        id: "b3_p1_5", lesson: 3, part: 1, origNum: 5,
+        question: "Trong một operon, vùng trình tự nucleotide đặc biệt để protein điều hòa (ức chế) bám vào ngăn cản quá trình phiên mã là vùng",
+        options: ["promoter.", "operator.", "gen lacI.", "vùng kết thúc."],
+        correct: 1,
+        explanation: "Vùng vận hành (operator - O) là vị trí đặc hiệu để protein ức chế liên kết vào nhằm ngăn chặn enzyme RNA polymerase trượt qua."
+      },
+      {
+        id: "b3_p1_6", lesson: 3, part: 1, origNum: 6,
+        question: "Ở sinh vật nhân sơ, sự điều hòa hoạt động gene chủ yếu diễn ra ở cấp",
+        options: ["trước phiên mã.", "phiên mã.", "dịch mã.", "sau dịch mã."],
+        correct: 1,
+        explanation: "Ở sinh vật nhân sơ (như vi khuẩn E. coli), phiên mã và dịch mã diễn ra gần như đồng thời nên điều hòa biểu hiện gene chủ yếu ở mức phiên mã."
+      },
+      {
+        id: "b3_p1_7", lesson: 3, part: 1, origNum: 7,
+        question: "Ở vi khuẩn E.coli khi nói về hoạt động của các gene cấu trúc trong operon Lac, các gene này có số lần nhân đôi",
+        options: [
+          "bằng nhau và số lần phiên mã bằng nhau.",
+          "bằng nhau và số lần phiên mã khác nhau.",
+          "khác nhau và số lần phiên mã bằng nhau.",
+          "khác nhau và số lần phiên mã khác nhau."
+        ],
+        correct: 0,
+        explanation: "Các gene lacZ, lacY, lacA nằm trên cùng 1 phân tử DNA nên nhân đôi bằng nhau; đồng thời chung 1 vùng P và O nên phiên mã cùng lúc tạo 1 phân tử mRNA chung → số lần phiên mã cũng bằng nhau."
+      },
+      {
+        id: "b3_p1_8", lesson: 3, part: 1, origNum: 8,
+        question: "Trong cơ chế điều hòa biểu hiện gene của Operon Lac ở vi khuẩn E. coli, sự kiện nào sau đây diễn ra cả khi môi trường có lactose và khi môi trường không có lactose?",
+        options: [
+          "Protein ức chế liên kết với vùng vận hành O.",
+          "Các gene cấu trúc gene lacZ, lacY, và lacA phiên mã tạo mRNA.",
+          "Gen điều hòa lacI tổng hợp protein điều hòa.",
+          "Enzyme RNA polymerase liên kết với vùng khởi động của Operon Lac và tiến hành phiên mã các gene lacZ, lacY, và lacA."
+        ],
+        correct: 2,
+        explanation: "Gene điều hòa lacI luôn hoạt động (phiên mã, dịch mã tạo protein điều hòa) bất kể môi trường có lactose hay không."
+      },
+      {
+        id: "b3_p1_9", lesson: 3, part: 1, origNum: 9,
+        question: "Trong cơ chế điều hòa hoạt động của operon Lac ở E. Coli, khi môi trường không có lactose thì protein ức chế (protein điều hòa) sẽ ức chế quá trình phiên mã bằng cách nào?",
+        options: [
+          "Liên kết vào vùng P",
+          "Liên kết vào gene điều hòa",
+          "Liên kết vào vùng O",
+          "Liên kết vào vùng mã hóa"
+        ],
+        correct: 2,
+        explanation: "Khi không có lactose, protein ức chế ở trạng thái hoạt động sẽ gắn chặt vào vùng vận hành (O), chặn đường di chuyển của RNA polymerase."
+      },
+      {
+        id: "b3_p1_10", lesson: 3, part: 1, origNum: 10,
+        question: "Gene điều hòa operon hoạt động khi môi trường",
+        options: [
+          "Không có chất ức chế",
+          "Có chất cảm ứng",
+          "Không có chất cảm ứng",
+          "Có hoặc không có chất cảm ứng."
+        ],
+        correct: 3,
+        explanation: "Gene điều hòa lacI biểu hiện liên tục cả khi môi trường có hoặc không có chất cảm ứng (lactose)."
+      },
+      {
+        id: "b3_p1_11", lesson: 3, part: 1, origNum: 11,
+        question: "Đối với biểu hiện gene của operon lac ở vi khuẩn E. coli, allolactose có vai trò",
+        options: [
+          "hoạt hóa RNA – polymerase.",
+          "ức chế gene điều hòa (lacI).",
+          "hoạt hóa vùng P.",
+          "vô hiệu hóa protein ức chế."
+        ],
+        correct: 3,
+        explanation: "Allolactose đóng vai trò là chất cảm ứng, liên kết với protein ức chế làm biến đổi cấu hình không gian khiến protein này mất khả năng bám vào vùng O (bị vô hiệu hóa)."
+      },
+      {
+        id: "b3_p1_12", lesson: 3, part: 1, origNum: 12,
+        question: "Trong cơ chế điều hoà biểu hiện gene của Operon Lac ở E. coli protein ức chế do gene điều hoà (lacI) tổng hợp có chức năng gắn vào vùng",
+        options: [
+          "O để khởi động quá trình phiên mã của các gene cấu trúc.",
+          "O để ức chế quá trình phiên mã của các gene cấu trúc.",
+          "P để ức chế quá trình phiên mã của các gene cấu trúc.",
+          "P để khởi động quá trình phiên mã của các gene cấu trúc."
+        ],
+        correct: 1,
+        explanation: "Protein ức chế bám vào vùng vận hành (O) để ức chế (ngăn cản) quá trình phiên mã của cụm gene cấu trúc."
+      },
+      {
+        id: "b3_p1_13", lesson: 3, part: 1, origNum: 13,
+        question: "Ở sinh vật nhân sơ, operon là",
+        options: [
+          "nhóm gene cấu trúc có liên quan về chức năng phân bố thành từng cụm có chung một cơ chế điều hoà.",
+          "nhóm gene cấu trúc phân bố liền nhau tập trung thành từng cụm.",
+          "nhóm các gene ở vùng O cùng chi phối các biểu hiện của một gene cấu trúc.",
+          "nhóm các gene cấu trúc có chức năng khác nhau phân bố thành từng cụm có chung một gene điều hoà."
+        ],
+        correct: 0,
+        explanation: "Operon là cụm các gene cấu trúc có liên quan về chức năng nằm liền kề nhau và được điều hòa chung bởi một vùng khởi động (P) và một vùng vận hành (O)."
+      },
+      {
+        id: "b3_p1_14", lesson: 3, part: 1, origNum: 14,
+        question: "Điều hoà biểu hiện của gene ở sinh vật nhân sơ diễn ra chủ yếu ở giai đoạn",
+        options: [
+          "Phiên mã.",
+          "Dịch mã và biến đổi sau dịch mã.",
+          "Phiên mã và biến đổi sau phiên mã.",
+          "Dịch mã."
+        ],
+        correct: 0,
+        explanation: "Ở sinh vật nhân sơ, điều hòa hoạt động gene chủ yếu diễn ra ở giai đoạn phiên mã."
+      },
+      {
+        id: "b3_p1_15", lesson: 3, part: 1, origNum: 15,
+        question: "Điều hòa biểu hiện của gene chính là điều hòa lượng",
+        options: [
+          "mRNA, tRNA, rRNA tạo ra để tham gia tổng hợp protein.",
+          "enzyme tạo ra để tham gia tổng hợp protein.",
+          "sản phẩm của gene đó được tạo ra.",
+          "ATP cần thiết cho quá trình tổng hợp protein."
+        ],
+        correct: 2,
+        explanation: "Điều hòa biểu hiện gene là điều hòa lượng sản phẩm của gene (mRNA hoặc chuỗi polypeptide/protein) được tạo ra trong tế bào."
+      },
+
+      // Bài 3 - Phần II (Đúng - Sai)
+      {
+        id: "b3_p2_1", lesson: 3, part: 2, origNum: 1,
+        question: "Khi nói về Operon Lac ở vi khuẩn E.coli, các phát biểu đây là đúng hay sai?",
+        items: [
+          {
+            label: "(a)",
+            text: "Gen điều hòa lacI nằm trong thành phần cấu trúc của Operon Lac.",
+            answer: false,
+            explanation: "Sai. Gene lacI nằm phía trước và điều hòa hoạt động của operon Lac nhưng không thuộc cấu trúc của operon Lac."
+          },
+          {
+            label: "(b)",
+            text: "Vùng vận hành (O) là nơi protein ức chế có thể liên kết làm ngăn cản sự phiên mã.",
+            answer: true,
+            explanation: "Đúng. Khi protein ức chế bám vào vùng O, enzyme RNA polymerase không thể trượt qua để phiên mã."
+          },
+          {
+            label: "(c)",
+            text: "Khi môi trường không có lactose thì gen điều hòa lacI vẫn có thể phiên mã.",
+            answer: true,
+            explanation: "Đúng. Gene điều hòa lacI luôn phiên mã bình thường dù môi trường có hay không có lactose."
+          },
+          {
+            label: "(d)",
+            text: "Khi gen cấu trúc lacZ phiên mã 10 lần thì gen cấu trúc lacY cũng phiên mã 10 lần.",
+            answer: true,
+            explanation: "Đúng. Vì lacZ, lacY, lacA dùng chung một vùng P và O nên luôn phiên mã đồng thời tạo ra một mRNA chung."
+          }
+        ]
+      },
+      {
+        id: "b3_p2_2", lesson: 3, part: 2, origNum: 2,
+        question: "Khi nói về hoạt động Operon Lac ở vi khuẩn E.coli, các nhận định dưới đây là đúng hay sai?",
+        items: [
+          {
+            label: "(a)",
+            text: "Khi môi trường có lactose, một lượng nhỏ lactose chuyển thành allolactose liên kết và làm thay đổi cấu trúc của protein ức chế.",
+            answer: true,
+            explanation: "Đúng. Allolactose gắn vào protein ức chế làm thay đổi cấu hình không gian, khiến nó rời khỏi vùng O."
+          },
+          {
+            label: "(b)",
+            text: "Operon Lac của vi khuẩn E. Coli có thành phần trật tự là gen điều hòa – vùng O – vùng P và nhóm gen cấu trúc.",
+            answer: false,
+            explanation: "Sai. Trật tự đúng của Operon Lac là: Vùng khởi động (P) – Vùng vận hành (O) – Nhóm gene cấu trúc (lacZ, lacY, lacA), và không gồm gene điều hòa."
+          },
+          {
+            label: "(c)",
+            text: "Vùng O là nơi RNA polymerase có thể liên kết và khởi động quá trình phiên mã.",
+            answer: false,
+            explanation: "Sai. RNA polymerase bám vào vùng khởi động (P - Promoter), còn vùng O là nơi protein ức chế bám vào."
+          },
+          {
+            label: "(d)",
+            text: "Trong cơ chế điều hòa biểu hiện gene của operon lac ở vi khuẩn E.coli, chất trực tiếp liên kết và làm biến đổi cấu hình của protein ức chế là Lactose.",
+            answer: false,
+            explanation: "Sai. Chất trực tiếp liên kết với protein ức chế là đồng phân allolactose (được chuyển hóa từ lactose)."
+          }
+        ]
+      },
+
+      // Bài 3 - Phần III (Trả lời ngắn)
+      {
+        id: "b3_p3_1", lesson: 3, part: 3, origNum: 1,
+        question: "Cho các thành phần sau: vùng promoter, vùng operator, gene lacZ, gene lacY, gene lacA, gene lacI. Có bao nhiêu thành phần thuộc cấu trúc operon Lac?",
+        acceptedAnswers: ["5"],
+        displayAnswer: "5",
+        placeholder: "Nhập số lượng thành phần...",
+        explanation: "Có 5 thành phần thuộc operon Lac là: vùng promoter (P), vùng operator (O), gene lacZ, gene lacY và gene lacA. (Trừ gene lacI)."
+      },
+      {
+        id: "b3_p3_2", lesson: 3, part: 3, origNum: 2,
+        question: "Con người đã ứng dụng những hiểu biết về điều hòa biểu hiện gene trong bao nhiêu lĩnh vực được nêu dưới đây?\n1. Nông nghiệp\n2. Y học\n3. Công nghệ sinh học\n4. Nghiên cứu di truyền\n5. Vật lí hạt nhân",
+        acceptedAnswers: ["4"],
+        displayAnswer: "4",
+        placeholder: "Nhập số lượng lĩnh vực...",
+        explanation: "Có 4 lĩnh vực ứng dụng điều hòa biểu hiện gene là: Nông nghiệp, Y học, Công nghệ sinh học và Nghiên cứu di truyền (trừ Vật lí hạt nhân)."
+      },
+      {
+        id: "b3_p3_3", lesson: 3, part: 3, origNum: 3,
+        question: "Hình số mấy mô tả đúng trật tự của operon lac?",
+        svg: SVG_DIAGRAMS.bai3_p3_q3,
+        acceptedAnswers: ["1"],
+        displayAnswer: "1",
+        placeholder: "Nhập số hình (1, 2, 3 hoặc 4)...",
+        explanation: "Hình 1 mô tả đúng trật tự chuẩn của operon Lac từ trái sang phải: Vùng khởi động (P) → Vùng vận hành (O) → lacZ → lacY → lacA."
+      },
+
+      // ==================== BÀI 4 ====================
+      // Phần I
+      {
+        id: "b4_p1_1", lesson: 4, part: 1, origNum: 1,
+        question: "Những biến đổi trong cấu trúc của gene, liên quan đến một hoặc một số cặp nucleotide gọi là",
+        options: [
+          "mất đoạn gene.",
+          "thường biến.",
+          "đột biến gene.",
+          "đột biến nhiễm sắc thể."
+        ],
+        correct: 2,
+        explanation: "Đột biến gene là những biến đổi trong cấu trúc của gene liên quan đến một hoặc một số cặp nucleotide."
+      },
+      {
+        id: "b4_p1_2", lesson: 4, part: 1, origNum: 2,
+        question: "Tác nhân gây đột biến gene nào sau đây thuộc nhóm sinh học?",
+        options: ["5-bromouracil.", "Virus HPV.", "Nhiệt độ.", "Tia UV."],
+        correct: 1,
+        explanation: "Virus HPV (hoặc virus viêm gan B, virus herpes...) là tác nhân sinh học. 5-BU là hóa chất; nhiệt độ và tia UV là tác nhân vật lí."
+      },
+      {
+        id: "b4_p1_3", lesson: 4, part: 1, origNum: 3,
+        question: "Một gene sau đột biến có chiều dài không đổi nhưng giảm một liên kết hydrogen. Gene này bị đột biến thuộc dạng",
+        options: [
+          "Thay thế một cặp G – C bằng một cặp A – T",
+          "Thêm một cặp nucleotide",
+          "Thay thế một cặp A – T bằng một cặp G – C",
+          "Mất một cặp nucleotide"
+        ],
+        correct: 0,
+        explanation: "Chiều dài không đổi chứng tỏ đây là đột biến thay thế cặp nucleotide. Giảm 1 liên kết H nghĩa là thay cặp có 3 liên kết H (G-C) bằng cặp có 2 liên kết H (A-T)."
+      },
+      {
+        id: "b4_p1_4", lesson: 4, part: 1, origNum: 4,
+        question: "Khi xảy ra dạng đột biến mất một cặp nucleotide, số liên kết hydrogen của gene thay đổi theo hướng nào sau đây?",
+        options: [
+          "Giảm xuống 2 liên kết",
+          "Giảm xuống 5 liên kết",
+          "Giảm xuống 3 liên kết",
+          "Có thể giảm 2 hay 3 liên kết."
+        ],
+        correct: 3,
+        explanation: "Nếu mất 1 cặp A-T thì số liên kết H giảm 2; nếu mất 1 cặp G-C thì số liên kết H giảm 3."
+      },
+      {
+        id: "b4_p1_5", lesson: 4, part: 1, origNum: 5,
+        question: "Loại đột biến nào sau đây làm cho codon này biến thành codon khác và hai codon đó mã hóa cho hai amino acid khác nhau?",
+        options: [
+          "Đột biến sai nghĩa",
+          "Đột biến đồng nghĩa",
+          "Đột biến vô nghĩa",
+          "Đột biến dịch khung."
+        ],
+        correct: 0,
+        explanation: "Đột biến sai nghĩa làm thay đổi bộ ba mã hóa amino acid này thành bộ ba mã hóa amino acid khác. (Đồng nghĩa: không đổi aa; Vô nghĩa: thành bộ ba kết thúc)."
+      },
+      {
+        id: "b4_p1_6", lesson: 4, part: 1, origNum: 6,
+        question: "Loại đột biến gene làm cho bộ ba mã hóa cho amino acid trở thành bộ ba kết thúc quá trình dịch mã được gọi là?",
+        options: [
+          "Đột biến sai nghĩa",
+          "Đột biến đồng nghĩa",
+          "Đột biến vô nghĩa",
+          "Đột biến dịch khung."
+        ],
+        correct: 2,
+        explanation: "Đột biến vô nghĩa biến đổi codon mã hóa amino acid thành một trong 3 bộ ba kết thúc (UAA, UAG, UGA), làm chuỗi polypeptide bị ngắn lại."
+      },
+      {
+        id: "b4_p1_7", lesson: 4, part: 1, origNum: 7,
+        question: "Dạng đột biến điểm làm dịch khung đọc mã di truyền là?",
+        options: [
+          "Thay thế A – T thành T – A",
+          "Thay thế cặp G – C thành A – T",
+          "Mất cặp nucleotide A – T hay G – C",
+          "Thay thế A – T thành G – C"
+        ],
+        correct: 2,
+        explanation: "Đột biến thêm hoặc mất 1 cặp nucleotide làm thay đổi toàn bộ khung đọc mã di truyền từ vị trí đột biến trở về sau (đột biến dịch khung)."
+      },
+      {
+        id: "b4_p1_8", lesson: 4, part: 1, origNum: 8,
+        question: "Tác nhân nào sau đây không phải là tác nhân vật lí gây đột biến?",
+        options: ["Sốc nhiệt", "Tia tử ngoại", "Acridine", "Tia phóng xạ"],
+        correct: 2,
+        explanation: "Acridine (hoặc 5-BU, EMS) là tác nhân hóa học gây đột biến, không phải tác nhân vật lí."
+      },
+      {
+        id: "b4_p1_9", lesson: 4, part: 1, origNum: 9,
+        question: "Đột biến gene thường xuất hiện do?",
+        options: [
+          "Rối loạn quá trình tự tái bản của DNA",
+          "Rối loạn quá trình phiên mã của DNA",
+          "Rối loạn quá trình sinh tổng hợp protein",
+          "Rối loạn quá trình điều hòa hoạt động."
+        ],
+        correct: 0,
+        explanation: "Đột biến gene thường phát sinh trong quá trình tái bản DNA do sự kết cặp không đúng nguyên tắc bổ sung hoặc tác động của tác nhân đột biến."
+      },
+      {
+        id: "b4_p1_10", lesson: 4, part: 1, origNum: 10,
+        question: "Đột biến làm thay đổi trình tự nucleotide liên quan đến một cặp nucleotide trong gene được gọi là gì?",
+        options: [
+          "Đột biến điểm.",
+          "Đột biến cấu trúc.",
+          "Đột biến đa bội.",
+          "Đột biến lệch bội."
+        ],
+        correct: 0,
+        explanation: "Đột biến gene chỉ liên quan đến một cặp nucleotide duy nhất (mất, thêm hoặc thay thế 1 cặp nu) được gọi là đột biến điểm."
+      },
+      {
+        id: "b4_p1_11", lesson: 4, part: 1, origNum: 11,
+        question: "Theo cơ chế phát sinh, đột biến gene được phân chia thành các dạng nào sau đây?",
+        options: [
+          "Thay thế, đảo vị trí và mất một cặp nucleotide.",
+          "Thay thế, thêm và mất một cặp nucleotide.",
+          "Đảo đoạn, lặp đoạn và chuyển đoạn.",
+          "Mất đoạn, thêm đoạn và thay thế một đoạn nucleotide."
+        ],
+        correct: 1,
+        explanation: "Đột biến điểm gồm 3 dạng cơ bản: thay thế một cặp nucleotide, thêm một cặp nucleotide và mất một cặp nucleotide."
+      },
+      {
+        id: "b4_p1_12", lesson: 4, part: 1, origNum: 12,
+        question: "Tác nhân vật lí nào sau đây có thể làm hai base Thymine (T) trên cùng một mạch liên kết với nhau, dẫn đến đột biến thêm hoặc mất một cặp nucleotide khi tế bào sửa chữa?",
+        options: ["Tia X.", "Tia gamma.", "Tia tử ngoại (UV).", "Tia phóng xạ."],
+        correct: 2,
+        explanation: "Tia tử ngoại (UV) có thể làm 2 base Thymine kế nhau trên cùng một mạch DNA liên kết hóa trị với nhau (dimer thymine), gây rối loạn tái bản và sửa chữa."
+      },
+
+      // Bài 4 - Phần II (Đúng - Sai)
+      {
+        id: "b4_p2_1", lesson: 4, part: 2, origNum: 1,
+        question: "Mỗi nhận định sau là đúng hay sai khi nói về đột biến gene?",
+        items: [
+          {
+            label: "a)",
+            text: "Có thể có lợi, có hại hoặc trung tính.",
+            answer: true,
+            explanation: "Đúng. Xét ở mức độ cơ thể và quần thể, đột biến gene có thể có lợi, có hại hoặc trung tính tùy môi trường."
+          },
+          {
+            label: "b)",
+            text: "Làm biến đổi cấu trúc của gene liên quan tới một cặp hoặc một số cặp nucleotide.",
+            answer: true,
+            explanation: "Đúng. Đây chính là định nghĩa của đột biến gene."
+          },
+          {
+            label: "c)",
+            text: "Làm nguyên liệu của quá trình chọn giống và tiến hoá.",
+            answer: true,
+            explanation: "Đúng. Đột biến gene tạo ra các allele mới, cung cấp nguồn nguyên liệu sơ cấp cho tiến hóa và chọn giống."
+          },
+          {
+            label: "d)",
+            text: "Có thể làm cho sinh vật ngày càng đa dạng, phong phú.",
+            answer: true,
+            explanation: "Đúng. Nhờ tạo ra các biến dị di truyền mới nên đột biến gene góp phần làm tăng đa dạng sinh học."
+          }
+        ]
+      },
+      {
+        id: "b4_p2_2", lesson: 4, part: 2, origNum: 2,
+        question: "Mỗi nhận định sau là đúng hay sai khi nói về đặc điểm của đột biến thay thế một cặp nucleotide?",
+        items: [
+          {
+            label: "a)",
+            text: "Là một dạng đột biến điểm.",
+            answer: true,
+            explanation: "Đúng. Đột biến điểm gồm 3 dạng: mất, thêm và thay thế 1 cặp nucleotide."
+          },
+          {
+            label: "b)",
+            text: "Chỉ liên quan tới một bộ ba.",
+            answer: true,
+            explanation: "Đúng. Thay thế 1 cặp nucleotide chỉ làm thay đổi tối đa 1 bộ ba chứa cặp nucleotide đó."
+          },
+          {
+            label: "c)",
+            text: "Làm thay đổi trình tự nucleotide của nhiều bộ ba.",
+            answer: false,
+            explanation: "Sai. Thay thế 1 cặp nucleotide không gây dịch khung đọc nên không làm thay đổi các bộ ba khác."
+          },
+          {
+            label: "d)",
+            text: "Dễ xảy ra hơn so với các dạng đột biến gene khác.",
+            answer: true,
+            explanation: "Đúng. Đột biến thay thế cặp nucleotide xảy ra phổ biến và dễ phát sinh nhất ngay cả khi không có tác nhân đột biến."
+          }
+        ]
+      },
+
+      // Bài 4 - Phần III (Trả lời ngắn)
+      {
+        id: "b4_p3_1", lesson: 4, part: 3, origNum: 1,
+        question: "Khi nói về đột biến gene thì có bao nhiêu mệnh đề dưới đây đúng?\n(1) Xét ở mức độ phân tử, phần nhiều đột biến điểm thường vô hại (trung tính).\n(2) Đột biến gene làm xuất hiện các allele khác nhau cung cấp nguyên liệu sơ cấp cho tiến hóa.\n(3) Mức độ gây hại của allele đột biến phụ thuộc vào điều kiện môi trường cũng như phụ thuộc vào tổ hợp gene.\n(4) Khi đột biến làm thay thế một cặp nucleotide trong gene luôn làm thay đổi trình tự amino acid trong chuỗi polypeptide.",
+        acceptedAnswers: ["3"],
+        displayAnswer: "3",
+        placeholder: "Nhập số mệnh đề đúng...",
+        explanation: "Có 3 mệnh đề đúng là (1), (2), (3). Mệnh đề (4) sai vì do tính thoái hóa của mã di truyền, đột biến thay thế có thể tạo ra codon mới cùng mã hóa cho amino acid cũ (đột biến đồng nghĩa)."
+      },
+      {
+        id: "b4_p3_2", lesson: 4, part: 3, origNum: 2,
+        question: "Khi nói về đột biến gene có bao nhiêu mệnh đề dưới đây đúng?\n(1) Đột biến thay thế một cặp nucleotide có thể làm cho gene không được biểu hiện.\n(2) Đột biến làm giảm chiều dài của gene có thể làm tăng số amino acid của chuỗi polypeptide.\n(3) Đột biến thay thế cặp A - T bằng cặp G - C không thể làm cho bộ ba mã hóa amino acid trở thành bộ ba kết thúc.\n(4) Trong quá trình nhân đôi DNA, 1 phân tử 5-BU kết cặp với A của mạch khuôn thì luôn làm phát sinh đột biến gene.",
+        acceptedAnswers: ["3"],
+        displayAnswer: "3",
+        placeholder: "Nhập số mệnh đề đúng...",
+        explanation: "Có 3 mệnh đề đúng là (1), (2), (3). Giải thích: (1) Đúng nếu đột biến xảy ra ở vùng điều hòa làm RNA polymerase không bám được; (2) Đúng nếu mất cặp nu làm biến mất bộ ba kết thúc sớm khiến dịch mã kéo dài thêm; (3) Đúng vì 3 bộ ba kết thúc (UAA, UAG, UGA) không thể hình thành từ codon mã hóa aa thông qua việc thay A-T bằng G-C; (4) Sai vì 5-BU phải trải qua 3 lần nhân đôi mới tạo ra gene đột biến (nếu tế bào sửa sai hoặc chưa nhân đôi đủ số lần thì chưa thành đột biến)."
+      },
+
+      // ==================== BÀI 5 ====================
+      // Phần I
+      {
+        id: "b5_p1_1", lesson: 5, part: 1, origNum: 1,
+        question: "Trong kĩ thuật tạo DNA tái tổ hợp, loại enzyme nào sau đây đã được sử dụng để xử lí thể truyền và gene cần chuyển để tạo cùng một loại “đầu dính”?",
+        options: ["Lipase.", "Amilase.", "Catalase.", "Restrictase."],
+        correct: 3,
+        explanation: "Enzyme cắt giới hạn (Restrictase / Restriction endonuclease) nhận biết trình tự nucleotide đặc hiệu và cắt cả thể truyền lẫn gene cần chuyển để tạo cùng một loại đầu dính bổ sung."
+      },
+      {
+        id: "b5_p1_2", lesson: 5, part: 1, origNum: 2,
+        question: "Để nối đoạn DNA của tế bào cho vào DNA plasmid, người ta sử dụng enzyme nào sau đây?",
+        options: ["amylase.", "ligase.", "endonuclease.", "polymerase."],
+        correct: 1,
+        explanation: "Enzyme nối DNA ligase xúc tác tạo liên kết phosphodiester để gắn gene cần chuyển vào thể truyền plasmid tạo thành DNA tái tổ hợp."
+      },
+      {
+        id: "b5_p1_3", lesson: 5, part: 1, origNum: 3,
+        question: "Khâu đầu tiên trong qui trình chuyển gene là việc tạo ra",
+        options: ["Gene cần chuyển", "Biến dị tổ hợp", "Gene đột biến", "DNA tái tổ hợp"],
+        correct: 3,
+        explanation: "Quy trình chuyển gene gồm 3 bước chính: (1) Tạo DNA tái tổ hợp; (2) Đưa DNA tái tổ hợp vào tế bào nhận; (3) Phân lập dòng tế bào chứa DNA tái tổ hợp."
+      },
+      {
+        id: "b5_p1_4", lesson: 5, part: 1, origNum: 4,
+        question: "Trong kĩ thuật chuyển gen, loại enzyme nào sau đây tham gia vào quá trình tạo DNA tái tổ hợp?",
+        options: ["Restrictase.", "Cellulase.", "Nitrogenase.", "Pepsin."],
+        correct: 0,
+        explanation: "Hai loại enzyme dùng để tạo DNA tái tổ hợp là Restrictase (enzyme cắt) và DNA ligase (enzyme nối)."
+      },
+      {
+        id: "b5_p1_5", lesson: 5, part: 1, origNum: 5,
+        question: "Chuột nhắt mang hormone sinh trưởng của chuột cống là thành tựu của",
+        options: ["Nhân bản vô tính", "cấy truyền phôi", "Công nghệ gene", "gây đột biến"],
+        correct: 2,
+        explanation: "Việc chuyển gene mã hóa hormone sinh trưởng từ chuột cống sang chuột nhắt là thành tựu tiêu biểu của công nghệ gene."
+      },
+      {
+        id: "b5_p1_6", lesson: 5, part: 1, origNum: 6,
+        question: "Trong công nghệ gen, để đưa gene tổng hợp insulin của người vào vi khuẩn E. coli, người ta đã sử dụng thể truyền là",
+        options: ["tế bào thực vật.", "tế bào động vật.", "nấm", "plasmid."],
+        correct: 3,
+        explanation: "Plasmid là phân tử DNA vòng nhỏ nằm trong tế bào chất của vi khuẩn, được dùng phổ biến nhất làm thể truyền để chuyển gene vào vi khuẩn E. coli."
+      },
+      {
+        id: "b5_p1_7", lesson: 5, part: 1, origNum: 7,
+        question: "Giống lúa “gạo vàng” có khả năng tổng hợp β – caroten (tiền chất tạo ra vitamin A) trong hạt được tạo ra nhờ ứng dụng",
+        options: [
+          "phương pháp cấy truyền phôi",
+          "công nghệ gene.",
+          "phương pháp lai xa và đa bội hóa.",
+          "phương pháp nhân bản vô tính."
+        ],
+        correct: 1,
+        explanation: "Lúa gạo vàng (Golden Rice) được tạo ra bằng cách chuyển gene tổng hợp β-caroten vào cây lúa thông qua công nghệ gene."
+      },
+      {
+        id: "b5_p1_8", lesson: 5, part: 1, origNum: 8,
+        question: "Dê sản xuất sữa chứa protein CFTR chữa bệnh u xơ nang tạo ra nhờ ứng dụng",
+        options: [
+          "phương pháp cấy truyền phôi",
+          "công nghệ gene.",
+          "phương pháp lai xa và đa bội hóa.",
+          "phương pháp nhân bản vô tính."
+        ],
+        correct: 1,
+        explanation: "Chuyển gene tổng hợp protein CFTR của người vào dê để tiết qua sữa là ứng dụng của công nghệ gene."
+      },
+      {
+        id: "b5_p1_9", lesson: 5, part: 1, origNum: 9,
+        question: "Trong kĩ thuật chuyển gene vào tế bào vi khuẩn, thể truyền plasmid cần phải mang gene đánh dấu",
+        options: [
+          "để chuyển DNA tái tổ hợp vào tế bào được dễ dàng.",
+          "vì plasmid phải có các gene này để có thể nhận DNA ngoại lai.",
+          "để giúp cho enzyme Restrictase cắt đúng vị trí trên plasmid.",
+          "để dễ dàng phát hiện ra các tế bào vi khuẩn đã tiếp nhận DNA tái tổ hợp."
+        ],
+        correct: 3,
+        explanation: "Gene đánh dấu (như gene kháng kháng sinh hoặc gene tạo huỳnh quang) giúp nhà khoa học nhận biết và phân lập được dòng tế bào đã nhận DNA tái tổ hợp."
+      },
+      {
+        id: "b5_p1_10", lesson: 5, part: 1, origNum: 10,
+        question: "Thể truyền thường được sử dụng trong kỹ thuật cấy gene là",
+        options: [
+          "động vật nguyên sinh.",
+          "vi khuẩn E.Coli.",
+          "plasmid hoặc thể thực khuẩn.",
+          "nấm đơn bào."
+        ],
+        correct: 2,
+        explanation: "Thể truyền (vector) phổ biến nhất trong công nghệ DNA tái tổ hợp là plasmid vi khuẩn hoặc DNA của virus (thể thực khuẩn)."
+      },
+
+      // Bài 5 - Phần II (Đúng - Sai)
+      {
+        id: "b5_p2_1", lesson: 5, part: 2, origNum: 1,
+        question: "Mỗi nhận định sau đúng hay sai khi nói về vector sử dụng trong công nghệ tạo DNA tái tổ hợp?",
+        items: [
+          {
+            label: "(a)",
+            text: "Vector có thể là plasmid từ vi khuẩn, DNA từ virus, nhiễm sắc thể từ nấm men.",
+            answer: true,
+            explanation: "Đúng. Đây là các loại vector chuyển gene phổ biến (plasmid, phage, nhiễm sắc thể nhân tạo nấm men YAC)."
+          },
+          {
+            label: "(b)",
+            text: "Nhiễm sắc thể là vector được sử dụng phổ biến.",
+            answer: false,
+            explanation: "Sai. Plasmid và DNA của virus mới là những vector được sử dụng phổ biến nhất."
+          },
+          {
+            label: "(c)",
+            text: "Đoạn DNA làm vector phải có khả năng tái bản.",
+            answer: true,
+            explanation: "Đúng. Vector bắt buộc phải có trình tự khởi đầu sao chép (ori) để tự nhân đôi độc lập trong tế bào nhận."
+          },
+          {
+            label: "(d)",
+            text: "Vector là phân tử DNA hoặc RNA.",
+            answer: false,
+            explanation: "Sai. Vector chuyển gene trong công nghệ DNA tái tổ hợp là phân tử DNA nhỏ có khả năng tái bản."
+          }
+        ]
+      },
+      {
+        id: "b5_p2_2", lesson: 5, part: 2, origNum: 2,
+        question: "Mỗi nhận định sau đúng hay sai khi nói về công nghệ gene?",
+        items: [
+          {
+            label: "(a)",
+            text: "Hiện nay công nghệ gene đang được sử dụng phổ biến là công nghệ DNA tái tổ hợp.",
+            answer: true,
+            explanation: "Đúng. Công nghệ DNA tái tổ hợp là nền tảng chủ yếu của công nghệ gene hiện đại."
+          },
+          {
+            label: "(b)",
+            text: "Trong công nghệ DNA tái tổ hợp, tế bào cho là những tế bào cung cấp các đoạn DNA gene cần chuyển.",
+            answer: true,
+            explanation: "Đúng. Tế bào cho là nơi tách chiết gene mong muốn để chuyển sang loài khác."
+          },
+          {
+            label: "(c)",
+            text: "Enzyme ligase có tác dụng tạo ra cùng “đầu dính” đối với plasmid và gene cần chuyển.",
+            answer: false,
+            explanation: "Sai. Tạo ra cùng một loại đầu dính là vai trò của enzyme cắt giới hạn Restrictase; còn Ligase là enzyme nối."
+          },
+          {
+            label: "(d)",
+            text: "Tế bào nhận trong công nghệ DNA tái tổ hợp thường là vi khuẩn E.coli.",
+            answer: true,
+            explanation: "Đúng. Vi khuẩn E. coli sinh sản rất nhanh (20 phút/lần) và dễ nuôi cấy nên thường được chọn làm tế bào nhận."
+          }
+        ]
+      },
+
+      // Bài 5 - Phần III (Trả lời ngắn)
+      {
+        id: "b5_p3_1", lesson: 5, part: 3, origNum: 1,
+        question: "Trong kĩ thuật tạo DNA tái tổ hợp, để thao tác trên vật liệu di truyền cần sử dụng các loại enzyme ở trong các công đoạn khác nhau. Trong các loại enzyme sau: DNA polymerase, amilase, restrictase, ligase, RNA polymerase, peptidase, có bao nhiêu loại enzyme được sử dụng trong kĩ thuật tạo DNA tái tổ hợp?",
+        acceptedAnswers: ["2"],
+        displayAnswer: "2",
+        placeholder: "Nhập số lượng enzyme...",
+        explanation: "Có 2 loại enzyme được dùng trong kĩ thuật tạo DNA tái tổ hợp là: restrictase (enzyme cắt giới hạn) và ligase (enzyme nối)."
+      },
+      {
+        id: "b5_p3_2", lesson: 5, part: 3, origNum: 2,
+        question: "Trong kĩ thuật tạo DNA tái tổ hợp, để thao tác trên vật liệu di truyền cần sử dụng các loại enzyme ở trong các công đoạn khác nhau. Cho các loại enzyme sau:\n1. DNA polymerase\n2. RNA polymerase\n3. Restrictase\n4. Peptidase\nHãy cho biết enzyme số mấy tham gia quá trình tạo DNA tái tổ hợp?",
+        acceptedAnswers: ["3"],
+        displayAnswer: "3",
+        placeholder: "Nhập số thứ tự enzyme...",
+        explanation: "Enzyme số 3 (Restrictase - enzyme cắt giới hạn) tham gia cắt thể truyền và gene cần chuyển để tạo DNA tái tổ hợp."
+      },
+
+      // ==================== BÀI 7 ====================
+      // Phần I
+      {
+        id: "b7_p1_1", lesson: 7, part: 1, origNum: 1,
+        question: "Ở sinh vật nhân thực, nhiễm sắc thể được cấu trúc bởi 2 thành phần chủ yếu là:",
+        options: [
+          "RNA và protein",
+          "DNA và protein",
+          "DNA và tRNA",
+          "DNA và mRNA"
+        ],
+        correct: 1,
+        explanation: "Nhiễm sắc thể ở sinh vật nhân thực được cấu tạo từ chất nhiễm sắc gồm hai thành phần chủ yếu là DNA và protein (chủ yếu là histone)."
+      },
+      {
+        id: "b7_p1_2", lesson: 7, part: 1, origNum: 2,
+        question: "Cấu trúc của một nucleosome gồm",
+        options: [
+          "một đoạn phân tử DNA quấn 11/4 vòng quanh khối cầu gồm 8 phân tử histone.",
+          "phân tử DNA quấn 7/4 vòng quanh khối cầu gồm 8 phân tử histone.",
+          "phân tử histone được quấn quanh bởi 1 đoạn DNA dài khoảng 147 nucleotide",
+          "một đoạn DNA khoảng 146 cặp nucleotide quấn 7/4 vòng quanh protein 8 histone"
+        ],
+        correct: 1,
+        explanation: "Một nucleosome gồm lõi là khối cầu 8 phân tử protein histone được quấn quanh bởi một đoạn phân tử DNA (khoảng 146-147 cặp nucleotide) quấn 7/4 vòng (1¾ vòng)."
+      },
+      {
+        id: "b7_p1_3", lesson: 7, part: 1, origNum: 3,
+        question: "Giữa hai nucleosome liên tiếp là một đoạn DNA nối và",
+        options: [
+          "một phân tử protein khác.",
+          "một phân tử protein histone.",
+          "hai phân tử protein khác.",
+          "hai phân tử protein histone."
+        ],
+        correct: 1,
+        explanation: "Nối giữa hai nucleosome liền kề là một đoạn DNA nối gắn với một phân tử protein histone (histone H1)."
+      },
+      {
+        id: "b7_p1_4", lesson: 7, part: 1, origNum: 4,
+        question: "Trong cấu trúc siêu hiển vi của nhiễm sắc thể nhân thực, sợi cơ bản có đường kính là",
+        options: ["30nm.", "10nm.", "300nm.", "700nm."],
+        correct: 1,
+        explanation: "Chuỗi nucleosome tạo thành sợi cơ bản có đường kính khoảng 10 nm."
+      },
+      {
+        id: "b7_p1_5", lesson: 7, part: 1, origNum: 5,
+        question: "Trong cấu trúc siêu hiển vi của nhiễm sắc thể nhân thực, sợi nhiễm sắc có đường kính là",
+        options: ["30nm.", "10nm.", "300nm.", "700nm."],
+        correct: 0,
+        explanation: "Sợi cơ bản (10 nm) tiếp tục cuộn xoắn tạo thành sợi nhiễm sắc có đường kính khoảng 30 nm."
+      },
+      {
+        id: "b7_p1_6", lesson: 7, part: 1, origNum: 6,
+        question: "Sắp xếp nào sau đây đúng với thứ tự tăng dần đường kính của nhiễm sắc thể?",
+        options: [
+          "Sợi cơ bản → chromatid → sợi nhiễm sắc.",
+          "Chromatid → sợi cơ bản → sợi nhiễm sắc.",
+          "Sợi cơ bản → sợi nhiễm sắc → chromatid.",
+          "Sợi nhiễm sắc → sợi cơ bản → chromatid."
+        ],
+        correct: 2,
+        explanation: "Thứ tự tăng dần đường kính các mức cấu trúc NST là: Sợi cơ bản (10 nm) → Sợi nhiễm sắc (30 nm) → Sợi siêu xoắn (300 nm) → Chromatid (700 nm)."
+      },
+      {
+        id: "b7_p1_7", lesson: 7, part: 1, origNum: 7,
+        question: "Đơn vị cấu trúc cơ bản của nhiễm sắc thể ở sinh vật nhân thực là gì?",
+        options: ["Gene.", "Nucleotide.", "Nucleosome.", "Sợi cơ bản."],
+        correct: 2,
+        explanation: "Nucleosome là đơn vị cấu trúc cơ bản của nhiễm sắc thể ở sinh vật nhân thực."
+      },
+      {
+        id: "b7_p1_8", lesson: 7, part: 1, origNum: 8,
+        question: "Chromatid có đường kính 700nm được quan sát rõ nhất ở kì nào của quá trình phân bào?",
+        options: ["Kì đầu.", "Kì giữa.", "Kì sau.", "Kì cuối."],
+        correct: 1,
+        explanation: "Ở kì giữa của nguyên phân và giảm phân, nhiễm sắc thể kép co xoắn cực đại nên quan sát rõ hình thái và kích thước nhất."
+      },
+      {
+        id: "b7_p1_9", lesson: 7, part: 1, origNum: 9,
+        question: "Trên mỗi nhiễm sắc thể, mỗi gene định vị tại một vị trí xác định gọi là",
+        options: ["locus.", "allele.", "tâm động.", "chromatid."],
+        correct: 0,
+        explanation: "Vị trí xác định của một gene trên nhiễm sắc thể được gọi là locus."
+      },
+      {
+        id: "b7_p1_10", lesson: 7, part: 1, origNum: 10,
+        question: "Ở các loài sinh sản vô tính, bộ NST ổn định được duy trì không đổi qua các thế hệ tế bào và thế hệ cơ thể là nhờ vào quá trình",
+        options: [
+          "thụ tinh.",
+          "nguyên phân.",
+          "nguyên phân và giảm phân.",
+          "nguyên phân, giảm phân và thụ tinh."
+        ],
+        correct: 1,
+        explanation: "Ở sinh vật sinh sản vô tính, bộ NST được duy trì ổn định qua các thế hệ nhờ cơ chế nguyên phân."
+      },
+      {
+        id: "b7_p1_11", lesson: 7, part: 1, origNum: 11,
+        question: "Mức độ xoắn nào sau đây của nhiễm sắc thể có đường kính khoảng 30 nm?",
+        options: [
+          "Sợi cơ bản.",
+          "Sợi nhiễm sắc.",
+          "Sợi siêu xoắn (vùng xếp cuộn).",
+          "Chromatid."
+        ],
+        correct: 1,
+        explanation: "Sợi nhiễm sắc có đường kính khoảng 30 nm (do sợi cơ bản 10 nm cuộn xoắn tạo thành)."
+      },
+      {
+        id: "b7_p1_12", lesson: 7, part: 1, origNum: 12,
+        question: "Ở sinh vật nhân thực, vùng trình tự nucleotide đặc biệt giúp nhiễm sắc thể liên kết với thoi phân bào trong quá trình nguyên phân và giảm phân được gọi là gì?",
+        options: [
+          "Vùng khởi đầu sao chép.",
+          "Vùng điều hòa.",
+          "Tâm động.",
+          "Vùng đầu mút."
+        ],
+        correct: 2,
+        explanation: "Tâm động là vị trí liên kết với sợi tơ của thoi phân bào giúp nhiễm sắc thể di chuyển về các cực tế bào khi phân chia."
+      },
+
+      // Bài 7 - Phần II (Đúng - Sai)
+      {
+        id: "b7_p2_1", lesson: 7, part: 2, origNum: 1,
+        question: "Mỗi nhận định sau là đúng hay sai khi nói về nhiễm sắc thể?",
+        items: [
+          {
+            label: "a)",
+            text: "Thành phần gồm DNA và rRNA.",
+            answer: false,
+            explanation: "Sai. Nhiễm sắc thể ở sinh vật nhân thực được cấu tạo từ DNA và protein histone (không phải rRNA)."
+          },
+          {
+            label: "b)",
+            text: "Sợi cơ bản có đường kính 10 nm.",
+            answer: true,
+            explanation: "Đúng. Chuỗi nucleosome tạo nên sợi cơ bản đường kính 10 nm."
+          },
+          {
+            label: "c)",
+            text: "Có chức năng lưu giữ, bảo quản và truyền đạt thông tin di truyền.",
+            answer: true,
+            explanation: "Đúng. Vì NST chứa DNA mang gene nên NST có chức năng lưu giữ, bảo quản và truyền đạt thông tin di truyền."
+          },
+          {
+            label: "d)",
+            text: "NST của các loài sinh vật khác nhau không phải chỉ ở số lượng và hình thái mà chủ yếu ở các gene trên đó.",
+            answer: true,
+            explanation: "Đúng. Tính đặc trưng quan trọng nhất quyết định đặc điểm của mỗi loài là thành phần và trình tự sắp xếp các gene trên NST."
+          }
+        ]
+      },
+      {
+        id: "b7_p2_2", lesson: 7, part: 2, origNum: 2,
+        question: "Khi nói về NST ở sinh vật nhân thực, phát biểu nào đúng, phát biểu nào sai?",
+        items: [
+          {
+            label: "a)",
+            text: "Bộ NST của loài đặc trưng về hình dạng, số lượng, kích thước và cấu trúc.",
+            answer: true,
+            explanation: "Đúng. Mỗi loài sinh vật đều có bộ NST đặc trưng ổn định."
+          },
+          {
+            label: "b)",
+            text: "Số lượng NST của các loài không phản ánh mức độ tiến hóa cao hay thấp.",
+            answer: true,
+            explanation: "Đúng. Ví dụ gà và chó có 2n = 78 nhiều hơn người (2n = 46), nên số lượng NST không phản ánh trình độ tiến hóa."
+          },
+          {
+            label: "c)",
+            text: "NST được cấu tạo từ chất nhiễm sắc bao gồm chủ yếu là DNA và protein histone.",
+            answer: true,
+            explanation: "Đúng. DNA kết hợp với protein histone tạo thành các nucleosome cấu trúc nên NST."
+          },
+          {
+            label: "d)",
+            text: "Trong các tế bào NST luôn tồn tại thành từng cặp tương đồng (gọi là bộ NST lưỡng bội 2n).",
+            answer: false,
+            explanation: "Sai. Trong tế bào giao tử (trứng, tinh trùng) hoặc cơ thể đơn bội, NST chỉ tồn tại thành từng chiếc đơn lẻ (bộ đơn bội n)."
+          }
+        ]
+      },
+
+      // Bài 7 - Phần III (Trả lời ngắn)
+      {
+        id: "b7_p3_1", lesson: 7, part: 3, origNum: 1,
+        question: "Trong cấu trúc siêu hiển vi của NST ở sinh vật nhân thực, mức xoắn 3 (siêu xoắn) có đường kính bao nhiêu nm?",
+        acceptedAnswers: ["300", "300 nm", "300nm"],
+        displayAnswer: "300 nm",
+        placeholder: "Nhập số đo (ví dụ: 300)",
+        explanation: "Mức xoắn 1 (sợi cơ bản): 10 nm → Mức xoắn 2 (sợi nhiễm sắc): 30 nm → Mức xoắn 3 (sợi siêu xoắn / vùng xếp cuộn): 300 nm → Chromatid: 700 nm."
+      },
+      {
+        id: "b7_p3_2", lesson: 7, part: 3, origNum: 2,
+        question: "Trong các mức cấu trúc siêu hiển vi của nhiễm sắc thể điển hình ở sinh vật nhân thực, sợi cơ bản có đường kính khoảng bao nhiêu nm?",
+        acceptedAnswers: ["10", "10 nm", "10nm"],
+        displayAnswer: "10 nm",
+        placeholder: "Nhập số đo (ví dụ: 10)",
+        explanation: "Sợi cơ bản (chuỗi nucleosome) có đường kính khoảng 10 nm."
+      },
+      {
+        id: "b7_p3_3", lesson: 7, part: 3, origNum: 3,
+        question: "Hình bên mô tả quá trình nhân đôi của cặp NST tương đồng, tâm động là cấu trúc số bao nhiêu?",
+        svg: SVG_DIAGRAMS.bai7_p3_q3,
+        acceptedAnswers: ["2"],
+        displayAnswer: "2",
+        placeholder: "Nhập số thứ tự (1 - 5)...",
+        explanation: "Trên sơ đồ: (1) là cặp NST đơn tương đồng; (2) là tâm động (eo thắt nơi gắn thoi phân bào); (3) là cặp NST kép tương đồng sau nhân đôi; (4) và (5) là hai chromatid chị em."
       }
+    ];
+
+    // =========================================================================
+    // 3. QUẢN LÝ TRẠNG THÁI ỨNG DỤNG (STATE)
+    // =========================================================================
+    const state = {
+      selectedLessons: new Set([1, 2, 3, 4, 5, 7]), // Mặc định chọn tất cả
+      multiLessonMode: false, // Mặc định bấm chọn 1 bài cho nhanh, bật lên để chọn nhiều
+      selectedParts: new Set([1, 2, 3]), // Mặc định chọn đủ 3 phần
+      shuffleQuestions: false,
+      shuffleOptions: false,
+      showExplanation: true,
+      onlyWrong: false,
+      questionOrder: [], // Mảng chứa ID câu hỏi theo thứ tự hiện tại
+      optionOrders: {},  // Map qId -> mảng index đáp án [0, 1, 2, 3] đã trộn
+      userAnswers: {}    // Lưu kết quả người dùng làm:
+                         // Phần 1: { selected: number }
+                         // Phần 2: { sub: { 0: true/false, 1: ... } }
+                         // Phần 3: { input: string, checked: boolean, isCorrect: boolean }
+    };
+
+    // Hàm trộn mảng Fisher-Yates
+    function shuffleArray(arr) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    // Khởi tạo thứ tự câu hỏi & thứ tự đáp án
+    function buildOrders() {
+      const baseIds = QUESTIONS.map(q => q.id);
+      state.questionOrder = state.shuffleQuestions ? shuffleArray(baseIds) : baseIds;
+
+      QUESTIONS.forEach(q => {
+        if (q.part === 1) {
+          const indices = [0, 1, 2, 3];
+          state.optionOrders[q.id] = state.shuffleOptions ? shuffleArray(indices) : indices;
+        }
+      });
+    }
+
+    // Kiểm tra trạng thái làm bài của 1 câu hỏi
+    function getQuestionStatus(q) {
+      const ans = state.userAnswers[q.id];
+      if (!ans) return { attempted: false, isCorrect: false, hasWrong: false };
+
+      if (q.part === 1) {
+        if (ans.selected === undefined) return { attempted: false, isCorrect: false, hasWrong: false };
+        const ok = ans.selected === q.correct;
+        return { attempted: true, isCorrect: ok, hasWrong: !ok };
+      }
+
+      if (q.part === 2) {
+        const sub = ans.sub || {};
+        const keys = Object.keys(sub);
+        if (keys.length === 0) return { attempted: false, isCorrect: false, hasWrong: false };
+        let allDone = keys.length === q.items.length;
+        let allRight = true;
+        let anyWrong = false;
+        q.items.forEach((item, idx) => {
+          if (sub[idx] === undefined) {
+            allRight = false;
+          } else if (sub[idx] !== item.answer) {
+            allRight = false;
+            anyWrong = true;
+          }
+        });
+        return {
+          attempted: allDone,
+          isCorrect: allDone && allRight,
+          hasWrong: anyWrong
+        };
+      }
+
+      if (q.part === 3) {
+        if (!ans.checked) return { attempted: false, isCorrect: false, hasWrong: false };
+        return {
+          attempted: true,
+          isCorrect: ans.isCorrect,
+          hasWrong: !ans.isCorrect
+        };
+      }
+
+      return { attempted: false, isCorrect: false, hasWrong: false };
+    }
+
+    // =========================================================================
+    // 4. RENDER GIAO DIỆN BỘ LỌC & THỐNG KÊ
+    // =========================================================================
+    function renderLessonPills() {
+      const container = document.getElementById("lesson-pills");
+      const allSelected = state.selectedLessons.size === LESSONS.length;
+
+      let html = `
+        <button type="button" onclick="selectAllLessons()"
+          class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border transition cursor-pointer ${
+            allSelected
+              ? "bg-emerald-600 text-white border-emerald-600 shadow-sm"
+              : "bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700"
+          }">
+          Tất cả (${QUESTIONS.length} câu)
+        </button>
+      `;
+
+      LESSONS.forEach(lesson => {
+        const count = QUESTIONS.filter(q => q.lesson === lesson.id).length;
+        const isSelected = !allSelected && state.selectedLessons.has(lesson.id);
+        const isHighlighted = state.multiLessonMode ? state.selectedLessons.has(lesson.id) : isSelected;
+
+        html += `
+          <button type="button" onclick="toggleLesson(${lesson.id})"
+            class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border transition cursor-pointer flex items-center gap-1.5 ${
+              isHighlighted
+                ? "bg-emerald-600 text-white border-emerald-600 shadow-sm"
+                : "bg-white hover:bg-emerald-50 dark:bg-slate-800/80 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border-slate-200 dark:border-slate-700"
+            }" title="${lesson.title}">
+            <span>${lesson.short}</span>
+            <span class="text-[11px] px-1.5 py-0.5 rounded-md ${
+              isHighlighted
+                ? "bg-emerald-700/80 text-emerald-50"
+                : "bg-slate-100 dark:bg-slate-700 text-slate-500 dark:text-slate-400"
+            }">${count}</span>
+          </button>
+        `;
+      });
+
+      container.innerHTML = html;
+    }
+
+    function renderPartPills() {
+      const container = document.getElementById("part-pills");
+      const allPartsSelected = state.selectedParts.size === PARTS.length;
+
+      let html = `
+        <button type="button" onclick="selectAllParts()"
+          class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border transition cursor-pointer ${
+            allPartsSelected
+              ? "bg-blue-600 text-white border-blue-600 shadow-sm"
+              : "bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700"
+          }">
+          Tất cả các phần
+        </button>
+      `;
+
+      PARTS.forEach(part => {
+        const count = QUESTIONS.filter(
+          q => state.selectedLessons.has(q.lesson) && q.part === part.id
+        ).length;
+        const active = state.selectedParts.has(part.id);
+
+        html += `
+          <button type="button" onclick="togglePart(${part.id})"
+            class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border transition cursor-pointer flex items-center gap-1.5 ${
+              active
+                ? "bg-blue-600 text-white border-blue-600 shadow-sm"
+                : "bg-white hover:bg-blue-50 dark:bg-slate-800/80 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border-slate-200 dark:border-slate-700"
+            }">
+            <span>${active ? "✓ " : ""}${part.short}</span>
+            <span class="text-[11px] px-1.5 py-0.5 rounded-md ${
+              active
+                ? "bg-blue-700/80 text-blue-50"
+                : "bg-slate-100 dark:bg-slate-700 text-slate-500 dark:text-slate-400"
+            }">${count}</span>
+          </button>
+        `;
+      });
+
+      container.innerHTML = html;
+    }
+
+    function updateStatsAndSummary(filteredQuestions) {
+      let totalInFilter = filteredQuestions.length;
+      let attemptedCount = 0;
+      let correctCount = 0;
+      let wrongCountGlobal = 0;
+
+      // Đếm số câu sai trên toàn bộ kho câu hỏi
+      QUESTIONS.forEach(q => {
+        const st = getQuestionStatus(q);
+        if (st.hasWrong) wrongCountGlobal++;
+      });
+
+      filteredQuestions.forEach(q => {
+        const st = getQuestionStatus(q);
+        if (st.attempted) attemptedCount++;
+        if (st.isCorrect) correctCount++;
+      });
+
+      const pct = attemptedCount > 0 ? Math.round((correctCount / attemptedCount) * 100) : 0;
+
+      document.getElementById("stat-done").textContent = `${attemptedCount}/${totalInFilter}`;
+      document.getElementById("stat-correct").textContent = correctCount;
+      document.getElementById("stat-percent").textContent = `${pct}%`;
+      document.getElementById("wrong-count").textContent = wrongCountGlobal;
+
+      // Cập nhật dòng tóm tắt bộ đề
+      const lessonNames = state.selectedLessons.size === LESSONS.length
+        ? "Tất cả 6 bài học"
+        : LESSONS.filter(l => state.selectedLessons.has(l.id)).map(l => l.short).join(", ");
+
+      const partNames = state.selectedParts.size === PARTS.length
+        ? "Tất cả 3 phần"
+        : PARTS.filter(p => state.selectedParts.has(p.id)).map(p => p.short).join(" + ");
+
+      document.getElementById("active-filter-summary").innerHTML = `
+        Đang ôn: <span class="text-emerald-600 dark:text-emerald-400">${lessonNames || "Chưa chọn bài"}</span> 
+        • <span class="text-blue-600 dark:text-blue-400">${partNames || "Chưa chọn phần"}</span> 
+        <span class="text-slate-500 dark:text-slate-400 font-normal">(${totalInFilter} câu hỏi)</span>
+      `;
+    }
+
+    // =========================================================================
+    // 5. RENDER DANH SÁCH CÂU HỎI
+    // =========================================================================
+    function getFilteredQuestions() {
+      const qMap = new Map(QUESTIONS.map(q => [q.id, q]));
+      return state.questionOrder
+        .map(id => qMap.get(id))
+        .filter(q => {
+          if (!state.selectedLessons.has(q.lesson)) return false;
+          if (!state.selectedParts.has(q.part)) return false;
+          if (state.onlyWrong) {
+            const st = getQuestionStatus(q);
+            if (!st.hasWrong) return false;
+          }
+          return true;
+        });
+    }
+
+    function renderQuestions() {
+      const container = document.getElementById("questions-container");
+      const emptyState = document.getElementById("empty-state");
+      const filtered = getFilteredQuestions();
+
+      updateStatsAndSummary(filtered);
+
+      if (filtered.length === 0) {
+        container.innerHTML = "";
+        emptyState.classList.remove("hidden");
+        return;
+      }
+
+      emptyState.classList.add("hidden");
+      const letters = ["A", "B", "C", "D"];
+
+      container.innerHTML = filtered.map((q, displayIdx) => {
+        const lessonObj = LESSONS.find(l => l.id === q.lesson);
+        const partObj = PARTS.find(p => p.id === q.part);
+        const ans = state.userAnswers[q.id];
+
+        // Badge màu theo từng phần
+        let partBadgeClass = "bg-blue-50 text-blue-700 border-blue-200 dark:bg-blue-950/60 dark:text-blue-300 dark:border-blue-800";
+        if (q.part === 2) {
+          partBadgeClass = "bg-purple-50 text-purple-700 border-purple-200 dark:bg-purple-950/60 dark:text-purple-300 dark:border-purple-800";
+        } else if (q.part === 3) {
+          partBadgeClass = "bg-amber-50 text-amber-700 border-amber-200 dark:bg-amber-950/60 dark:text-amber-300 dark:border-amber-800";
+        }
+
+        let bodyHtml = "";
+
+        // ---------------- PHẦN I: TRẮC NGHIỆM 4 LỰA CHỌN ----------------
+        if (q.part === 1) {
+          const order = state.optionOrders[q.id] || [0, 1, 2, 3];
+          const isAnswered = ans && ans.selected !== undefined;
+
+          const optionsHtml = order.map((origOptIdx, visualIdx) => {
+            const letter = letters[visualIdx];
+            const optText = q.options[origOptIdx];
+            const isThisSelected = isAnswered && ans.selected === origOptIdx;
+            const isThisCorrect = origOptIdx === q.correct;
+
+            let cardStyle = "border-slate-200 dark:border-slate-700/80 bg-slate-50/70 dark:bg-slate-800/40 hover:border-emerald-400 dark:hover:border-emerald-500 hover:bg-emerald-50/40 dark:hover:bg-slate-800";
+            let circleStyle = "bg-white dark:bg-slate-700 text-slate-700 dark:text-slate-200 border-slate-300 dark:border-slate-600";
+            let statusIcon = "";
+
+            if (isAnswered) {
+              if (isThisCorrect) {
+                cardStyle = "border-emerald-500 bg-emerald-50 dark:bg-emerald-950/50 text-emerald-950 dark:text-emerald-100 ring-1 ring-emerald-500";
+                circleStyle = "bg-emerald-600 text-white border-emerald-600";
+                statusIcon = `<span class="ml-auto text-emerald-600 dark:text-emerald-400 font-bold text-sm">✓ Đúng</span>`;
+              } else if (isThisSelected) {
+                cardStyle = "border-rose-500 bg-rose-50 dark:bg-rose-950/50 text-rose-950 dark:text-rose-100 ring-1 ring-rose-500";
+                circleStyle = "bg-rose-600 text-white border-rose-600";
+                statusIcon = `<span class="ml-auto text-rose-600 dark:text-rose-400 font-bold text-sm">✕ Sai</span>`;
+              } else {
+                cardStyle = "border-slate-200/70 dark:border-slate-800 opacity-65";
+              }
+            }
+
+            return `
+              <button type="button" onclick="handleSelectMcq('${q.id}', ${origOptIdx})"
+                class="w-full text-left p-3 sm:p-3.5 rounded-xl border transition-all flex items-start gap-3 cursor-pointer ${cardStyle}">
+                <span class="w-7 h-7 rounded-lg border flex-shrink-0 flex items-center justify-center text-xs sm:text-sm font-bold mt-0.5 ${circleStyle}">
+                  ${letter}
+                </span>
+                <span class="text-sm sm:text-base leading-relaxed flex-1">${optText}</span>
+                ${statusIcon}
+              </button>
+            `;
+          }).join("");
+
+          const explainHtml = (isAnswered && state.showExplanation) ? `
+            <div class="mt-3.5 p-3.5 rounded-xl bg-emerald-50/80 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800/80 text-xs sm:text-sm text-emerald-900 dark:text-emerald-200 animate-fadeIn">
+              <div class="font-bold flex items-center gap-1.5 mb-1">
+                <span>💡 Giải thích:</span>
+              </div>
+              <p class="leading-relaxed">${q.explanation}</p>
+            </div>
+          ` : "";
+
+          bodyHtml = `
+            <div class="grid grid-cols-1 gap-2.5 mt-3">
+              ${optionsHtml}
+            </div>
+            ${explainHtml}
+          `;
+        }
+
+        // ---------------- PHẦN II: TRẮC NGHIỆM ĐÚNG - SAI ----------------
+        if (q.part === 2) {
+          const subAnswers = (ans && ans.sub) ? ans.sub : {};
+
+          const itemsHtml = q.items.map((item, idx) => {
+            const chosen = subAnswers[idx]; // true, false, or undefined
+            const hasChosen = chosen !== undefined;
+            const isRight = hasChosen && chosen === item.answer;
+
+            let rowBorder = "border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-800/40";
+            if (hasChosen) {
+              rowBorder = isRight
+                ? "border-emerald-400 dark:border-emerald-700 bg-emerald-50/50 dark:bg-emerald-950/30"
+                : "border-rose-400 dark:border-rose-700 bg-rose-50/50 dark:bg-rose-950/30";
+            }
+
+            const btnTrueClass = chosen === true
+              ? (item.answer === true
+                  ? "bg-emerald-600 text-white border-emerald-600 shadow-sm"
+                  : "bg-rose-600 text-white border-rose-600 shadow-sm")
+              : "bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border-slate-300 dark:border-slate-600 hover:border-emerald-500";
+
+            const btnFalseClass = chosen === false
+              ? (item.answer === false
+                  ? "bg-emerald-600 text-white border-emerald-600 shadow-sm"
+                  : "bg-rose-600 text-white border-rose-600 shadow-sm")
+              : "bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border-slate-300 dark:border-slate-600 hover:border-rose-500";
+
+            const itemExplain = (hasChosen && state.showExplanation) ? `
+              <div class="mt-2.5 pt-2 border-t border-slate-200/80 dark:border-slate-700/80 text-xs sm:text-sm ${
+                isRight ? "text-emerald-800 dark:text-emerald-300" : "text-rose-800 dark:text-rose-300"
+              } animate-fadeIn">
+                <span class="font-bold">${isRight ? "✓ Chính xác!" : `✕ Chưa đúng (Đáp án: ${item.answer ? "Đúng" : "Sai"}).`}</span>
+                <span>${item.explanation}</span>
+              </div>
+            ` : "";
+
+            return `
+              <div class="p-3 sm:p-3.5 rounded-xl border transition-all ${rowBorder}">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                  <div class="text-sm sm:text-base leading-relaxed flex-1">
+                    <span class="font-bold text-slate-900 dark:text-white mr-1">${item.label}</span>
+                    <span>${item.text}</span>
+                  </div>
+                  <div class="flex items-center gap-2 self-end sm:self-center flex-shrink-0">
+                    <button type="button" onclick="handleSelectTf('${q.id}', ${idx}, true)"
+                      class="px-3.5 py-1.5 rounded-lg border text-xs sm:text-sm font-bold transition cursor-pointer ${btnTrueClass}">
+                      Đúng
+                    </button>
+                    <button type="button" onclick="handleSelectTf('${q.id}', ${idx}, false)"
+                      class="px-3.5 py-1.5 rounded-lg border text-xs sm:text-sm font-bold transition cursor-pointer ${btnFalseClass}">
+                      Sai
+                    </button>
+                  </div>
+                </div>
+                ${itemExplain}
+              </div>
+            `;
+          }).join("");
+
+          bodyHtml = `
+            <div class="space-y-2.5 mt-3">
+              ${itemsHtml}
+            </div>
+          `;
+        }
+
+        // ---------------- PHẦN III: TRẢ LỜI NGẮN ----------------
+        if (q.part === 3) {
+          const currentInput = ans ? (ans.input || "") : "";
+          const isChecked = ans && ans.checked;
+          const isCorrect = isChecked && ans.isCorrect;
+
+          let inputBorder = "border-slate-300 dark:border-slate-600 focus:border-emerald-500 focus:ring-emerald-500";
+          if (isChecked) {
+            inputBorder = isCorrect
+              ? "border-emerald-500 bg-emerald-50/60 dark:bg-emerald-950/40 text-emerald-900 dark:text-emerald-100"
+              : "border-rose-500 bg-rose-50/60 dark:bg-rose-950/40 text-rose-900 dark:text-rose-100";
+          }
+
+          const feedbackHtml = isChecked ? `
+            <div class="mt-3 p-3.5 rounded-xl border animate-fadeIn ${
+              isCorrect
+                ? "bg-emerald-50/90 dark:bg-emerald-950/40 border-emerald-200 dark:border-emerald-800 text-emerald-900 dark:text-emerald-200"
+                : "bg-rose-50/90 dark:bg-rose-950/40 border-rose-200 dark:border-rose-800 text-rose-900 dark:text-rose-200"
+            }">
+              <div class="font-bold text-sm mb-1">
+                ${isCorrect
+                  ? `🎉 Chính xác! Đáp án chuẩn là: <span class="underline">${q.displayAnswer}</span>`
+                  : `❌ Chưa chính xác! Đáp án đúng là: <span class="px-2 py-0.5 rounded bg-emerald-600 text-white font-bold">${q.displayAnswer}</span>`
+                }
+              </div>
+              ${state.showExplanation ? `<p class="text-xs sm:text-sm leading-relaxed mt-1.5">💡 <strong>Giải thích:</strong> ${q.explanation}</p>` : ""}
+            </div>
+          ` : "";
+
+          bodyHtml = `
+            <div class="mt-3">
+              <div class="flex flex-col sm:flex-row gap-2.5">
+                <input type="text" id="input-${q.id}" value="${escapeHtml(currentInput)}"
+                  placeholder="${q.placeholder || 'Nhập câu trả lời của bạn...'}"
+                  onkeydown="if(event.key==='Enter'){ handleCheckShort('${q.id}'); }"
+                  class="flex-1 px-4 py-2.5 rounded-xl border text-sm sm:text-base bg-white dark:bg-slate-800 outline-none focus:ring-2 transition ${inputBorder}" />
+                <button type="button" onclick="handleCheckShort('${q.id}')"
+                  class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white font-semibold text-sm shadow-sm transition cursor-pointer flex-shrink-0">
+                  Kiểm tra đáp án
+                </button>
+              </div>
+              ${feedbackHtml}
+            </div>
+          `;
+        }
+
+        // Xử lý xuống dòng trong đề bài nếu có \n
+        const formattedQuestion = q.question.replace(/\n/g, "<br/>");
+
+        return `
+          <article id="card-${q.id}" class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-4 sm:p-6 shadow-sm transition-all">
+            <!-- Header thẻ câu hỏi -->
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="px-2.5 py-1 rounded-lg bg-slate-900 dark:bg-slate-700 text-white text-xs font-bold">
+                  Câu ${displayIdx + 1}
+                </span>
+                <span class="px-2.5 py-1 rounded-lg bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800 text-xs font-semibold">
+                  ${lessonObj.short}
+                </span>
+                <span class="px-2.5 py-1 rounded-lg border text-xs font-semibold ${partBadgeClass}">
+                  ${partObj.short}
+                </span>
+              </div>
+              <span class="text-xs text-slate-400 dark:text-slate-500">
+                (Câu ${q.origNum} trong đề gốc)
+              </span>
+            </div>
+
+            <!-- Nội dung câu hỏi -->
+            <div class="text-base sm:text-[17px] font-semibold text-slate-900 dark:text-slate-100 leading-relaxed">
+              ${formattedQuestion}
+            </div>
+
+            <!-- Sơ đồ SVG minh họa (nếu có) -->
+            ${q.svg || ""}
+
+            <!-- Khu vực trả lời -->
+            ${bodyHtml}
+          </article>
+        `;
+      }).join("");
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/"/g, "&quot;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;");
+    }
+
+    // =========================================================================
+    // 6. CÁC HÀM XỬ LÝ TƯƠNG TÁC NGƯỜI DÙNG
+    // =========================================================================
+
+    // Chọn/bỏ chọn bài học
+    window.toggleLesson = function(lessonId) {
+      if (state.multiLessonMode) {
+        if (state.selectedLessons.has(lessonId)) {
+          if (state.selectedLessons.size > 1) {
+            state.selectedLessons.delete(lessonId);
+          }
+        } else {
+          state.selectedLessons.add(lessonId);
+        }
+      } else {
+        // Chế độ chọn nhanh 1 bài
+        state.selectedLessons = new Set([lessonId]);
+      }
+      renderAll();
+    };
+
+    window.selectAllLessons = function() {
+      state.selectedLessons = new Set(LESSONS.map(l => l.id));
+      renderAll();
+    };
+
+    // Chọn/bỏ chọn phần ôn luyện
+    window.togglePart = function(partId) {
+      if (state.selectedParts.has(partId)) {
+        if (state.selectedParts.size > 1) {
+          state.selectedParts.delete(partId);
+        }
+      } else {
+        state.selectedParts.add(partId);
+      }
+      renderAll();
+    };
+
+    window.selectAllParts = function() {
+      state.selectedParts = new Set(PARTS.map(p => p.id));
+      renderAll();
+    };
+
+    // Xử lý chọn đáp án Phần I (Nhiều lựa chọn)
+    window.handleSelectMcq = function(qId, origOptIdx) {
+      state.userAnswers[qId] = { selected: origOptIdx };
+      renderQuestions();
+    };
+
+    // Xử lý chọn Đúng / Sai Phần II
+    window.handleSelectTf = function(qId, itemIdx, boolVal) {
+      if (!state.userAnswers[qId]) {
+        state.userAnswers[qId] = { sub: {} };
+      }
+      state.userAnswers[qId].sub[itemIdx] = boolVal;
+      renderQuestions();
+    };
+
+    // Xử lý kiểm tra Phần III (Trả lời ngắn)
+    window.handleCheckShort = function(qId) {
+      const inputEl = document.getElementById(`input-${qId}`);
+      if (!inputEl) return;
+      const rawVal = inputEl.value.trim();
+      if (!rawVal) {
+        inputEl.focus();
+        return;
+      }
+
+      const q = QUESTIONS.find(item => item.id === qId);
+      const normalizedUser = rawVal.toLowerCase().replace(/\s+/g, "");
+      const isCorrect = q.acceptedAnswers.some(
+        ans => ans.toLowerCase().replace(/\s+/g, "") === normalizedUser
+      );
+
+      state.userAnswers[qId] = {
+        input: rawVal,
+        checked: true,
+        isCorrect: isCorrect
+      };
+
+      renderQuestions();
+    };
+
+    function renderAll() {
+      renderLessonPills();
+      renderPartPills();
+      renderQuestions();
+    }
+
+    // =========================================================================
+    // 7. GẮN SỰ KIỆN CHO CÁC NÚT ĐIỀU KHIỂN & KHỞI TẠO
+    // =========================================================================
+    document.addEventListener("DOMContentLoaded", () => {
+      // Khởi tạo theme (tự động nhận diện Dark Mode hệ thống hoặc lưu trữ)
+      const savedTheme = localStorage.getItem("sinh12_theme");
+            if (savedTheme === "dark" || (!savedTheme && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+        document.documentElement.classList.add("dark");
+      }
+
+      // Đặt các file MP3 cùng thư mục với index.html và tải chúng lên GitHub.
+      // Khi thêm bài, sao chép một dòng mẫu bên dưới, đổi title/src cho khớp tên file,
+      // rồi bỏ dấu // ở đầu dòng đó.
+      const musicPlaylist = [
+        { title: "Nhạc học tập", src: "music.mp3" },
+        // { title: "Tên bài 2", src: "music-2.mp3" },
+        // { title: "Tên bài 3", src: "music-3.mp3" },
+      ];
+      // Ví dụ: file 
+      const audio = document.getElementById("study-audio");
+      const musicButton = document.getElementById("btn-music-toggle");
+      const trackName = document.getElementById("music-track-name");
+      let currentTrackIndex = 0;
+
+      function showCurrentTrack() {
+        const track = musicPlaylist[currentTrackIndex];
+        audio.src = track.src;
+        trackName.textContent = `${currentTrackIndex + 1}/${musicPlaylist.length} • ${track.title}`;
+      }
+
+      function updateMusicButton() {
+        const isPlaying = !audio.paused;
+        musicButton.textContent = isPlaying ? "⏸ Tạm dừng" : "▶ Phát nhạc";
+        musicButton.setAttribute("aria-label", isPlaying ? "Tạm dừng nhạc" : "Phát nhạc");
+      }
+
+      musicButton.addEventListener("click", () => {
+        if (audio.paused) {
+          audio.play().catch(() => {});
+        } else {
+          audio.pause();
+        }
+      });
+      audio.addEventListener("play", updateMusicButton);
+      audio.addEventListener("pause", updateMusicButton);
+      audio.addEventListener("ended", () => {
+        currentTrackIndex = (currentTrackIndex + 1) % musicPlaylist.length;
+        showCurrentTrack();
+        audio.play().catch(() => {});
+      });
+
+      showCurrentTrack();
+      audio.play().catch(() => {});
+
+      document.getElementById("btn-theme").addEventListener("click", () => {
+        const isDark = document.documentElement.classList.toggle("dark");
+        localStorage.setItem("sinh12_theme", isDark ? "dark" : "light");
+      });
+
+      // Chế độ chọn nhiều bài
+      document.getElementById("chk-multi-lesson").addEventListener("change", (e) => {
+        state.multiLessonMode = e.target.checked;
+        renderLessonPills();
+      });
+
+      // Công tắc Trộn thứ tự câu hỏi
+      document.getElementById("toggle-shuffle-q").addEventListener("change", (e) => {
+        state.shuffleQuestions = e.target.checked;
+        buildOrders();
+        renderQuestions();
+      });
+
+      // Công tắc Đảo đáp án A, B, C, D
+      document.getElementById("toggle-shuffle-opt").addEventListener("change", (e) => {
+        state.shuffleOptions = e.target.checked;
+        buildOrders();
+        renderQuestions();
+      });
+
+      // Công tắc Hiện giải thích ngay
+      document.getElementById("toggle-explain").addEventListener("change", (e) => {
+        state.showExplanation = e.target.checked;
+        renderQuestions();
+      });
+
+      // Công tắc Chỉ xem câu làm sai
+      document.getElementById("toggle-only-wrong").addEventListener("change", (e) => {
+        state.onlyWrong = e.target.checked;
+        renderQuestions();
+      });
+
+      // Nút Xáo trộn ngay
+      document.getElementById("btn-reshuffle-now").addEventListener("click", () => {
+        state.shuffleQuestions = true;
+        state.shuffleOptions = true;
+        document.getElementById("toggle-shuffle-q").checked = true;
+        document.getElementById("toggle-shuffle-opt").checked = true;
+        buildOrders();
+        renderQuestions();
+      });
+
+      // Nút Làm lại toàn bộ
+      document.getElementById("btn-reset-all").addEventListener("click", () => {
+        state.userAnswers = {};
+        state.onlyWrong = false;
+        document.getElementById("toggle-only-wrong").checked = false;
+        buildOrders();
+        renderAll();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+
+      // Nút đặt lại bộ lọc khi màn hình trống
+      document.getElementById("btn-reset-filters").addEventListener("click", () => {
+        state.selectedLessons = new Set(LESSONS.map(l => l.id));
+        state.selectedParts = new Set(PARTS.map(p => p.id));
+        state.onlyWrong = false;
+        document.getElementById("toggle-only-wrong").checked = false;
+        renderAll();
+      });
+
+      // Nút cuộn lên đầu trang
+      const btnTop = document.getElementById("btn-scroll-top");
+      window.addEventListener("scroll", () => {
+        if (window.scrollY > 350) {
+          btnTop.classList.remove("opacity-0", "pointer-events-none");
+        } else {
+          btnTop.classList.add("opacity-0", "pointer-events-none");
+        }
+      });
+      btnTop.addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+
+      // Khởi chạy lần đầu
+      buildOrders();
+      renderAll();
     });
-  }
-}
-
-function tone(f,d,ty,v,w,f2){const o=AC.createOscillator(),g=AC.createGain(),s=AC.currentTime+(w||0);o.type=ty;o.frequency.setValueAtTime(f,s);if(f2)o.frequency.exponentialRampToValueAtTime(f2,s+d);g.gain.setValueAtTime(0,s);g.gain.linearRampToValueAtTime(v,s+.01);g.gain.exponentialRampToValueAtTime(.001,s+d);o.connect(g);g.connect(AC.destination);o.start(s);o.stop(s+d+.05)}
-function sfx(k,n){if(mute)return;try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();if(AC.state=='suspended')AC.resume();
- if(k=='tick')tone(680,.06,'triangle',.05);
- else if(k=='swoosh')tone(300,.16,'sine',.05,0,900);
- else if(k=='flag'){tone(900,.08,'square',.04);tone(1300,.1,'square',.03,.06)}
- else if(k=='ok'){const f=784*Math.pow(2,Math.min(n||0,12)/24);tone(f,.2,'sine',.16);tone(f*1.5,.32,'sine',.14,.09)}
- else if(k=='no'){tone(190,.3,'sawtooth',.08);tone(140,.32,'sawtooth',.07,.1);navigator.vibrate&&navigator.vibrate(60)}
- else if(k=='combo')[784,988,1175,1568,1976].forEach((f,i)=>tone(f,.25,'triangle',.1,i*.06));
- else if(k=='lvl')[523,659,784,1047,784,1047,1319].forEach((f,i)=>tone(f,.3,'triangle',.13,i*.09));
- else if(k=='warn')tone(1000,.08,'square',.04);
- else if(k=='win')[523,659,784,1047,1319].forEach((f,i)=>tone(f,.4,'triangle',.14,i*.11));
- else if(k=='end')[392,330,262].forEach((f,i)=>tone(f,.3,'sine',.12,i*.14))}catch(e){}}
-function toast(m){const d=document.createElement('div');d.className='ts';d.textContent=m;document.body.appendChild(d);setTimeout(()=>d.remove(),1700)}
-function gain(n){const o=lv(ST.xp);ST.xp+=n;toast('+'+n+' XP');if(lv(ST.xp)>o)setTimeout(()=>{sfx('lvl');toast('🎉 Lên cấp '+lv(ST.xp)+'!')},700)}
-function rec(it,test){if(!done(it))return;const ok=okAll(it),w=new Set(W);ok?w.delete(it.id):w.add(it.id);W=[...w];LS.set('wrong',W);ST.done++;if(ok){ST.right++;if(test)ST.xp+=5;else gain(10+Math.min(S.streak,5))}LS.set('st',ST)}
-function touchDay(){const t=new Date().toLocaleDateString('sv'),y=new Date(Date.now()-864e5).toLocaleDateString('sv');if(ST.last!=t){ST.streak=ST.last==y?ST.streak+1:1;ST.last=t;LS.set('st',ST)}}
-function statsHTML(){const L=lv(ST.xp),a=(L-1)**2*60,b=L*L*60,p=Math.round((ST.xp-a)/(b-a)*100),t=new Date().toLocaleDateString('sv'),y=new Date(Date.now()-864e5).toLocaleDateString('sv'),ds=ST.last==t||ST.last==y?ST.streak:0;
-return `<div class="card"><div class="lv"><b>Lv ${L}</b><div class="xb"><i style="width:${p}%"></i></div><span class="mut">${ST.xp} XP</span></div><div class="sg"><div>🔥<b>${ds}</b><small>ngày liên tiếp</small></div><div>🎯<b>${ST.done?Math.round(ST.right/ST.done*100):0}%</b><small>chính xác</small></div><div>🏆<b>${ST.best.toFixed(1)}</b><small>điểm cao nhất</small></div><div>🔁<b>${W.length}</b><small>câu cần ôn</small></div></div></div>`}
-function fb(ok){if(practice()){S.streak=ok?S.streak+1:0;sfx(ok?'ok':'no',S.streak);if(ok&&S.streak%5==0)setTimeout(()=>{sfx('combo');toast('🔥 Combo x'+S.streak+'!')},350)}else sfx('tick')}
-function auto(it){if(!(practice()&&cfg.auto&&done(it)&&okAll(it)&&S.idx<S.items.length-1))return;const s=S,i=S.idx;setTimeout(()=>{if(S===s&&S.idx===i&&!S.fin){S.idx++;S.anim=true;sfx('swoosh');show();scrollTo(0,0)}},1100)}
-function confetti(){const c=document.createElement('canvas');c.style.cssText='position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:50';document.body.appendChild(c);const x=c.getContext('2d');c.width=innerWidth;c.height=innerHeight;const P=[...Array(130)].map(()=>({x:Math.random()*c.width,y:-20-Math.random()*c.height*.5,r:4+Math.random()*5,vx:(Math.random()-.5)*3,vy:2+Math.random()*4,a:Math.random()*6,h:Math.random()*360}));let n=0;(function f(){x.clearRect(0,0,c.width,c.height);P.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.a+=.1;x.fillStyle='hsl('+p.h+',85%,60%)';x.save();x.translate(p.x,p.y);x.rotate(p.a);x.fillRect(-p.r,-p.r/2,p.r*2,p.r);x.restore()});if(++n<260)requestAnimationFrame(f);else c.remove()})()}
-
-const pool=()=>[...D.mcq.map((q,i)=>({k:'mc',o:i,q})),...D.tf.map((q,i)=>({k:'tf',o:1e3+i,q}))].map(x=>({...x,id:x.q.bai+'|'+x.k+'|'+x.q.num})).filter(x=>cfg.bai.includes(x.q.bai)&&cfg.type.includes(x.k)&&(!cfg.wo||W.includes(x.id)));
-const fmt=s=>String(s/60|0).padStart(2,'0')+':'+String(s%60).padStart(2,'0');
-const tog=(arr,v)=>{const i=arr.indexOf(v);i>=0?arr.splice(i,1):arr.push(v)};
-
-function home(){
-  clearInterval(timer);S=null;
-  const n=pool().length;
-  app.innerHTML=`
-  <div class="yuki-simple">Yuki</div>
-  <h1><span class="grad">Ôn thi Lịch sử 12</span><br>ASEAN 🌏</h1>
-  <div class="mut">${D.mcq.length} câu trắc nghiệm · ${D.tf.length} câu đúng/sai · Bài 4 &amp; Bài 5</div>${statsHTML()}
-
-  <h2>Chế độ</h2><div class="row">
-   <button class="mode ${cfg.mode=='practice'?'on':''}" data-a="mode" data-v="practice">📖 Luyện tập<small>Làm câu nào biết đáp án câu đó ngay</small></button>
-   <button class="mode ${cfg.mode=='test'?'on':''}" data-a="mode" data-v="test">📝 Kiểm tra<small>Làm hết mới xem đáp án &amp; điểm</small></button></div>
-  <h2>Nội dung</h2><div class="row">
-   ${['Bài 4','Bài 5'].map(b=>`<button class="chip ${cfg.bai.includes(b)?'on':''}" data-a="bai" data-v="${b}">${b}</button>`).join('')}
-   <button class="chip ${cfg.type.includes('mc')?'on':''}" data-a="type" data-v="mc">Trắc nghiệm</button>
-   <button class="chip ${cfg.type.includes('tf')?'on':''}" data-a="type" data-v="tf">Đúng / Sai</button>
-   <button class="chip ${cfg.wo?'on':''}" data-a="wo">🔁 Chỉ câu đã sai (${W.length})</button></div>
-  <h2>Tuỳ chọn</h2><div class="card">
-   <label class="tg">Random số câu: <input type="number" id="cnt" min="0" max="${n}" value="${cfg.count||''}" placeholder="Tất cả"> <span class="mut" id="av">/ ${n} câu</span></label>
-   <label class="tg"><input type="checkbox" data-a="sq" ${cfg.sq?'checked':''}> Xáo trộn thứ tự câu hỏi</label>
-   <label class="tg"><input type="checkbox" data-a="so" ${cfg.so?'checked':''}> Xáo trộn thứ tự đáp án</label>
-   ${cfg.mode=='practice'?`<label class="tg"><input type="checkbox" data-a="auto" ${cfg.auto?'checked':''}> Tự chuyển câu khi trả lời đúng</label>`:`<label class="tg">⏳ Đếm ngược: <input type="number" id="min" min="0" max="180" value="${cfg.min||''}" placeholder="0"> <span class="mut">phút (0 = không giới hạn)</span></label>`}</div>
-  <button class="btn big" data-a="start" ${n?'':'disabled'}>${n?'Bắt đầu':'Chưa chọn nội dung'}</button>`;
-  app.className='an';const c=$('#cnt');c.oninput=()=>{cfg.count=Math.max(0,+c.value||0)};const mi=$('#min');if(mi)mi.oninput=()=>{cfg.min=Math.max(0,+mi.value||0)};
-}
-
-function start(){
-  let p=pool();const n=cfg.count>0?Math.min(cfg.count,p.length):p.length;
-  if(n<p.length)p=shuf(p).slice(0,n);
-  p=cfg.sq?shuf(p):p.sort((a,b)=>a.o-b.o);
-  const so=a=>cfg.so?shuf(a):a;
-  const items=p.map(x=>{const q=x.q,src=q.bai+' · Câu '+q.num;
-    return x.k=='mc'?{k:'mc',id:x.id,src,q:q.q,opts:so(q.opts.map((t,i)=>({t,ok:i===q.ans}))),a:null}
-    :{k:'tf',id:x.id,src,stem:q.stem,st:so(q.items),a:q.items.map(()=>null)}});
-  begin(items);
-}
-const el=()=>(Date.now()-S.t0)/1000|0,timeTxt=()=>S.limit?'⏳ '+fmt(Math.max(0,S.limit-el())):'⏱ '+fmt(el());
-function begin(items){S={items,idx:0,t0:Date.now(),fin:false,scr:'q',dur:0,anim:true,streak:0,hints:3,limit:cfg.mode=='test'&&cfg.min?cfg.min*60:0};touchDay();clearInterval(timer);timer=setInterval(tick,1000);show()}
-function tick(){if(!S||S.fin)return;const t=$('#tm'),r=S.limit-el();if(S.limit&&r<=0){toast('⏰ Hết giờ!');return finish(true)}if(t){t.textContent=timeTxt();if(S.limit&&r<=60){t.classList.add('warn');if(r<=10)sfx('warn')}}}
-
-const practice=()=>cfg.mode=='practice';
-const rvMC=it=>S.fin||(practice()&&it.a!==null);
-const rvTF=(it,j)=>S.fin||(practice()&&it.a[j]!==null);
-const done=it=>it.k=='mc'?it.a!==null:it.a.every(v=>v!==null);
-const okAll=it=>it.k=='mc'?it.a!==null&&it.opts[it.a].ok:it.st.every((s,j)=>it.a[j]===s.a);
-const tfOk=it=>it.st.filter((s,j)=>it.a[j]===s.a).length;
-const pts=it=>it.k=='mc'?(okAll(it)?.25:0):[0,.1,.25,.5,1][tfOk(it)];
-function stat(it){if(S.fin||(practice()&&done(it)))return okAll(it)?'ok':'no';if(!practice()&&(it.k=='mc'?it.a!==null:it.a.some(v=>v!==null)))return'ans';return''}
-
-function show(){
-  if(S.scr=='res')return result();
-  const it=S.items[S.idx],n=S.items.length,fx=S.fx;let body='';app.className=S.anim?'an':'';S.anim=S.fx=null;
-  if(it.k=='mc'){
-    const rv=rvMC(it);
-    body=`<p class="q">${esc(it.q)}</p>`+it.opts.map((o,j)=>`<button style="--i:${j}" class="opt ${it.hid&&it.hid.includes(j)?'hid':''} ${fx==='o'+j?'fx':''} ${it.a===j?'sel':''} ${rv&&o.ok?'ok':''} ${rv&&it.a===j&&!o.ok?'no':''}" data-a="pick" data-j="${j}" ${(S.fin||(practice()&&it.a!==null)||(it.hid&&it.hid.includes(j)))?'disabled':''}><b>${'ABCD'[j]}</b><span>${esc(o.t)}</span></button>`).join('');
-    if(rv)body+=`<div class="fb" style="color:var(--${okAll(it)?'ok':'no'})">${okAll(it)?'✓ Chính xác!':'✗ Sai — đáp án đúng: '+'ABCD'[it.opts.findIndex(o=>o.ok)]}</div>`;
-    if(practice()&&!S.fin&&it.a===null&&S.hints>0)body+=`<button class="btn ghost hint" data-a="hint">💡 Gợi ý 50:50 (còn ${S.hints})</button>`;
-  }else{
-    body=`<p class="q">${esc(it.stem[0])}</p>`+it.stem.slice(1).map(t=>`<div class="quote">${esc(t)}</div>`).join('')+`<p class="mut">Chọn Đúng hoặc Sai cho từng ý:</p>`+it.st.map((s,j)=>{
-      const rv=rvTF(it,j),v=it.a[j],good=v===s.a,lock=S.fin||(practice()&&v!==null);
-      return `<div style="--i:${j}" class="st ${fx==='t'+j?'fx':''} ${rv?(good?'ok':'no'):''}"><b>${'abcd'[j]})</b> ${esc(s.t)}<div class="tfb">${[true,false].map(x=>`<button class="${v===x?'sel':''} ${rv&&s.a===x?'ok':''}${rv&&v===x&&!good?'no':''}" data-a="tf" data-j="${j}" data-v="${x}" ${lock?'disabled':''}>${x?'Đúng':'Sai'}</button>`).join('')}</div>${rv?`<div class="fb" style="color:var(--${good?'ok':'no'})">${good?'✓ Chính xác':'✗ Đáp án đúng: '+(s.a?'Đúng':'Sai')}</div>`:''}</div>`}).join('');
-  }
-  const last=S.idx==n-1,right=S.items.filter(it=>stat(it)=='ok').length;
-  app.innerHTML=`<div class="top"><span>${practice()?'📖 Luyện tập':'📝 Kiểm tra'}${S.fin?' · Xem lại':''}</span><span id="tm" class="${S.limit&&S.limit-el()<=60?'warn':''}">${S.fin?'':timeTxt()}</span><span>${practice()&&!S.fin?(S.streak>1?'🔥x'+S.streak+' · ':'')+'Đúng '+right+'/'+S.items.filter(done).length:''}</span></div>
-  <div class="bar"><i style="width:${(S.idx+1)/n*100}%"></i></div>
-  <div class="card"><div class="src"><span>Câu ${S.idx+1}/${n} · ${esc(it.src)}</span><button class="flg ${it.f?'on':''}" data-a="flag">🚩 ${it.f?'Đã đánh dấu':'Đánh dấu'}</button></div>${body}</div>
-  <details class="card"><summary>Danh sách câu (${S.items.filter(done).length}/${n} đã làm)</summary><div class="grid">${S.items.map((x,i)=>`<button class="g ${stat(x)} ${x.f?'fl':''} ${i==S.idx?'cur':''}" data-a="go" data-i="${i}">${i+1}</button>`).join('')}</div></details>
-  <div class="nav"><button class="btn ghost" data-a="prev" ${S.idx?'':'disabled'}>← Trước</button>
-  ${last||!S.fin&&false?'':''}${last?`<button class="btn" data-a="finish">${S.fin?'Xem kết quả':(practice()?'Kết thúc':'Nộp bài')}</button>`:`<button class="btn" data-a="next">Sau →</button>`}</div>`;
-  if(!last&&!S.fin)app.querySelector('.nav').insertAdjacentHTML('beforeend',`<button class="btn ghost" data-a="finish" style="flex:.8">${practice()?'Kết thúc':'Nộp bài'}</button>`);
-}
-
-function finish(force){
-  if(S.fin){S.scr='res';return show()}
-  const un=S.items.filter(it=>!done(it)).length;
-  if(!force&&!practice()&&un){
-    const o=document.createElement('div');o.className='ov';
-    o.innerHTML=`<div class="card"><p class="q">Còn ${un} câu chưa làm xong</p><p class="mut">Nộp bài thì các câu này tính 0 điểm.</p><div class="row"><button class="btn ghost" data-a="close">Làm tiếp</button><button class="btn" data-a="force">Vẫn nộp</button></div></div>`;
-    return document.body.appendChild(o);
-  }
-  if(!practice())S.items.forEach(x=>rec(x,true));
-  S.fin=true;S.dur=(Date.now()-S.t0)/1000|0;clearInterval(timer);S.scr='res';show();
-}
-
-function result(){
-  const it=S.items,mc=it.filter(x=>x.k=='mc'),tf=it.filter(x=>x.k=='tf');
-  const got=it.reduce((s,x)=>s+pts(x),0),max=mc.length*.25+tf.length,t10=max?got/max*10:0;
-  app.innerHTML=`<div class="card score"><div class="rk">${t10>=9?'🏆 Xuất sắc':t10>=8?'🎉 Giỏi':t10>=6.5?'👍 Khá':t10>=5?'🙂 Đạt':'💪 Cố gắng thêm nhé'}</div><div class="mut">Điểm quy đổi (thang 10)</div><div class="n" id="sc">0.00</div>
-  <div>${got.toFixed(2)} / ${max.toFixed(2)} điểm · ⏱ ${fmt(S.dur)}</div></div>
-  <div class="card">${mc.length?`<div>Trắc nghiệm: <b>${mc.filter(okAll).length}/${mc.length}</b> câu đúng (0,25 đ/câu)</div>`:''}
-  ${tf.length?`<div>Đúng/Sai: <b>${tf.reduce((s,x)=>s+tfOk(x),0)}/${tf.length*4}</b> ý đúng (1 ý 0,1 · 2 ý 0,25 · 3 ý 0,5 · 4 ý 1 điểm/câu)</div>`:''}</div>
-  <h2>Chi tiết từng câu</h2><div class="grid">${it.map((x,i)=>`<button class="g ${okAll(x)?'ok':'no'}" data-a="go" data-i="${i}" data-r="1">${i+1}</button>`).join('')}</div>
-  <div class="row" style="margin-top:18px"><button class="btn" data-a="review">Xem lại đáp án</button>${it.some(x=>!okAll(x))?`<button class="btn" data-a="redo">🔁 Làm lại câu sai</button>`:''}<button class="btn ghost" data-a="start">Làm lại (đề mới)</button><button class="btn ghost" data-a="home">Trang chủ</button></div>`;
-  app.className='an';const el=$('#sc'),t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/1100);el.textContent=(t10*(1-Math.pow(1-p,3))).toFixed(2);if(p<1)requestAnimationFrame(f)})(t0);
-  if(!S.shown){S.shown=1;ST.best=Math.max(ST.best,t10);LS.set('st',ST);if(t10>=8){sfx('win','conffeti')}else sfx('end')}
-}
-
-document.addEventListener('click',e=>{
-  const b=e.target.closest('[data-a]');if(!b||b.disabled)return;
-  const a=b.dataset.a,v=b.dataset.v,j=+b.dataset.j;
-  if(a!='pick'&&a!='tf'&&a!='mute'&&a!='force')sfx(['prev','next','go','start','review','redo'].includes(a)?'swoosh':'tick');
-  if(a=='mode'){cfg.mode=v;home()}
-  else if(a=='bai'){tog(cfg.bai,v);home()}else if(a=='type'){tog(cfg.type,v);home()}
-  else if(a=='sq'||a=='so'||a=='auto'){cfg[a]=b.checked}
-  else if(a=='start')start();else if(a=='home')home();
-  else if(a=='pick'){const it=S.items[S.idx];it.a=j;S.fx='o'+j;fb(it.opts[j].ok);if(practice())rec(it);show();auto(it)}
-  else if(a=='tf'){const it=S.items[S.idx];it.a[j]=v=='true';S.fx='t'+j;fb(it.a[j]===it.st[j].a);if(practice())rec(it);show();auto(it)}
-  else if(a=='hint'){const it=S.items[S.idx];it.hid=shuf(it.opts.map((o,i)=>i).filter(i=>!it.opts[i].ok)).slice(0,2);S.hints--;sfx('flag');show()}
-  else if(a=='flag'){S.items[S.idx].f=!S.items[S.idx].f;show()}
-  else if(a=='wo'){cfg.wo=!cfg.wo;home()}
-  else if(a=='redo'){begin(S.items.filter(x=>!okAll(x)).map(x=>({...x,a:x.k=='mc'?null:x.a.map(()=>null),hid:null,f:false})))}
-  else if(a=='mute'){mute=!mute;try{localStorage.setItem('mute',mute?'1':'0')}catch(e){}}
-  else if(a=='go'){S.idx=+b.dataset.i;S.scr='q';S.anim=true;show();scrollTo(0,0)}
-  else if(a=='prev'){S.idx--;S.anim=true;show();scrollTo(0,0)}else if(a=='next'){S.idx++;S.anim=true;show();scrollTo(0,0)}
-  else if(a=='finish')finish();else if(a=='force'){document.querySelector('.ov')?.remove();finish(true)}
-  else if(a=='close')document.querySelector('.ov')?.remove();
-  else if(a=='review'){S.idx=0;S.scr='q';S.anim=true;show()}
-});
-addEventListener('keydown',e=>{if(!S||S.scr!='q'||e.target.tagName=='INPUT')return;const k=e.key.toLowerCase(),j='abcd'.indexOf(k)>=0?'abcd'.indexOf(k):'1234'.indexOf(k),q=s=>document.querySelector(s);
- if(j>=0&&S.items[S.idx].k=='mc'){const b=q('[data-a=pick][data-j="'+j+'"]');b&&b.click()}else if(k=='arrowright')q('[data-a=next]')?.click();else if(k=='arrowleft')q('[data-a=prev]')?.click();else if(k=='f')q('[data-a=flag]')?.click()});
-
-const yukiColors=['#e63946','#f97316','#c58b00','#16a34a','#0891b2','#2563eb','#7c3aed','#db2777'];
-let yukiColorIndex=-1;
-setInterval(()=>{
-  const label=$('.yuki-simple');
-  if(!label)return;
-  let next;
-  do{next=Math.random()*yukiColors.length|0}while(next===yukiColorIndex);
-  yukiColorIndex=next;
-  label.style.color=yukiColors[next];
-},1100);
-
-initMusicPlayer();
-home();
-</script></body></html>
+  </script>
+</body>
+</html>
