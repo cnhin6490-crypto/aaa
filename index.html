@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Há luu cậu</title>
+  <title>🎄 Đề đóm Giáng Sinh - Học vui nha</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -61,31 +61,34 @@
     }
     .rgb-text {
       color: transparent;
-      background-image: linear-gradient(90deg, #ef4444, #f97316, #eab308, #22c55e, #06b6d4, #6366f1, #d946ef, #ef4444);
+      background-image: linear-gradient(90deg, #dc2626, #f97316, #eab308, #16a34a, #dc2626, #b91c1c, #16a34a, #dc2626);
       background-size: 200% auto;
       background-clip: text;
       -webkit-background-clip: text;
-      animation: rgbTextShift 8s linear infinite;
+      animation: rgbTextShift 7s linear infinite;
     }
 
-        .animate-fadeIn {
+    .animate-fadeIn {
       animation: fadeIn 0.25s ease-out forwards;
     }
     body {
-      background-image: radial-gradient(ellipse at top, rgba(16, 185, 129, 0.07), transparent 52%);
+      background-image:
+        radial-gradient(ellipse at top, rgba(220, 38, 38, 0.08), transparent 48%),
+        radial-gradient(ellipse at bottom right, rgba(22, 163, 74, 0.07), transparent 45%);
+      background-attachment: fixed;
     }
     button, select, input {
       -webkit-tap-highlight-color: transparent;
     }
     button:focus-visible, select:focus-visible, input:focus-visible {
-      outline: 3px solid rgba(16, 185, 129, 0.55);
+      outline: 3px solid rgba(220, 38, 38, 0.5);
       outline-offset: 3px;
     }
     #questions-container > article {
       transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
     }
     #questions-container > article:hover {
-      border-color: rgba(16, 185, 129, 0.35);
+      border-color: rgba(220, 38, 38, 0.35);
       box-shadow: 0 12px 32px rgba(15, 23, 42, 0.07);
     }
     @media (prefers-reduced-motion: reduce) {
@@ -97,8 +100,7 @@
       }
     }
 
-
-    /* UI polish: subtle surfaces and consistent interaction feedback */
+    /* UI polish + Christmas theme */
     :root { color-scheme: light; }
     html.dark { color-scheme: dark; }
     .subject-card {
@@ -113,8 +115,8 @@
     }
     .subject-card:disabled { cursor: not-allowed; }
     .subject-card.is-active {
-      border-color: rgb(16 185 129);
-      box-shadow: 0 0 0 3px rgba(16, 185, 129, .12), 0 10px 26px rgba(16, 185, 129, .08);
+      border-color: rgb(220 38 38);
+      box-shadow: 0 0 0 3px rgba(220, 38, 38, .14), 0 10px 26px rgba(220, 38, 38, .1);
     }
     .section-surface {
       background: linear-gradient(145deg, rgba(255,255,255,.98), rgba(248,250,252,.94));
@@ -134,31 +136,138 @@
       .subject-card { transition: none; }
       .subject-card:not(:disabled):hover { transform: none; }
     }
+
+    /* ===== Christmas theme ===== */
+    .xmas-header {
+      background: linear-gradient(90deg, rgba(220,38,38,0.12), rgba(22,163,74,0.1), rgba(220,38,38,0.12));
+      border-bottom-color: rgba(220, 38, 38, 0.25) !important;
+    }
+    .dark .xmas-header {
+      background: linear-gradient(90deg, rgba(127,29,29,0.45), rgba(20,83,45,0.4), rgba(127,29,29,0.45));
+    }
+    .xmas-btn {
+      background: linear-gradient(135deg, #dc2626, #b91c1c) !important;
+      box-shadow: 0 4px 14px rgba(220, 38, 38, 0.35) !important;
+    }
+    .xmas-btn:hover {
+      background: linear-gradient(135deg, #ef4444, #dc2626) !important;
+    }
+    .xmas-green-btn {
+      background: linear-gradient(135deg, #16a34a, #15803d) !important;
+      box-shadow: 0 4px 14px rgba(22, 163, 74, 0.3) !important;
+    }
+    .xmas-green-btn:hover {
+      background: linear-gradient(135deg, #22c55e, #16a34a) !important;
+    }
+    .snow-layer {
+      pointer-events: none;
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      overflow: hidden;
+    }
+    .snowflake {
+      position: absolute;
+      top: -12px;
+      color: #fff;
+      font-size: 12px;
+      text-shadow: 0 0 4px rgba(255,255,255,0.8);
+      animation: snowfall linear infinite;
+      opacity: 0.85;
+      user-select: none;
+    }
+    @keyframes snowfall {
+      0% { transform: translateY(-10px) rotate(0deg); opacity: 0.9; }
+      100% { transform: translateY(105vh) rotate(360deg); opacity: 0.3; }
+    }
+    .dark .snowflake { opacity: 0.55; }
+    .festive-card {
+      border-color: rgba(220, 38, 38, 0.18) !important;
+    }
+    .dark .festive-card {
+      border-color: rgba(248, 113, 113, 0.2) !important;
+    }
+    .music-player {
+      border-color: rgba(220, 38, 38, 0.22) !important;
+      background: linear-gradient(145deg, rgba(255,255,255,0.95), rgba(254,242,242,0.9)) !important;
+    }
+    .dark .music-player {
+      background: linear-gradient(145deg, rgba(30,15,15,0.95), rgba(20,30,20,0.9)) !important;
+    }
+    @media (max-width: 640px) {
+      .snowflake { font-size: 10px; }
+    }
+    #toast.show {
+      opacity: 1;
+      transform: translate(-50%, -8px);
+    }
+    #toast.ok {
+      background: linear-gradient(135deg, #16a34a, #15803d);
+      color: #fff;
+    }
+    #toast.bad {
+      background: linear-gradient(135deg, #dc2626, #b91c1c);
+      color: #fff;
+    }
+    .snow-off .snow-layer { display: none !important; }
+
+    /* Noel companion experience */
+    .xmas-hero { position:relative; overflow:hidden; background:linear-gradient(135deg,#fff7ed 0%,#fff 45%,#f0fdf4 100%); }
+    .dark .xmas-hero { background:linear-gradient(135deg,rgba(69,10,10,.55),rgba(15,23,42,.95) 55%,rgba(20,83,45,.35)); }
+    .hero-sleigh { position:absolute; right:-8%; top:12px; white-space:nowrap; font-size:clamp(2rem,5vw,3.5rem); filter:drop-shadow(0 5px 8px #0002); animation:sleighFlight 18s linear infinite; pointer-events:none; }
+    @keyframes sleighFlight { 0%{transform:translateX(0) translateY(0)} 50%{transform:translateX(-55vw) translateY(10px)} 100%{transform:translateX(-115vw) translateY(-2px)} }
+    .greeting-marquee { overflow:hidden; white-space:nowrap; }
+    .greeting-marquee span { display:inline-block; padding-left:100%; animation:marquee 22s linear infinite; }
+    @keyframes marquee { to { transform:translateX(-100%); } }
+    .header-hidden { transform:translateY(-110%); }
+    header { transition:transform .28s ease; }
+    .setting-row { display:flex; align-items:flex-start; gap:.6rem; margin:.65rem 0; font-size:.82rem; color:inherit; cursor:pointer; }
+    .setting-row input { margin-top:.18rem; accent-color:#16a34a; flex-shrink:0; }
+    .settings-panel { display:none; }
+    .settings-panel.open { display:block; animation:fadeIn .2s ease-out; }
+    .music-compact { display:flex; align-items:center; gap:.75rem; min-width:0; }
+    .music-details { display:none; }
+    .music-player.expanded .music-details { display:block; }
+    .music-player.expanded .music-compact { margin-bottom:.85rem; }
+    .snow-cap { position:relative; overflow:hidden; }
+    .snow-cap:before { content:'❄  ·  ❅   ·   ❄  ·  ❅'; position:absolute; top:-7px; left:10px; right:10px; height:15px; color:rgba(148,163,184,.55); font-size:10px; letter-spacing:8px; pointer-events:none; white-space:nowrap; }
+    #toast { border:1px solid rgba(255,255,255,.25); border-radius:999px; padding:.65rem 1.1rem; }
+    #toast.ok { background:linear-gradient(135deg,#15803d,#16a34a); }
+    #toast.bad { background:linear-gradient(135deg,#be123c,#e11d48); }
+    .study-mode #snow-layer { opacity:.35; }
+    .study-mode .hero-only { display:none !important; }
+    .study-mode header { box-shadow:0 3px 15px rgba(15,23,42,.08); }
+    @media(max-width:640px){ .hero-sleigh{top:auto;bottom:8px;right:-15%;font-size:2rem}.settings-panel{scroll-margin-top:80px} }
+    @media(prefers-reduced-motion:reduce){.hero-sleigh,.greeting-marquee span{animation:none!important}.header-hidden{transform:none}}
+
   </style>
 </head>
 <body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-200 min-h-screen flex flex-col">
 
+  <!-- Tuyết rơi Giáng Sinh (nhẹ, dễ thương) -->
+  <div class="snow-layer" id="snow-layer" aria-hidden="true"></div>
+
   <!-- Thanh điều hướng & Thống kê cố định trên cùng -->
-  <header class="sticky top-0 z-40 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 shadow-sm">
+  <header class="sticky top-0 z-40 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 shadow-sm xmas-header">
     <div class="max-w-5xl mx-auto px-3 sm:px-6 py-3">
       <div class="flex flex-wrap items-center justify-between gap-3">
         <!-- Logo & Tiêu đề -->
         <div class="flex items-center gap-2.5">
-                    <div class="w-9 h-9 rounded-xl bg-emerald-600 text-white flex items-center justify-center font-extrabold text-lg shadow-sm" aria-hidden="true">
-            ❤️
+          <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-red-600 to-red-700 text-white flex items-center justify-center font-extrabold text-lg shadow-sm" aria-hidden="true">
+            🎄
           </div>
           <div>
-                        <h1 class="rgb-text text-base sm:text-lg font-bold tracking-tight leading-tight">
-              Đề đóm - Feedback dùm mình please :< 
+            <h1 class="rgb-text text-base sm:text-lg font-bold tracking-tight leading-tight">
+              Đề đóm Giáng Sinh ❄️ Feedback dùm mình nha
             </h1>
             <p class="text-xs text-slate-500 dark:text-slate-400 hidden sm:block">
-              Dàn Dev: Claude #1, GPT #2, Gehihi #3, HM: Github & 1 thằng ngố, Update sau có thêm môn khác hoặc không
+              Học vui mùa Noel • Dàn Dev: Claude #1, GPT #2, Gehihi #3, HM: Github & 1 thằng ngố
             </p>
           </div>
         </div>
 
         <!-- Thanh thống kê nhanh -->
-        <div class="flex items-center gap-2 sm:gap-3 bg-slate-100 dark:bg-slate-800/90 px-3 py-1.5 rounded-xl border border-slate-200/80 dark:border-slate-700 text-xs sm:text-sm">
+        <div class="flex items-center gap-2 sm:gap-3 bg-red-50/80 dark:bg-red-950/40 px-3 py-1.5 rounded-xl border border-red-200/70 dark:border-red-900/60 text-xs sm:text-sm">
           <div class="flex items-center gap-1" title="Số câu đã hoàn thành">
             <span class="text-slate-500 dark:text-slate-400">Đã làm:</span>
             <span id="stat-done" class="font-bold text-slate-900 dark:text-white">0/0</span>
@@ -170,16 +279,17 @@
           </div>
           <span class="text-slate-300 dark:text-slate-600">|</span>
           <div class="flex items-center gap-1" title="Tỉ lệ chính xác">
-            <span id="stat-percent" class="font-bold text-blue-600 dark:text-blue-400">0%</span>
+            <span id="stat-percent" class="font-bold text-red-600 dark:text-red-400">0%</span>
           </div>
         </div>
 
         <!-- Nút Dark Mode & Làm lại -->
         <div class="flex items-center gap-2">
-          <button id="btn-reset-all" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white shadow-sm transition cursor-pointer" title="Xóa kết quả hiện tại và tạo đề mới">
+          <button id="btn-reset-all" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold text-white shadow-sm transition cursor-pointer xmas-btn active:scale-95" title="Xóa kết quả hiện tại và tạo đề mới">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
             <span>Làm lại</span>
           </button>
+          <button id="btn-settings" type="button" class="p-2 rounded-xl bg-emerald-50 hover:bg-emerald-100 dark:bg-emerald-950/50 dark:hover:bg-emerald-900 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800 transition" title="Cài đặt">⚙️</button>
           <button id="btn-theme" type="button" class="p-2 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 transition cursor-pointer" title="Đổi giao diện Sáng / Tối">
             <svg id="icon-sun" class="w-5 h-5 hidden dark:block text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
             <svg id="icon-moon" class="w-5 h-5 block dark:hidden text-slate-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg>
@@ -192,31 +302,64 @@
   <!-- Khu vực Bộ lọc & Tùy chọn -->
     <main class="flex-1 max-w-5xl w-full mx-auto px-3 sm:px-6 py-5 space-y-5">
 
+    <section id="home-hero" class="xmas-hero hero-only rounded-3xl border border-red-200/70 dark:border-red-900/50 p-5 sm:p-7 shadow-sm">
+      <div class="hero-sleigh" aria-hidden="true">🦌 🛷 🎅🏻 🎁</div>
+      <p class="text-xs font-bold uppercase tracking-[.2em] text-red-600 dark:text-red-300">A little Christmas magic</p>
+      <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">Mùa Noel này, mình cùng học nhé! 🎄</h2>
+      <p id="home-greeting" class="mt-2 max-w-2xl text-sm sm:text-base text-slate-600 dark:text-slate-300">Merry Christmas! Chúc cậu luôn được yêu thương. ❤️</p>
+      <div class="greeting-marquee mt-4 border-t border-red-200/70 dark:border-red-900/50 pt-3 text-xs sm:text-sm font-semibold text-emerald-700 dark:text-emerald-300"><span id="home-marquee">Chúc cậu có một mùa Noel thật ấm áp và học tập thật vui! ✨</span></div>
+    </section>
+
+    <!-- Cài đặt trên trang chính -->
+    <section id="settings-panel" class="settings-panel rounded-3xl border border-emerald-200 dark:border-emerald-900 bg-white/95 dark:bg-slate-900/95 p-4 sm:p-6 shadow-sm">
+      <div class="flex items-center justify-between gap-3 mb-4"><div><p class="text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">⚙️ Tùy chỉnh trải nghiệm</p><h2 class="text-lg font-extrabold">Cài đặt của cậu</h2></div><button id="btn-close-settings" class="rounded-xl px-3 py-2 bg-slate-100 dark:bg-slate-800 text-sm">Đóng ✕</button></div>
+      <div class="grid sm:grid-cols-2 gap-4">
+        <div class="rounded-2xl bg-emerald-50/70 dark:bg-emerald-950/25 p-4"><h3 class="font-bold text-emerald-800 dark:text-emerald-300 mb-3">📚 Học tập</h3>
+          <label class="setting-row"><input id="setting-auto-next" type="checkbox"> <span>Tự chuyển đến câu tiếp theo sau khi trả lời</span></label>
+          <label class="setting-row"><input id="setting-explain-toast" type="checkbox" checked> <span>Hiện lời nhắn đúng / sai</span></label>
+        </div>
+        <div class="rounded-2xl bg-rose-50/70 dark:bg-rose-950/20 p-4"><h3 class="font-bold text-rose-800 dark:text-rose-300 mb-3">🎨 Giao diện</h3>
+          <label class="setting-row"><input id="setting-snow" type="checkbox" checked> <span>Tuyết rơi trên trang</span></label>
+          <label class="setting-row"><input id="setting-santa" type="checkbox" checked> <span>Ông già Noel và lời chào chuyển động</span></label>
+          <label class="setting-row"><input id="setting-autohide" type="checkbox" checked> <span>Tự ẩn thanh đầu trang khi cuộn xuống</span></label>
+        </div>
+        <div class="rounded-2xl bg-amber-50/70 dark:bg-amber-950/20 p-4"><h3 class="font-bold text-amber-800 dark:text-amber-300 mb-3">🎵 Âm nhạc</h3>
+          <label class="setting-row"><input id="setting-autoplay" type="checkbox" checked> <span>Tự phát nhạc (nếu trình duyệt cho phép)</span></label>
+          <label class="setting-row"><input id="setting-random-track" type="checkbox" checked> <span>Chọn bài ngẫu nhiên khi mở trang</span></label>
+        </div>
+        <div class="rounded-2xl bg-sky-50/70 dark:bg-sky-950/20 p-4"><h3 class="font-bold text-sky-800 dark:text-sky-300 mb-3">⌨️ Tương tác</h3>
+          <label class="setting-row"><input id="setting-shortcuts" type="checkbox"> <span>Phím tắt: A/B/C/D, Enter, N</span></label>
+          <label class="setting-row"><input id="setting-swipe" type="checkbox"> <span>Vuốt trái / phải để chuyển câu (điện thoại)</span></label>
+        </div>
+      </div>
+      <p class="mt-3 text-xs text-slate-500 dark:text-slate-400">Các tùy chọn được lưu trên thiết bị này. Một số trình duyệt sẽ chặn tự phát nhạc cho đến khi cậu chạm vào trang.</p>
+    </section>
+
     <!-- Chọn môn học -->
-    <section id="subject-selection" aria-labelledby="subject-heading" class="section-surface soft-grid rounded-3xl border border-slate-200 dark:border-slate-800 p-4 sm:p-6 shadow-sm">
+    <section id="subject-selection" aria-labelledby="subject-heading" class="section-surface soft-grid rounded-3xl border border-red-200/60 dark:border-red-900/40 p-4 sm:p-6 shadow-sm festive-card">
       <div class="flex flex-wrap items-end justify-between gap-3 mb-4">
         <div>
-          <p class="text-[11px] font-bold uppercase tracking-[.18em] text-emerald-600 dark:text-emerald-400 mb-1">Không gian học tập</p>
+          <p class="text-[11px] font-bold uppercase tracking-[.18em] text-red-600 dark:text-red-400 mb-1">🎄 Không gian học tập Giáng Sinh</p>
           <h2 id="subject-heading" class="text-xl sm:text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white">Chọn môn học</h2>
-          <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">Chọn môn bạn muốn luyện tập hôm nay.</p>
+          <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">Chọn môn bạn muốn luyện tập hôm nay — học vui mùa Noel nha ❄️</p>
         </div>
-                  <span id="subject-status" class="inline-flex items-center gap-2 rounded-full border border-slate-200 dark:border-slate-700 bg-slate-100 dark:bg-slate-800 px-3 py-1.5 text-xs font-semibold text-slate-600 dark:text-slate-300">
-          <span class="h-2 w-2 rounded-full bg-slate-400"></span> Chọn môn để bắt đầu
+                  <span id="subject-status" class="inline-flex items-center gap-2 rounded-full border border-red-200 dark:border-red-900 bg-red-50 dark:bg-red-950/40 px-3 py-1.5 text-xs font-semibold text-red-700 dark:text-red-300">
+          <span class="h-2 w-2 rounded-full bg-red-400"></span> Chọn môn để bắt đầu
         </span>
       </div>
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
         <button type="button" id="subject-biology" aria-pressed="false"
-          class="subject-card text-left rounded-2xl border-2 border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 p-4 sm:p-5 shadow-sm">
+          class="subject-card snow-cap text-left rounded-2xl border-2 border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 p-4 sm:p-5 shadow-sm">
           <div class="flex items-start justify-between gap-3">
             <span class="grid h-11 w-11 place-items-center rounded-2xl bg-emerald-100 dark:bg-emerald-900/50 text-2xl">🧬</span>
-            <span class="rounded-full bg-emerald-100 dark:bg-emerald-900/60 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wide text-emerald-700 dark:text-emerald-300">Bấm để vào học</span>
+            <span class="rounded-full bg-red-100 dark:bg-red-900/60 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wide text-red-700 dark:text-red-300">Bấm để vào học</span>
           </div>
           <h3 class="mt-4 text-base font-extrabold text-slate-900 dark:text-white">Sinh học</h3>
           <p class="mt-1 text-xs leading-relaxed text-slate-500 dark:text-slate-400">Nội dung hiện có: Bài 1–5 và Bài 7.</p>
         </button>
 
         <button type="button" id="subject-physics" disabled aria-disabled="true"
-          class="subject-card text-left rounded-2xl border border-slate-200 dark:border-slate-700 bg-white/75 dark:bg-slate-900/70 p-4 sm:p-5 opacity-75">
+          class="subject-card snow-cap text-left rounded-2xl border border-slate-200 dark:border-slate-700 bg-white/75 dark:bg-slate-900/70 p-4 sm:p-5 opacity-75">
           <div class="flex items-start justify-between gap-3">
             <span class="grid h-11 w-11 place-items-center rounded-2xl bg-blue-100 dark:bg-blue-950/70 text-2xl">⚛️</span>
             <span class="rounded-full bg-slate-100 dark:bg-slate-800 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wide text-slate-500 dark:text-slate-400">Sẽ cập nhật nếu có</span>
@@ -226,7 +369,7 @@
         </button>
 
         <button type="button" id="subject-it" disabled aria-disabled="true"
-          class="subject-card text-left rounded-2xl border border-slate-200 dark:border-slate-700 bg-white/75 dark:bg-slate-900/70 p-4 sm:p-5 opacity-75">
+          class="subject-card snow-cap text-left rounded-2xl border border-slate-200 dark:border-slate-700 bg-white/75 dark:bg-slate-900/70 p-4 sm:p-5 opacity-75">
           <div class="flex items-start justify-between gap-3">
             <span class="grid h-11 w-11 place-items-center rounded-2xl bg-violet-100 dark:bg-violet-950/70 text-2xl">💻</span>
             <span class="rounded-full bg-slate-100 dark:bg-slate-800 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wide text-slate-500 dark:text-slate-400">Sẽ cập nhật nếu có</span>
@@ -239,37 +382,23 @@
     </section>
 
     <div id="study-content" class="hidden space-y-5">
+    <div class="flex flex-wrap items-center justify-between gap-2"><p class="text-sm font-semibold text-emerald-700 dark:text-emerald-300">📖 Góc học tập của cậu</p><button id="btn-home" type="button" class="px-3 py-2 rounded-xl border border-red-200 dark:border-red-900 bg-white dark:bg-slate-900 text-sm font-semibold text-red-700 dark:text-red-300">← Về trang chủ</button></div>
     <!-- Trình phát nhạc MP3 -->
-        <section class="music-player bg-white/90 dark:bg-slate-900/90 rounded-3xl border border-slate-200 dark:border-slate-800 p-4 sm:p-6 shadow-sm backdrop-blur-sm">
-      <div class="flex flex-wrap items-start justify-between gap-3 mb-4">
-        <div>
-          <h2 class="text-base font-bold text-slate-900 dark:text-white">🎵 Nhạc học tập</h2>
-          <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Chọn playlist phù hợp để tập trung ôn bài</p>
-        </div>
-        <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 text-xs font-semibold border border-emerald-100 dark:border-emerald-900">
-          <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> Playlist
-        </span>
+        <section id="music-player" class="music-player rounded-3xl border p-3 sm:p-4 shadow-sm backdrop-blur-sm">
+      <div class="music-compact">
+        <button id="btn-music-toggle" type="button" aria-label="Phát nhạc" class="w-11 h-11 flex-shrink-0 rounded-full text-white font-bold shadow-md transition xmas-green-btn">▶</button>
+        <div class="min-w-0 flex-1"><p class="text-[10px] uppercase tracking-wider text-slate-500 dark:text-slate-400">Đang phát</p><span id="music-track-name" class="block min-w-0 truncate text-sm font-semibold text-slate-800 dark:text-slate-100">Đang tải danh sách nhạc...</span></div>
+        <button id="btn-music-expand" type="button" class="px-3 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs font-semibold">☰ Nhạc</button>
       </div>
-      <div class="grid grid-cols-1 sm:grid-cols-[auto_1fr] gap-3 items-center">
-        <button id="btn-music-toggle" type="button" aria-label="Phát nhạc" class="px-5 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:scale-[0.98] text-white font-bold text-sm shadow-md shadow-emerald-600/20 transition cursor-pointer">
-          ▶ Phát nhạc
-        </button>
+      <div class="music-details">
         <div class="flex flex-wrap items-center gap-2">
-          <button id="btn-music-random" type="button" aria-pressed="false" class="px-3.5 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 font-semibold text-xs sm:text-sm transition cursor-pointer">
-            🔀 Ngẫu nhiên: Tắt
-          </button>
-          <button id="btn-music-loop" type="button" aria-pressed="false" class="px-3.5 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 font-semibold text-xs sm:text-sm transition cursor-pointer">
-            🔁 Lặp bài: Tắt
-          </button>
-          <label class="sr-only" for="music-track-select">Chọn bài nhạc</label>
-          <select id="music-track-select" class="min-w-0 flex-1 px-3 py-2.5 rounded-xl bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 text-sm"></select>
+          <button id="btn-music-random" type="button" aria-pressed="false" class="px-3 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 font-semibold text-xs">🔀 Ngẫu nhiên: Tắt</button>
+          <button id="btn-music-loop" type="button" aria-pressed="false" class="px-3 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 font-semibold text-xs">🔁 Lặp bài: Tắt</button>
+          <label class="sr-only" for="music-track-select">Chọn bài nhạc</label><select id="music-track-select" class="min-w-0 flex-1 px-3 py-2 rounded-xl bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 text-sm"></select>
         </div>
+        <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-2">Nếu nhạc chưa tự phát, cậu chỉ cần bấm nút phát một lần nha ❤️</p>
       </div>
-      <div class="mt-4">
-        <span id="music-track-name" class="block min-w-0 truncate text-sm font-semibold text-slate-800 dark:text-slate-100">Đang tải danh sách nhạc...</span>
-      </div>
-      <p class="text-xs text-slate-500 dark:text-slate-400 mt-3">Tự chuyển bài khi phát hết; bật lặp để nghe lại bài hiện tại. Nếu trình duyệt chặn tự phát, hãy bấm Phát nhạc.</p>
-      <audio id="study-audio" preload="none" class="hidden"></audio>
+      <audio id="study-audio" preload="auto" class="hidden"></audio>
     </section>
 
     <!-- Bảng điều khiển lọc bài, phần & trộn đề -->
@@ -355,7 +484,7 @@
         Đang hiển thị tất cả câu hỏi
       </div>
       <div class="text-xs text-slate-500 dark:text-slate-400">
-        Mẹo: Bấm chọn đáp án để biết kết quả ngay lập tức!
+        Mẹo: Chọn đáp án để xem kết quả ngay nha cậu!
       </div>
     </div>
 
@@ -379,12 +508,31 @@
 
   </main>
 
-  <span class="credit-drift fixed bottom-2 left-3 z-30 pointer-events-none select-none text-[9px] font-medium tracking-wide text-slate-500 dark:text-slate-400" aria-label="Người phát triển: Yuki">Yuki</span>
+  <span class="credit-drift fixed bottom-2 left-3 z-30 pointer-events-none select-none text-[9px] font-medium tracking-wide text-red-500/80 dark:text-red-400/70" aria-label="Người phát triển: Yuki">Yuki 🎄</span>
 
-  <!-- Nút cuộn lên đầu trang -->
-  <button id="btn-scroll-top" type="button" class="fixed bottom-5 right-5 z-30 p-3 rounded-full bg-slate-800/90 dark:bg-slate-700/90 text-white shadow-lg hover:bg-emerald-600 transition opacity-0 pointer-events-none cursor-pointer" title="Lên đầu trang">
-    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 15l7-7 7 7"/></svg>
-  </button>
+  <!-- Nút cuộn lên + tắt tuyết -->
+  <div class="fixed bottom-5 right-5 z-30 flex flex-col gap-2 items-end">
+    <button id="btn-quick-settings" type="button" class="p-3 rounded-full bg-emerald-600 text-white shadow-lg" title="Cài đặt nhanh">⚙️</button>
+    <button id="btn-toggle-snow" type="button" class="p-3 rounded-full bg-white/90 dark:bg-slate-800/90 text-slate-700 dark:text-slate-200 shadow-lg border border-slate-200 dark:border-slate-700 hover:bg-red-50 dark:hover:bg-red-950/40 transition cursor-pointer" title="Bật/Tắt tuyết rơi">
+      <span id="snow-toggle-icon" class="text-lg leading-none">❄</span>
+    </button>
+    <button id="btn-scroll-top" type="button" class="p-3 rounded-full bg-slate-800/90 dark:bg-slate-700/90 text-white shadow-lg hover:bg-emerald-600 transition opacity-0 pointer-events-none cursor-pointer" title="Lên đầu trang">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 15l7-7 7 7"/></svg>
+    </button>
+  </div>
+
+  <!-- Toast thông báo đúng/sai -->
+  <div id="toast" class="fixed left-1/2 -translate-x-1/2 bottom-24 z-50 px-4 py-2.5 rounded-2xl text-sm font-semibold shadow-lg pointer-events-none opacity-0 transition-all duration-300 max-w-[90vw] text-center"></div>
+
+  <!-- Modal chúc mừng -->
+  <div id="congrats-modal" class="fixed inset-0 z-[60] hidden items-center justify-center bg-black/40 backdrop-blur-sm p-4">
+    <div class="bg-white dark:bg-slate-900 rounded-3xl border border-red-200 dark:border-red-900 p-6 sm:p-8 max-w-sm w-full text-center shadow-2xl animate-fadeIn">
+      <div class="text-5xl mb-3">🎄</div>
+      <h3 class="text-xl font-extrabold text-slate-900 dark:text-white mb-2">Giỏi quá!</h3>
+      <p id="congrats-text" class="text-sm text-slate-600 dark:text-slate-300 mb-5">Noel này chắc chắn điểm cao nha ❄️</p>
+      <button id="btn-close-congrats" type="button" class="px-5 py-2.5 rounded-xl text-white font-semibold text-sm xmas-btn">Tiếp tục học</button>
+    </div>
+  </div>
   </footer>
 
   <script>
@@ -2469,7 +2617,7 @@
         const formattedQuestion = q.question.replace(/\n/g, "<br/>");
 
         return `
-          <article id="card-${q.id}" class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-4 sm:p-6 shadow-sm transition-all">
+          <article id="card-${q.id}" class="snow-cap bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-4 sm:p-6 shadow-sm transition-all">
             <!-- Header thẻ câu hỏi -->
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
               <div class="flex flex-wrap items-center gap-2">
@@ -2554,10 +2702,55 @@
       renderAll();
     };
 
+    // Toast đúng / sai
+    let toastTimer = null;
+    const rightMessages = ["Yay đúng rồi 🎄", "Giỏi quá nè ⭐", "Chuẩn luôn ✨", "Noel này chắc chắn điểm cao ❄️", "Đỉnh quá 🫶"];
+    const wrongMessages = ["Gần đúng rồi ❄️", "Thử lại nha 💫", "Không sao, học từ từ thôi 🎄", "Câu này hơi khoai, xem giải thích nhé", "Cố lên, lần sau sẽ được 💪", "Đồ ngốc này! 💗"];
+    let lastToastMessage = "";
+    function pickMessage(list) {
+      let next = list[Math.floor(Math.random() * list.length)];
+      if (list.length > 1 && next === lastToastMessage) next = list[(list.indexOf(next) + 1) % list.length];
+      lastToastMessage = next; return next;
+    }
+    function showToast(ok, text) {
+      if (localStorage.getItem("xmas_toast") === "off") return;
+      const el = document.getElementById("toast");
+      if (!el) return;
+      el.textContent = text || pickMessage(ok ? rightMessages : wrongMessages);
+      el.classList.remove("ok", "bad", "show"); el.classList.add(ok ? "ok" : "bad");
+      void el.offsetWidth; el.classList.add("show"); clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove("show"), 1800);
+    }
+
+    function checkCompletion() {
+      const filtered = getFilteredQuestions();
+      if (!filtered.length) return;
+      let attempted = 0, correct = 0;
+      filtered.forEach(q => {
+        const st = getQuestionStatus(q);
+        if (st.attempted) attempted++;
+        if (st.isCorrect) correct++;
+      });
+      if (attempted === filtered.length && correct === filtered.length) {
+        const modal = document.getElementById("congrats-modal");
+        const txt = document.getElementById("congrats-text");
+        if (txt) txt.textContent = `Cậu đã làm đúng hết ${filtered.length} câu đang hiện! Noel này chắc chắn điểm cao ❄️`;
+        if (modal) {
+          modal.classList.remove("hidden");
+          modal.classList.add("flex");
+        }
+      }
+    }
+
     // Xử lý chọn đáp án Phần I (Nhiều lựa chọn)
     window.handleSelectMcq = function(qId, origOptIdx) {
       state.userAnswers[qId] = { selected: origOptIdx };
+      const q = QUESTIONS.find(item => item.id === qId);
+      const ok = q && origOptIdx === q.correct;
+      showToast(ok);
       renderQuestions();
+      if (window.xmasAutoNext) scheduleNextQuestion(qId);
+      checkCompletion();
     };
 
     // Xử lý chọn Đúng / Sai Phần II
@@ -2566,7 +2759,16 @@
         state.userAnswers[qId] = { sub: {} };
       }
       state.userAnswers[qId].sub[itemIdx] = boolVal;
+      const q = QUESTIONS.find(item => item.id === qId);
+      const item = q && q.items ? q.items[itemIdx] : null;
+      if (item) {
+        const ok = boolVal === item.answer;
+        showToast(ok);
+      }
       renderQuestions();
+      const tfStatus = getQuestionStatus(q);
+      if (window.xmasAutoNext && tfStatus.attempted) scheduleNextQuestion(qId);
+      checkCompletion();
     };
 
     // Xử lý kiểm tra Phần III (Trả lời ngắn)
@@ -2591,8 +2793,19 @@
         isCorrect: isCorrect
       };
 
+      showToast(isCorrect);
       renderQuestions();
+      if (window.xmasAutoNext) scheduleNextQuestion(qId);
+      checkCompletion();
     };
+
+    window.xmasAutoNext = false;
+    function scheduleNextQuestion(currentId) {
+      const visible = getFilteredQuestions();
+      const index = visible.findIndex(q => q.id === currentId);
+      const next = visible.slice(index + 1).find(q => !getQuestionStatus(q).attempted);
+      if (next) setTimeout(() => document.getElementById(`card-${next.id}`)?.scrollIntoView({behavior:"smooth",block:"center"}), 180);
+    }
 
     function renderAll() {
       renderLessonPills();
@@ -2606,15 +2819,73 @@
     document.addEventListener("DOMContentLoaded", () => {
       // Khởi tạo theme (tự động nhận diện Dark Mode hệ thống hoặc lưu trữ)
       const savedTheme = localStorage.getItem("sinh12_theme");
-            if (savedTheme === "dark" || (!savedTheme && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+      if (savedTheme === "dark" || (!savedTheme && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
         document.documentElement.classList.add("dark");
       }
 
+      // ===== Lời chào Noel ngẫu nhiên =====
+      const greetings = [
+        "Merry Christmas! Chúc cậu luôn được yêu thương. ❤️",
+        "Mong mùa đông này cậu có người cùng đi chơi nha! ☃️",
+        "Chúc cậu gặp được thật nhiều điều dịu dàng. 💗",
+        "Trời có thể lạnh, nhưng mong trái tim cậu luôn ấm áp. ❄️",
+        "Chúc người đang đọc dòng này luôn hạnh phúc nhé! 💗",
+        "Mong mùa Noel này mang đến cho cậu những điều thật đặc biệt. 🎁",
+        "Chúc cậu luôn là nhân vật chính trong những ngày hạnh phúc của mình. ✨",
+        "Yay! Một ngày mới để học vui và tiến bộ hơn một chút! ⭐",
+        "Tớ tin cậu sẽ làm bài thật tốt. Cố lên nha! 🎄"
+      ];
+      const greeting = greetings[Math.floor(Math.random()*greetings.length)];
+      document.getElementById("home-greeting").textContent = greeting;
+      document.getElementById("home-marquee").textContent = greeting + "  •  Chúc cậu học vui, ôn thi tốt và có một mùa Noel thật ấm áp! ✨";
+
+      // ===== Cài đặt lưu trên thiết bị =====
+      const settingDefaults = {"setting-auto-next":false,"setting-explain-toast":true,"setting-snow":true,"setting-santa":true,"setting-autohide":true,"setting-autoplay":true,"setting-random-track":true,"setting-shortcuts":false,"setting-swipe":false};
+      Object.entries(settingDefaults).forEach(([id,def])=>{const el=document.getElementById(id);const saved=localStorage.getItem("xmas_"+id);if(el)el.checked=saved===null?def:saved==="on";});
+      if(localStorage.getItem("sinh12_snow")==="off")document.getElementById("setting-snow").checked=false;
+      function saveSetting(id, value){localStorage.setItem("xmas_"+id,value?"on":"off");}
+      const settingsPanel=document.getElementById("settings-panel");
+      function toggleSettings(force){settingsPanel.classList.toggle("open",force===undefined?!settingsPanel.classList.contains("open"):force);if(settingsPanel.classList.contains("open"))settingsPanel.scrollIntoView({behavior:"smooth",block:"nearest"});}
+      document.getElementById("btn-settings").addEventListener("click",()=>toggleSettings());
+      document.getElementById("btn-quick-settings").addEventListener("click",()=>toggleSettings());
+      document.getElementById("btn-close-settings").addEventListener("click",()=>toggleSettings(false));
+      document.getElementById("setting-auto-next").addEventListener("change",e=>{window.xmasAutoNext=e.target.checked;saveSetting("setting-auto-next",e.target.checked);});
+      window.xmasAutoNext=document.getElementById("setting-auto-next").checked;
+      document.getElementById("setting-explain-toast").addEventListener("change",e=>{saveSetting("setting-explain-toast",e.target.checked);localStorage.setItem("xmas_toast",e.target.checked?"on":"off");});
+      localStorage.setItem("xmas_toast",document.getElementById("setting-explain-toast").checked?"on":"off");
+      document.getElementById("setting-snow").addEventListener("change",e=>{document.documentElement.classList.toggle("snow-off",!e.target.checked);saveSetting("setting-snow",e.target.checked);localStorage.setItem("sinh12_snow",e.target.checked?"on":"off");const ico=document.getElementById("snow-toggle-icon");if(ico)ico.textContent=e.target.checked?"❄":"🚫";});
+      document.getElementById("setting-santa").addEventListener("change",e=>{document.querySelectorAll(".hero-only").forEach(el=>el.style.display=e.target.checked?"":"none");saveSetting("setting-santa",e.target.checked);});
+      document.getElementById("setting-autohide").addEventListener("change",e=>saveSetting("setting-autohide",e.target.checked));
+      ["setting-autoplay","setting-random-track","setting-shortcuts","setting-swipe"].forEach(id=>document.getElementById(id).addEventListener("change",e=>{saveSetting(id,e.target.checked);if(id==="setting-autoplay"&&e.target.checked&&audio.paused){autoplayTried=false;tryAutoplay();}}));
+      if(!document.getElementById("setting-snow").checked)document.documentElement.classList.add("snow-off");
+      if(!document.getElementById("setting-santa").checked)document.querySelectorAll(".hero-only").forEach(el=>el.style.display="none");
+
+      // ===== Tuyết rơi dễ thương (tối ưu mobile: ít flake) =====
+      (function createSnow() {
+        const layer = document.getElementById("snow-layer");
+        if (!layer) return;
+        const isMobile = window.matchMedia("(max-width: 640px)").matches;
+        const count = isMobile ? 18 : 32;
+        const flakes = ["❄", "❅", "❆", "•", "✦"];
+        for (let i = 0; i < count; i++) {
+          const flake = document.createElement("span");
+          flake.className = "snowflake";
+          flake.textContent = flakes[i % flakes.length];
+          flake.style.left = Math.random() * 100 + "%";
+          flake.style.animationDuration = (7 + Math.random() * 10) + "s";
+          flake.style.animationDelay = (Math.random() * 8) + "s";
+          flake.style.fontSize = (8 + Math.random() * 10) + "px";
+          flake.style.opacity = 0.45 + Math.random() * 0.45;
+          layer.appendChild(flake);
+        }
+      })();
+
       // Đặt các file MP3 cùng thư mục với index.html. Tên src phải khớp tên file trên GitHub.
+      // Ưu tiên bài Giáng Sinh lên đầu để autoplay dễ thương hơn
       const musicPlaylist = [
-        { title: "Chàng Trai Bất Tử", src: "Chàng Trai Bất Tử.mp3" },
-                { title: "Đường tôi chở em về", src: "duongtoichoemve.mp3" },
         { title: "Chẳng Giống Giáng Sinh", src: "changgionggiangsinh.mp3" },
+        { title: "Chàng Trai Bất Tử", src: "Chàng Trai Bất Tử.mp3" },
+        { title: "Đường tôi chở em về", src: "duongtoichoemve.mp3" },
         { title: "Giải cứu", src: "giaicuu.mp3" },
         { title: "Hẹn em dưới pháo hoa", src: "henemduoiphaohoa.mp3" },
         { title: "Hư không", src: "hukhong.mp3" },
@@ -2627,12 +2898,13 @@
       ];
       const audio = document.getElementById("study-audio");
       const musicButton = document.getElementById("btn-music-toggle");
-            const randomButton = document.getElementById("btn-music-random");
+      const randomButton = document.getElementById("btn-music-random");
       const loopButton = document.getElementById("btn-music-loop");
       const trackSelect = document.getElementById("music-track-select");
       const trackName = document.getElementById("music-track-name");
-      let currentTrackIndex = 0;
+      let currentTrackIndex = document.getElementById("setting-random-track").checked ? Math.floor(Math.random()*musicPlaylist.length) : 0;
       let randomPlayback = false;
+      let autoplayTried = false;
 
       
 
@@ -2696,7 +2968,7 @@
 
       function updateMusicButton() {
         const isPlaying = !audio.paused;
-        musicButton.textContent = isPlaying ? "⏸ Tạm dừng" : "▶ Phát nhạc";
+        musicButton.textContent = isPlaying ? "⏸" : "▶";
         musicButton.setAttribute("aria-label", isPlaying ? "Tạm dừng nhạc" : "Phát nhạc");
       }
 
@@ -2710,18 +2982,75 @@
             audio.addEventListener("play", updateMusicButton);
       audio.addEventListener("pause", updateMusicButton);
       audio.addEventListener("ended", () => {
-
         currentTrackIndex = getNextTrackIndex();
         showCurrentTrack();
         audio.play().catch(() => {});
       });
 
       showCurrentTrack();
+      document.getElementById("btn-music-expand").addEventListener("click",()=>{const player=document.getElementById("music-player");player.classList.toggle("expanded");document.getElementById("btn-music-expand").textContent=player.classList.contains("expanded")?"Thu gọn ↑":"☰ Nhạc";});
+
+      // ===== Autoplay nhạc khi vào trang =====
+      // Trình duyệt thường chặn autoplay có tiếng. Thử ngay, nếu fail thì phát khi user chạm lần đầu.
+      function tryAutoplay() {
+        if (autoplayTried) return;
+        autoplayTried = true;
+        const playPromise = audio.play();
+        if (playPromise && typeof playPromise.then === "function") {
+          playPromise.then(() => {
+            updateMusicButton();
+          }).catch(() => {
+            // Bị chặn → đợi tương tác đầu tiên của user
+            const unlock = () => {
+              audio.play().then(updateMusicButton).catch(() => {});
+              document.removeEventListener("pointerdown", unlock);
+              document.removeEventListener("touchstart", unlock);
+              document.removeEventListener("keydown", unlock);
+            };
+            document.addEventListener("pointerdown", unlock, { once: true, passive: true });
+            document.addEventListener("touchstart", unlock, { once: true, passive: true });
+            document.addEventListener("keydown", unlock, { once: true });
+          });
+        }
+      }
+      if (document.getElementById("setting-autoplay").checked) { tryAutoplay(); setTimeout(tryAutoplay, 400); }
 
       document.getElementById("btn-theme").addEventListener("click", () => {
         const isDark = document.documentElement.classList.toggle("dark");
         localStorage.setItem("sinh12_theme", isDark ? "dark" : "light");
       });
+
+      // Bật/Tắt tuyết
+      const snowBtn = document.getElementById("btn-toggle-snow");
+      const snowIcon = document.getElementById("snow-toggle-icon");
+      if (localStorage.getItem("sinh12_snow") === "off") {
+        document.documentElement.classList.add("snow-off");
+        if (snowIcon) snowIcon.textContent = "🚫";
+      }
+      if (snowBtn) {
+        snowBtn.addEventListener("click", () => {
+          const off = document.documentElement.classList.toggle("snow-off");
+          localStorage.setItem("sinh12_snow", off ? "off" : "on");
+          const snowSetting=document.getElementById("setting-snow"); if(snowSetting){snowSetting.checked=!off;saveSetting("setting-snow",!off);}
+          if (snowIcon) snowIcon.textContent = off ? "🚫" : "❄";
+        });
+      }
+
+      // Đóng modal chúc mừng
+      const congratsModal = document.getElementById("congrats-modal");
+      const closeCongrats = document.getElementById("btn-close-congrats");
+      if (closeCongrats && congratsModal) {
+        closeCongrats.addEventListener("click", () => {
+          congratsModal.classList.add("hidden");
+          congratsModal.classList.remove("flex");
+        });
+        congratsModal.addEventListener("click", (e) => {
+          if (e.target === congratsModal) {
+            congratsModal.classList.add("hidden");
+            congratsModal.classList.remove("flex");
+          }
+        });
+      }
 
       // Chế độ chọn nhiều bài
       document.getElementById("chk-multi-lesson").addEventListener("change", (e) => {
@@ -2786,7 +3115,15 @@
 
       // Nút cuộn lên đầu trang
       const btnTop = document.getElementById("btn-scroll-top");
+      let previousScrollY = window.scrollY;
       window.addEventListener("scroll", () => {
+        const header=document.querySelector("header");
+        const autoHide=document.getElementById("setting-autohide").checked;
+        if(autoHide) {
+          if(window.scrollY < 90 || window.scrollY < previousScrollY-5) header.classList.remove("header-hidden");
+          else if(window.scrollY > previousScrollY+5) header.classList.add("header-hidden");
+        } else header.classList.remove("header-hidden");
+        previousScrollY=window.scrollY;
         if (window.scrollY > 350) {
           btnTop.classList.remove("opacity-0", "pointer-events-none");
         } else {
@@ -2806,8 +3143,38 @@
         document.getElementById("subject-status").innerHTML =
           '<span class="h-2 w-2 rounded-full bg-emerald-500"></span> Đang học: Sinh học';
         document.getElementById("study-content").classList.remove("hidden");
+        document.body.classList.add("study-mode");
         document.getElementById("study-content").scrollIntoView({ behavior: "smooth", block: "start" });
       });
+
+      // Về trang chủ: xác nhận để tránh thoát nhầm phiên học
+      document.getElementById("btn-home").addEventListener("click",()=>{
+        if(!window.confirm("Cậu muốn quay về trang chủ chứ? Kết quả đã làm vẫn được giữ trong phiên này nha.")) return;
+        document.getElementById("study-content").classList.add("hidden");
+        document.getElementById("subject-selection").classList.remove("hidden");
+        document.body.classList.remove("study-mode");
+        document.querySelector("header").classList.remove("header-hidden");
+        window.scrollTo({top:0,behavior:"smooth"});
+      });
+
+      // Phím tắt A/B/C/D, Enter và N (mặc định tắt)
+      document.addEventListener("keydown",e=>{
+        if(!document.getElementById("setting-shortcuts").checked || document.getElementById("study-content").classList.contains("hidden")) return;
+        if(["INPUT","TEXTAREA","SELECT"].includes(document.activeElement.tagName)) return;
+        const cards=getFilteredQuestions();
+        const active=cards.find(q=>document.getElementById(`card-${q.id}`)?.getBoundingClientRect().top>=-20);
+        if(!active)return;
+        if(["a","b","c","d"].includes(e.key.toLowerCase()) && active.part===1){
+          const letters={a:0,b:1,c:2,d:3};const order=state.optionOrders[active.id]||[0,1,2,3];handleSelectMcq(active.id,order[letters[e.key.toLowerCase()]]);e.preventDefault();
+        } else if(e.key.toLowerCase()==="n"){scheduleNextQuestion(active.id);e.preventDefault();}
+        else if(e.key==="Enter" && active.part===3){handleCheckShort(active.id);e.preventDefault();}
+        else if(e.key==="Enter"){scheduleNextQuestion(active.id);e.preventDefault();}
+      });
+
+      // Vuốt ngang trên thẻ câu hỏi để chuyển giữa các câu (mặc định tắt)
+      let touchStartX=0,touchStartY=0;
+      document.getElementById("questions-container").addEventListener("touchstart",e=>{if(!document.getElementById("setting-swipe").checked)return;touchStartX=e.changedTouches[0].clientX;touchStartY=e.changedTouches[0].clientY;},{passive:true});
+      document.getElementById("questions-container").addEventListener("touchend",e=>{if(!document.getElementById("setting-swipe").checked)return;const dx=e.changedTouches[0].clientX-touchStartX;const dy=e.changedTouches[0].clientY-touchStartY;if(Math.abs(dx)<65||Math.abs(dx)<Math.abs(dy)*1.3)return;const cards=getFilteredQuestions();const active=cards.find(q=>{const r=document.getElementById(`card-${q.id}`).getBoundingClientRect();return r.bottom>100&&r.top<window.innerHeight*.65;});if(!active)return;const idx=cards.findIndex(q=>q.id===active.id);const target=cards[idx+(dx<0?1:-1)];if(target)document.getElementById(`card-${target.id}`).scrollIntoView({behavior:"smooth",block:"center"});},{passive:true});
 
       // Khởi chạy lần đầu
       buildOrders();
